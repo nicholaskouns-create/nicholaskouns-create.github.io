@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>The E₄₇ Formalism · The Kouns–Killion Paradigm</title>
+<meta name="description" content="Three definitions generate a 47-dimensional kernel inside 125 states. The quantum energy H = gK², the field layer, the moment ladder and the AES S-box spectrum, with proofs, data, diagrams and code. 200 checks re-run on 29 November 2026.">
+<link rel="canonical" href="https://nicholaskouns-create.github.io/e47-formalism/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Mathematical City">
+<meta property="og:title" content="The E₄₇ Formalism">
+<meta property="og:description" content="Three definitions, one energy H = gK², and 200 checks re-run: quantum energy, field layer, moment ladder and the AES S-box spectrum.">
+<meta property="og:url" content="https://nicholaskouns-create.github.io/e47-formalism/">
+<meta property="og:image" content="https://nicholaskouns-create.github.io/assets/og/e47-formalism.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Share card for The E₄₇ Formalism, showing the energy spectrum of H = gK²">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The E₄₇ Formalism">
+<meta name="twitter:description" content="Three definitions, one energy H = gK², and 200 checks re-run.">
+<meta name="twitter:image" content="https://nicholaskouns-create.github.io/assets/og/e47-formalism.jpg">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0c0e;--surface:#121518;--raised:#171c1f;--line:#283035;--fg:#f0eee8;--muted:#9aa5a8;--faint:#6f7a7d;--live:#62d5cc;--lock:#b9e6c8;--ghost:#b88352;--display:'Newsreader',Georgia,serif;--sans:'IBM Plex Sans',system-ui,-apple-system,sans-serif;--mono:'IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+html{background:var(--bg);color:var(--fg)}
+body{margin:0;font:16px/1.65 var(--sans);-webkit-font-smoothing:antialiased;background-image:linear-gradient(rgba(255,255,255,.022) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.022) 1px,transparent 1px);background-size:48px 48px}
+a{color:var(--live);text-decoration:none;border-bottom:1px solid rgba(98,213,204,.35)}
+a:hover{border-bottom-color:var(--live)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header.wrap{padding:64px 24px 10px}
+.m{font-family:'STIX Two Math','Cambria Math','Latin Modern Math','DejaVu Sans',serif}
+.eyebrow{font:500 12px/1.4 var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--live)}
+h1{font:500 clamp(40px,6.2vw,70px)/1.03 var(--display);margin:18px 0 18px;letter-spacing:-.012em}
+.lead{font-size:19px;line-height:1.6;color:#dcdfdb;max-width:780px;margin:0}
+.byline{font:12.5px/1.7 var(--mono);color:var(--faint);margin-top:18px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.chip{font:500 12px/1 var(--mono);padding:7px 10px;border:1px solid var(--line);border-radius:6px;color:var(--fg);background:var(--surface)}
+.e0{border-color:#2c6762;color:var(--live)} .e1{border-color:#4a6a55;color:var(--lock)} .open{border-color:#6a4d31;color:var(--ghost)} .cond{border-color:#4b5560;color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:30px 0 6px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.stat b{display:block;font:500 25px/1.15 var(--mono);color:var(--fg)}
+.stat span{font-size:13px;color:var(--muted)}
+nav.toc{display:flex;flex-wrap:wrap;gap:6px 18px;font:12.5px/1.6 var(--mono);margin:22px 0 0;padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+nav.toc a{border:0;color:var(--muted)} nav.toc a:hover{color:var(--live)}
+section{padding:50px 0 6px;scroll-margin-top:12px}
+.num{font:500 12px var(--mono);color:var(--ghost);letter-spacing:.16em}
+h2{font:500 clamp(26px,3.4vw,32px)/1.2 var(--display);margin:8px 0 10px}
+h3{font:500 15px var(--sans);margin:22px 0 6px;color:var(--fg)}
+p{max-width:790px;color:#d6d9d6}
+.formula{font:14.5px/1.9 var(--mono);background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--live);border-radius:10px;padding:16px 20px;overflow-x:auto;white-space:pre;color:var(--fg);margin:16px 0}
+.formula.warm{border-left-color:var(--ghost)}
+figure{margin:22px 0 10px}
+figure svg{width:100%;height:auto;display:block;border-radius:14px}
+figcaption{font-size:13px;color:var(--muted);margin-top:9px;max-width:820px}
+ol.items{padding-left:22px;max-width:820px;color:#d6d9d6} ol.items li{margin:6px 0}
+ol.items b{color:var(--fg);font-weight:600}
+details{background:var(--surface);border:1px solid var(--line);border-radius:10px;margin:16px 0}
+summary{cursor:pointer;padding:14px 18px;font:500 13.5px var(--mono);color:var(--live)}
+pre.proof{margin:0;padding:4px 18px 18px;font:12.5px/1.6 var(--mono);overflow-x:auto;color:var(--fg)}
+.files{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px;margin:16px 0}
+.file{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:14px}
+.file a{border:0;font-weight:500}
+.file small{display:block;color:var(--faint);font:11.5px/1.5 var(--mono);margin-top:5px;word-break:break-all}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:16px 0}
+.card p{margin:8px 0}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+table{width:100%;border-collapse:collapse;font:12px/1.5 var(--mono)}
+td,th{padding:7px 10px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+th{color:var(--muted);font-weight:500} td a{border:0}
+.boundary{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.box h3{font:500 12px var(--mono);letter-spacing:.16em;text-transform:uppercase;margin:0 0 8px}
+.box ul{margin:0;padding-left:18px;font-size:14px;color:#d6d9d6} .box li{margin:5px 0}
+ul.papers{columns:2;column-gap:28px;font-size:14px;color:#d6d9d6;padding-left:20px;max-width:900px} ul.papers li{margin:4px 0;break-inside:avoid}
+footer.wrap{padding:40px 24px 90px;color:var(--faint);font-size:13px;border-top:1px solid var(--line);margin-top:60px}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 18px;font:12.5px var(--mono);margin-bottom:14px}
+@media (max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}.boundary{grid-template-columns:1fr}ul.papers{columns:1}.formula{font-size:12.5px}header.wrap{padding-top:40px}.stat b{font-size:21px}figure{overflow-x:auto}figure svg{min-width:680px}}
+</style>
+</head>
+<body>
+<header class="wrap">
+<div class="eyebrow">◇ The Mathematical City · Proof · 29 November 2026</div>
+<h1>The E₄₇ Formalism</h1>
+<p class="lead">Three definitions generate a 47-dimensional kernel inside 125 states. Square the selector and it becomes an energy whose zero-energy states are exactly that kernel. This page gathers the proofs, data, diagrams and code: the distilled paper, the quantum energy, the field layer, the moment ladder and the AES S-box spectrum.</p>
+<div class="byline">Framework &amp; E₄₇ kernel — Nicholas Shane Kouns · Proof scripts, typesetting &amp; diagrams — Claude (Anthropic)</div>
+<div class="chips"><span class="chip e0">E0 · proved</span><span class="chip e1">E1 · computed exactly</span><span class="chip cond">COND · conditional</span><span class="chip open">OPEN</span></div>
+<div class="stats">
+<div class="stat"><b>125 → 47</b><span>carrier → kernel, Ω_c = 47/125</span></div>
+<div class="stat"><b>Δ = 108²</b><span>energy gap of H = gK², in units of g</span></div>
+<div class="stat"><b>15/17</b><span>optimal contraction rate, (κ − 1)/(κ + 1), κ = 16</span></div>
+<div class="stat"><b>200 / 200</b><span>checks re-run on 29 November 2026</span></div>
+</div>
+<nav class="toc" aria-label="Sections"><a href="#lines">01 Three lines</a><a href="#census">02 Census</a><a href="#energy">03 Quantum energy</a><a href="#paper">04 Paper</a><a href="#field">05 Field layer</a><a href="#ladder">06 Moment ladder</a><a href="#aes">07 AES spectrum</a><a href="#pqc">08 Post-quantum</a><a href="#files">09 Files</a><a href="#boundary">10 Evidence</a></nav>
+</header>
+
+<main class="wrap">
+<section id="lines">
+<div class="num">01 · E0</div>
+<h2>Three lines generate the whole construction</h2>
+<div class="formula">(D1)  V = V_j^⊗n
+(D2)  C = (Σᵢ Jᵢ)² ,  μ = τ(C) ,  σ² = τ(C²) − τ(C)² ,  τ = Tr/dim V
+(S)   K = (C − (μ − σ))(C − (μ + σ))</div>
+<p>Rationality of σ first occurs on the tensor cube, n = 3. A second Pell equation makes spin j = 2 its first proper solution. Then μ = 18, σ = 12, and K = (C − 6)(C − 30) keeps 47 of 125 states. No parameter is fitted.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 380" role="img" aria-label="The generating chain: two forced choices, one definition, five stages"><title>The generating chain: two forced choices, one definition, five stages</title><rect width="980" height="380" rx="14" fill="#121518"/><text x="32" y="44" font-family="Newsreader, Georgia, serif" font-size="20" fill="#f0eee8" text-anchor="start" font-weight="500" >From three particles to one number, with nothing fitted</text><rect x="32" y="160" width="164" height="74" rx="9" fill="#171c1f" stroke="#283035" stroke-width="1"/><text x="114.0" y="191" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="15.5" fill="#f0eee8" text-anchor="middle" font-weight="500" >Carrier V<tspan dy="4" font-size="11">2</tspan><tspan dy="-11" font-size="11" font-family="Latin Modern Math, STIX Two Math, Cambria Math, serif">⊗3</tspan><tspan dy="7"> </tspan></text><text x="114.0" y="214" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="13" fill="#9aa5a8" text-anchor="middle" font-weight="400" >125 states</text><line x1="199" y1="197.0" x2="213" y2="197.0" stroke="#6f7a7d" stroke-width="1.4"/><path d="M213,197.0 l-7,-4 v8 z" fill="#6f7a7d" transform="rotate(0,213,197.0)"/><rect x="216" y="160" width="164" height="74" rx="9" fill="#171c1f" stroke="#283035" stroke-width="1"/><text x="298.0" y="191" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="15.5" fill="#f0eee8" text-anchor="middle" font-weight="500" >Casimir C</text><text x="298.0" y="214" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="13" fill="#9aa5a8" text-anchor="middle" font-weight="400" >7 sectors</text><line x1="383" y1="197.0" x2="397" y2="197.0" stroke="#6f7a7d" stroke-width="1.4"/><path d="M397,197.0 l-7,-4 v8 z" fill="#6f7a7d" transform="rotate(0,397,197.0)"/><rect x="400" y="160" width="164" height="74" rx="9" fill="#171c1f" stroke="#283035" stroke-width="1"/><text x="482.0" y="191" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="15.5" fill="#f0eee8" text-anchor="middle" font-weight="500" >Moments μ ∓ σ</text><text x="482.0" y="214" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="13" fill="#9aa5a8" text-anchor="middle" font-weight="400" >18 ∓ 12 = 6, 30</text><line x1="567" y1="197.0" x2="581" y2="197.0" stroke="#6f7a7d" stroke-width="1.4"/><path d="M581,197.0 l-7,-4 v8 z" fill="#6f7a7d" transform="rotate(0,581,197.0)"/><rect x="584" y="160" width="164" height="74" rx="9" fill="#171c1f" stroke="#283035" stroke-width="1"/><text x="666.0" y="191" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="15.5" fill="#f0eee8" text-anchor="middle" font-weight="500" >Kernel of K</text><text x="666.0" y="214" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="13" fill="#9aa5a8" text-anchor="middle" font-weight="400" >25 + 22 = 47</text><line x1="751" y1="197.0" x2="765" y2="197.0" stroke="#6f7a7d" stroke-width="1.4"/><path d="M765,197.0 l-7,-4 v8 z" fill="#6f7a7d" transform="rotate(0,765,197.0)"/><rect x="768" y="160" width="164" height="74" rx="9" fill="#10302d" stroke="#62d5cc" stroke-width="1.6"/><text x="850.0" y="191" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="15.5" fill="#62d5cc" text-anchor="middle" font-weight="500" >Ω<tspan dy="4" font-size="11">c</tspan><tspan dy="-4" dx="5">= 47/125</tspan></text><text x="850.0" y="214" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="13" fill="#9aa5a8" text-anchor="middle" font-weight="400" >0.376 exactly</text><rect x="32" y="68" width="520" height="62" rx="9" fill="#0b0c0e" stroke="#283035"/><text x="48" y="90" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="11.5" fill="#b88352" text-anchor="start" font-weight="500" letter-spacing="1.5">FORCED BY ARITHMETIC</text><text x="48" y="110" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="13" fill="#9aa5a8" text-anchor="start" font-weight="400" >n = 3: first tensor order with σ rational  ·  j = 2: first proper spin with μ + σ a sector</text><line x1="114.0" y1="130" x2="114.0" y2="157" stroke="#6f7a7d" stroke-width="1.4"/><path d="M114.0,157 l-7,-4 v8 z" fill="#6f7a7d" transform="rotate(90,114.0,157)"/><rect x="352.0" y="280" width="260" height="62" rx="9" fill="none" stroke="#283035" stroke-dasharray="5 4"/><text x="482.0" y="304" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="11.5" fill="#b88352" text-anchor="middle" font-weight="500" letter-spacing="1.5">ONE DEFINITION</text><text x="482.0" y="325" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="13" fill="#9aa5a8" text-anchor="middle" font-weight="400" >the selector rule (S)</text><line x1="482.0" y1="280" x2="482.0" y2="237" stroke="#6f7a7d" stroke-width="1.4"/><path d="M482.0,237 l-7,-4 v8 z" fill="#6f7a7d" transform="rotate(-90,482.0,237)"/></svg>
+<figcaption>The generating chain: arithmetic fixes the carrier, the selector rule is the only definition, and every stage to its right follows.</figcaption></figure>
+</section>
+
+<section id="census">
+<div class="num">02 · E0 · E1</div>
+<h2>Three spin-2 particles leave exactly 47 of their 125 states</h2>
+<div class="formula">V₂^⊗3 ≅ V₀ ⊕ 3V₁ ⊕ 5V₂ ⊕ 4V₃ ⊕ 3V₄ ⊕ 2V₅ ⊕ V₆ ,  dim V = 125
+spec C = {0, 2, 6, 12, 20, 30, 42} ,  dim E_λ = (1, 9, 25, 28, 27, 22, 13)
+ker K = E₆ ⊕ E₃₀ ≅ 5V₂ ⊕ 2V₅ ,  dim ker K = 47 ,  Ω_c = 47/125 = 0.376</div>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 400" role="img" aria-label="Clebsch–Gordan census of V₂⊗³: seven sectors, 125 states, two kept"><title>Clebsch–Gordan census of V₂⊗³: seven sectors, 125 states, two kept</title><rect width="980" height="400" rx="14" fill="#121518"/><text x="32" y="44" font-family="Newsreader, Georgia, serif" font-size="20" fill="#f0eee8" text-anchor="start" font-weight="500" >The selector keeps two of the seven Casimir sectors</text><text x="32" y="70" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="13.5" fill="#9aa5a8" text-anchor="start" font-weight="400" >25 + 22 = 47 of 125 states · occupancy 47/125 = 0.376</text><line x1="40" y1="318" x2="940" y2="318" stroke="#283035"/><rect x="55.0" y="310.8" width="74" height="7.2" rx="3" fill="#171c1f" stroke="#283035"/><text x="92" y="301.8" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="15" fill="#9aa5a8" text-anchor="middle" font-weight="400" >1</text><text x="92" y="342" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="14" fill="#f0eee8" text-anchor="middle" font-weight="400" >λ = 0</text><text x="92" y="362" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="12" fill="#6f7a7d" text-anchor="middle" font-weight="400" >spin 0 · 1×V0</text><rect x="185.0" y="253.2" width="74" height="64.8" rx="3" fill="#171c1f" stroke="#283035"/><text x="222" y="244.2" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="15" fill="#9aa5a8" text-anchor="middle" font-weight="400" >9</text><text x="222" y="342" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="14" fill="#f0eee8" text-anchor="middle" font-weight="400" >λ = 2</text><text x="222" y="362" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="12" fill="#6f7a7d" text-anchor="middle" font-weight="400" >spin 1 · 3×V1</text><rect x="315.0" y="138.0" width="74" height="180.0" rx="3" fill="#62d5cc" stroke="#62d5cc"/><text x="352" y="129.0" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="15" fill="#62d5cc" text-anchor="middle" font-weight="600" >25</text><text x="352" y="342" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="14" fill="#62d5cc" text-anchor="middle" font-weight="400" >λ = 6</text><text x="352" y="362" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="12" fill="#6f7a7d" text-anchor="middle" font-weight="400" >spin 2 · 5×V2</text><rect x="445.0" y="116.4" width="74" height="201.6" rx="3" fill="#171c1f" stroke="#283035"/><text x="482" y="107.4" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="15" fill="#9aa5a8" text-anchor="middle" font-weight="400" >28</text><text x="482" y="342" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="14" fill="#f0eee8" text-anchor="middle" font-weight="400" >λ = 12</text><text x="482" y="362" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="12" fill="#6f7a7d" text-anchor="middle" font-weight="400" >spin 3 · 4×V3</text><rect x="575.0" y="123.6" width="74" height="194.4" rx="3" fill="#171c1f" stroke="#283035"/><text x="612" y="114.6" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="15" fill="#9aa5a8" text-anchor="middle" font-weight="400" >27</text><text x="612" y="342" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="14" fill="#f0eee8" text-anchor="middle" font-weight="400" >λ = 20</text><text x="612" y="362" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="12" fill="#6f7a7d" text-anchor="middle" font-weight="400" >spin 4 · 3×V4</text><rect x="705.0" y="159.6" width="74" height="158.4" rx="3" fill="#62d5cc" stroke="#62d5cc"/><text x="742" y="150.6" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="15" fill="#62d5cc" text-anchor="middle" font-weight="600" >22</text><text x="742" y="342" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="14" fill="#62d5cc" text-anchor="middle" font-weight="400" >λ = 30</text><text x="742" y="362" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="12" fill="#6f7a7d" text-anchor="middle" font-weight="400" >spin 5 · 2×V5</text><rect x="835.0" y="224.39999999999998" width="74" height="93.60000000000001" rx="3" fill="#171c1f" stroke="#283035"/><text x="872" y="215.39999999999998" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="15" fill="#9aa5a8" text-anchor="middle" font-weight="400" >13</text><text x="872" y="342" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="14" fill="#f0eee8" text-anchor="middle" font-weight="400" >λ = 42</text><text x="872" y="362" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="12" fill="#6f7a7d" text-anchor="middle" font-weight="400" >spin 6 · 1×V6</text></svg>
+<figcaption>Clebsch–Gordan census of V₂<sup class="m">⊗3</sup>, recomputed from the weight count. The kept sectors are the third and fourth largest.</figcaption></figure>
+</section>
+
+<section id="energy">
+<div class="num">03 · E0 · E1</div>
+<h2>E₄₇ Quantum Energy: the kernel is the zero-energy manifold of H = gK²</h2>
+<p>Squaring the selector gives a positive Hamiltonian. Its ground states are exactly E₄₇, every excited level sits at least 108² g above them, and the optimal preparation contracts at 15/17. The proof script starts from the spin-2 ladder relations alone and asserts every line before printing it: 49 checks exact over ℚ, 7 float64 cross-checks.</p>
+<div class="formula">H = g·K² = g·((C − μ)² − σ²)² ,  g &gt; 0
+H P_λ = E_λ P_λ ,  E_J = g[J(J+1) − 6]²[J(J+1) − 30]²
+spec H = {0⁴⁷, 11664²⁸, 12544⁹, 19600²⁷, 32400¹, 186624¹³}·g
+ker H = ker K = E₆ ⊕ E₃₀ ≅ 5V₂ ⊕ 2V₅ ,  E_ground = 0 ,  Hψ = 0 ⇔ (C − μ)²ψ = σ²ψ
+Δ‖(𝟙 − P)ψ‖² ≤ ⟨ψ|H|ψ⟩ ≤ M‖(𝟙 − P)ψ‖² ,  Δ = 108² g ,  M = 432² g ,  κ = 16
+e^{−iHt}P = P ,  ‖e^{−tH} − P‖ = e^{−Δt} ,  ‖Γⁿ − P‖ = (15/17)ⁿ ,  ε⋆ = 1/99144
+Z(0) = 125 ⇒ p₀ = 47/125 = Ω_c ,  β → ∞ : S → ln 47 ,  argmin_{ρ=PρP} F_β = P/47</div>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 430" role="img" aria-label="Energy spectrum of H = gK²: 47 zero-energy states, gap 11664 g, top 186624 g"><title>Energy spectrum of H = gK²: 47 zero-energy states, gap 11664 g, top 186624 g</title><rect width="980" height="430" rx="14" fill="#121518"/><text x="32" y="44" font-family="Newsreader, Georgia, serif" font-size="20" fill="#f0eee8" text-anchor="start" font-weight="500" >Spectrum of the energy H = g·K²</text><text x="32" y="70" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="13" fill="#9aa5a8" text-anchor="start" font-weight="400" >levels E_J = g[J(J+1) − 6]²[J(J+1) − 30]² · schematic heights, exact labels</text><line x1="300" y1="372" x2="546.8" y2="372" stroke="#62d5cc" stroke-width="4" stroke-linecap="round"/><text x="282" y="377" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="14" fill="#62d5cc" text-anchor="end" font-weight="500" >0 · ground manifold E₄₇</text><text x="562.8" y="377" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="13" fill="#9aa5a8" text-anchor="start" font-weight="400" >×47  (J=2 + J=5)</text><line x1="300" y1="300" x2="463.20000000000005" y2="300" stroke="#b9e6c8" stroke-width="2.4" stroke-linecap="round"/><text x="282" y="305" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="14" fill="#f0eee8" text-anchor="end" font-weight="400" >11 664 g</text><text x="479.20000000000005" y="305" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="13" fill="#9aa5a8" text-anchor="start" font-weight="400" >×28  (J=3)</text><line x1="300" y1="252" x2="379.6" y2="252" stroke="#b9e6c8" stroke-width="2.4" stroke-linecap="round"/><text x="282" y="257" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="14" fill="#f0eee8" text-anchor="end" font-weight="400" >12 544 g</text><text x="395.6" y="257" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="13" fill="#9aa5a8" text-anchor="start" font-weight="400" >×9  (J=1)</text><line x1="300" y1="204" x2="458.8" y2="204" stroke="#b9e6c8" stroke-width="2.4" stroke-linecap="round"/><text x="282" y="209" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="14" fill="#f0eee8" text-anchor="end" font-weight="400" >19 600 g</text><text x="474.8" y="209" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="13" fill="#9aa5a8" text-anchor="start" font-weight="400" >×27  (J=4)</text><line x1="300" y1="156" x2="344.4" y2="156" stroke="#b9e6c8" stroke-width="2.4" stroke-linecap="round"/><text x="282" y="161" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="14" fill="#f0eee8" text-anchor="end" font-weight="400" >32 400 g</text><text x="360.4" y="161" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="13" fill="#9aa5a8" text-anchor="start" font-weight="400" >×1  (J=0)</text><line x1="300" y1="100" x2="397.2" y2="100" stroke="#b88352" stroke-width="2.4" stroke-linecap="round"/><text x="282" y="105" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="14" fill="#f0eee8" text-anchor="end" font-weight="400" >186 624 g</text><text x="413.2" y="105" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="13" fill="#9aa5a8" text-anchor="start" font-weight="400" >×13  (J=6)</text><line x1="250" y1="364" x2="250" y2="308" stroke="#b88352" stroke-width="1.2" stroke-dasharray="3 3"/><text x="240" y="341.0" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="13" fill="#b88352" text-anchor="end" font-weight="400" >Δ = 108² g</text><text x="944" y="408" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="12.5" fill="#6f7a7d" text-anchor="end" font-weight="400" >κ = M/Δ = 186624/11664 = 16  ·  ε⋆ = 1/99144  ·  rate (κ−1)/(κ+1) = 15/17</text></svg>
+<figcaption>The spectrum of H. Heights are schematic; every label is computed. The ground manifold is E₄₇ (J = 2 and J = 5), the first excited level is J = 3, the top is J = 6.</figcaption></figure>
+<div class="card"><p><b>Companion, same day.</b> A variational form of the same energy: ℱ(P) = Tr[P(H − ½Δ·𝟙)] over orthogonal projectors has the unique minimizer P⋆ = P₆ + P₃₀, with ℱ(P) − ℱ(P⋆) ≥ 5832‖P − P⋆‖²_F. It takes H = K² as given, so the moment rule stays a definition. Published at <a href="/e47-quantum-energy/">/e47-quantum-energy/</a> and in <a href="https://github.com/nicholaskouns-create/E47-Kartekeya/tree/main/research/e47-quantum-energy">research/e47-quantum-energy</a>, whose README records its Lean and Coq lemmas as uncompiled.</p></div>
+<details><summary>Show the full printed proof (12 sections, 56 checks)</summary><pre class="proof">╔═════════════════════════════════════════════╗
+║  E₄₇ QUANTUM ENERGY                         ║
+║  first-principles proof · Python-validated  ║
+║  ✓ exact over ℚ    ≈✓ float64 cross-check   ║
+╚═════════════════════════════════════════════╝
+
+§1  Axioms
+  J_z|m⟩ = m|m⟩ ,  J₊|m⟩ = √((2−m)(3+m)) |m+1⟩ ,  J₋ = J₊†
+  V = V₂^⊗3 ,  J_a = Σₖ J_a⁽ᵏ⁾ ,  C = J² = J_z² − J_z + J₊J₋
+  τ = Tr/dim V ,  μ = τ(C) ,  σ² = τ(C²) − μ²
+  K = (C − (μ−σ))(C − (μ+σ)) ,  H = g·K² ,  g &gt; 0
+
+§2  Carrier
+  dim V = 5³ = 125  ✓
+  [J_z, J±] = ±J± ,  [J₊, J₋] = 2J_z  ✓
+  [C, J_a] = 0  ∀a ∈ {z, +, −}  ✓
+  [C, π] = 0  ∀π ∈ S₃  (generators (12), (123))  ✓
+  C = C†  (W·C = Cᵀ·W ,  W = Gram matrix)  ✓
+
+§3  Spectrum
+  Π_{λ∈Λ} (C − λ) = 0 ,  Λ = {0, 2, 6, 12, 20, 30, 42}  ✓
+  P_λ = Π_{μ≠λ} (C − μ)/(λ − μ) ≠ 0  ∀λ  ⇒  spec C = Λ  ✓
+  Σ_λ P_λ = 𝟙  ✓
+  P_λ P_ν = δ_λν P_λ  ✓
+  (Tr P_λ) = (1, 9, 25, 28, 27, 22, 13) ,  Σ = 125  ✓
+  λ = J(J+1) ,  Tr P_λ = (2J+1)·n_J ,  n_J = (1,3,5,4,3,2,1)  ✓
+  V ≅ V₀ ⊕ 3V₁ ⊕ 5V₂ ⊕ 4V₃ ⊕ 3V₄ ⊕ 2V₅ ⊕ V₆  ✓
+
+§4  Selector from moments
+  μ = τ(C) = 2250/125 = 18  ✓
+  τ(C²) = 58500/125 = 468 ,  σ² = 468 − 18² = 144 ,  σ = 12  ✓
+  μ − σ = 6 = 2·3 ∈ Λ  (J = 2) ,  μ + σ = 30 = 5·6 ∈ Λ  (J = 5)  ✓
+  K = (C − 6)(C − 30) = (C − μ)² − σ²  ✓
+
+§5  Energy law   (units g = 1)
+  H P_λ = E_λ P_λ ,  E_λ = [(λ − 6)(λ − 30)]²  ✓
+  H = Σ_λ E_λ P_λ  ✓
+  E_J = g[J(J+1) − 6]²[J(J+1) − 30]²  ✓
+  (E_J)_{J=0…6} = (32400, 12544, 0, 11664, 19600, 0, 186624)·g
+  H = g·((C − μ)² − σ²)²  ✓
+
+§6  Positivity
+  K = K†  ⇒  ⟨ψ|H|ψ⟩ = g‖Kψ‖² ≥ 0  ✓
+
+§7  Ground manifold
+  1814400 = 2⁷·3⁴·5²·7 = 10!/2  ✓
+  P = C(C−2)(C−12)(C−20)(C−31)(C−42)/1814400 = P₆ + P₃₀  ✓
+  P² = P ,  P = P†  ✓
+  K P = 0 ,  H P = P H = 0  ✓
+  𝟙 − P = K·R(C)/1814400 ,  R ∈ ℤ[λ]  ⇒  ker K ⊆ im P  ✓
+  ker H = ker K = im P = E₆ ⊕ E₃₀   (KP = 0 , 𝟙−P = KR , K = K†)  ✓
+  dim ker H = Tr P = 25 + 22 = 47 ,  E_ground = 0  ✓
+  E₄₇ ≅ 5V₂ ⊕ 2V₅ ,  25 = 5·5 ,  22 = 2·11  ✓
+  Hψ = 0  ⇔  (C − μ)²ψ = σ²ψ  ✓
+
+§8  Gap and coercivity
+  Δ = min{E_λ &gt; 0} = 11664 = 108²  (J = 3, ×28)  ✓
+  M = max E_λ = 186624 = 432²  (J = 6, ×13) ,  κ = M/Δ = 16  ✓
+  spec H = {0⁴⁷, 11664²⁸, 12544⁹, 19600²⁷, 32400¹, 186624¹³}  ✓
+  H − Δ(𝟙 − P) = Σ_{λ∉{6,30}} (E_λ − Δ) P_λ ⪰ 0  ✓
+  M(𝟙 − P) − H = Σ_{λ∉{6,30}} (M − E_λ) P_λ ⪰ 0  ✓
+  ⟨ψ|H|ψ⟩ = Σ_λ E_λ ‖P_λψ‖²  ✓
+  Δ‖(𝟙−P)ψ‖² ≤ ⟨ψ|H|ψ⟩ ≤ M‖(𝟙−P)ψ‖²  ✓
+
+§9  Dynamics
+  [H, J_a] = 0 ,  [H, π] = 0  ✓
+  HP = 0  ⇒  e^{−iHt}P = P  ∀t  ✓
+  C = Cᵀ ,  spec C = Λ  (Hermitian model)  ≈✓
+  ‖e^{−tH} − P‖ = e^{−Δt}  ≈✓
+  ψ̇ = −Hψ  ⇒  d⟨H⟩/dt = −2⟨H²⟩ ≤ 0  ≈✓
+  ⟨H⟩(t) ≤ e^{−2Δt}⟨H⟩(0) ,  Pψ(t) = Pψ(0)  ≈✓
+
+§10  Optimal preparation
+  ε⋆ = 2/(Δ + M) = 1/99144 · g⁻¹  ✓
+  Γ = 𝟙 − ε⋆H :  max_{λ∉{6,30}} |1 − ε⋆E_λ| = 15/17  ✓
+  1 − ε⋆Δ = +15/17 ,  1 − ε⋆M = −15/17  (equioscillation)  ✓
+  (κ − 1)/(κ + 1) = 15/17  ✓
+  ∀ε &gt; 0 : max(|1 − εΔ|, |1 − εM|) ≥ 15/17 ,  = ⇔ ε = ε⋆  ✓
+  ‖Γⁿ − P‖ = (15/17)ⁿ ,  Γⁿ → P  ≈✓
+
+§11  Thermal
+  Z(β) = Tr e^{−βH} = 47 + 28e^{−11664gβ} + 9e^{−12544gβ}
+                    + 27e^{−19600gβ} + e^{−32400gβ} + 13e^{−186624gβ}
+  Z(0) = 125 ,  p₀(β) = 47/Z(β) ,  p₀(0) = 47/125 = Ω_c  ✓
+  β → ∞ :  p₀(β) ↑ 1 ,  S(β) → ln 47 ,  F(β) + β⁻¹ln 47 → 0  ≈✓
+  Pe^{−βH}P = P  ⇒  argmin_{ρ=PρP} F_β(ρ) = P/47 ,  F_β = −β⁻¹ln 47  ✓
+
+§12  Haar average
+  𝔼ψψ† = 𝟙/125  ⇒  𝔼‖Pψ‖² = Tr P/125 = 47/125 = Ω_c  ✓
+  lim_{t→∞} 𝔼‖e^{−tH}ψ‖² = 47/125  ✓
+  𝔼⟨ψ|H|ψ⟩ = Tr H/125 = 3427200/125 = 137088/5 · g  ✓
+  ‖Pψ‖² ~ Beta(47, 78) :  mean ≈ 0.376 ± 4·SE  ≈✓
+
+  ∎
+</pre></details>
+<div class="files"><div class="file"><a href="files/quantum-energy/e47_quantum_energy_proof.py">Proof script (Python)</a><small>quantum-energy/e47_quantum_energy_proof.py · 17 KB · numpy · ≈ 2 s</small></div><div class="file"><a href="files/quantum-energy/e47_quantum_energy_proof_output.txt">Printed proof (Unicode)</a><small>quantum-energy/e47_quantum_energy_proof_output.txt · 4 KB</small></div><div class="file"><a href="files/quantum-energy/e47_quantum_energy_proof.pdf">Script as PDF</a><small>quantum-energy/e47_quantum_energy_proof.pdf · 148 KB · print of the script</small></div></div>
+</section>
+
+<section id="paper">
+<div class="num">04 · E0 · E1</div>
+<h2>The distilled paper</h2>
+<p><i>The Kouns–Killion Paradigm — distilled</i>: the formalism with each result titled by what it achieves, typeset with real equations. Its verifier recomputes the paper's numbers, 91 of 91, and the field-layer section adds 34 more.</p>
+<ul class="papers"><li>Three lines generate the whole construction</li><li>Three spin-2 particles leave exactly 47 of their 125 states</li><li>The spectrum chooses its own selector</li><li>Only spin 2 on the cube carries the family, and 47/125 is its largest member</li><li>One degree-six polynomial is the projector, and it travels</li><li>47/125 is the average share of a random state and the exact median along the character curve</li><li>The kernel removes errors exactly, over ℂ and over every prime above 42</li><li>Symmetry narrows 125 → 47 → 5</li><li>Every route to the kernel lands on the same projector, and the best step contracts by 15/17</li><li>Every spectral gap gets a certificate a machine can check (Theorem G)</li><li>A symmetric clock on the kernel shows at most seven of its forty-seven hours</li><li>Seven proved statements replace the 2025 Vallée–Puthoff bridge</li><li>The UMVP field is a self-gravitating Schrödinger field, and its constraints balance</li><li>The finite core is machine-checked, and every number here was recomputed</li><li>What stays open</li></ul>
+<div class="files"><div class="file"><a href="files/paper/The_Kouns_Killion_Paradigm_distilled.pdf">Paper (PDF, 12 pages)</a><small>paper/The_Kouns_Killion_Paradigm_distilled.pdf · 106 KB</small></div><div class="file"><a href="files/paper/paper.tex">LaTeX source</a><small>paper/paper.tex · 44 KB · xelatex</small></div><div class="file"><a href="files/paper/verify_distilled.py">Verifier</a><small>paper/verify_distilled.py · 13 KB · 91 checks · ≈ 16 s</small></div><div class="file"><a href="files/paper/verify_distilled_output.txt">Verifier run log</a><small>paper/verify_distilled_output.txt · 130 B</small></div><div class="file"><a href="files/figures/paper/paper_fig1_generating_chain.pdf">Figure 1 · generating chain</a><small>figures/paper/paper_fig1_generating_chain.pdf · 15 KB · PDF · SVG · PNG alongside</small></div><div class="file"><a href="files/figures/paper/paper_fig2_casimir_census.pdf">Figure 2 · Casimir census</a><small>figures/paper/paper_fig2_casimir_census.pdf · 8 KB · PDF · SVG · PNG alongside</small></div></div>
+</section>
+
+<section id="field">
+<div class="num">05 · E0 · E1 · OPEN</div>
+<h2>The UMVP field is a self-gravitating Schrödinger field, and its constraints balance</h2>
+<p>The Arrival Math field layer in final form. Its shift term encodes spatial diffeomorphism invariance, so the theory carries a geometric partner: a spatial metric h_ij with momentum π^ij. Units are m = 1, so J = ρ∇S.</p>
+<div class="formula">𝒮 = ∫dt∫_Σ d³x [π^{ij}∂ₜh_{ij} − √h ρ∂ₜS − Nℋ_⊥ − N^iℋ_i + √h λ_ψ(ψ_C − f − D_i(ρD^iS))] + λ_Q(Q − 1) + λ_D(D − 10)
+ℋ_i = −2h_{ik}D_jπ^{jk} − √h ρ∂_iS
+ℋ_⊥ = (16πG/√h)(π_{ij}π^{ij} − ½π²) − (√h/16πG)(R − 2Λ) + √h ℰ
+ℰ = ½ρ|DS|² + U(ρ) + (ℏ²/8)|Dρ|²/ρ + α e_Sk + V(C) + β(Λ_K − ψ_C)² + γΘ</div>
+<ol class="items">
+<li><b>One parent forces both corrections.</b> A relativistic complex scalar Ψ = √ρ e^{iS/ℏ} with S = −mc²t + s gives, at order 1/c, the Lagrangian −ρ∂ₜs − ρ|∇s|²/2m − (ℏ²/8m)|∇ρ|²/ρ.</li>
+<li><b>The closure smooths itself.</b> (1 − 2β∇·ρ∇)ψ_C = f − ∂ₜρ; in the phase S − 2βψ_C the field stays Schrödinger with added potential 2β∂ₜψ_C − 2β²|∇ψ_C|².</li>
+<li><b>Flow is balanced, not frozen.</b> ℋ_i = 0 ⇔ −2h_{ik}D_jπ^{jk} = √h ρ∂_iS; on time-symmetric slices ∇S = 0 wherever ρ &gt; 0.</li>
+<li><b>The Q = 1 sector is inhabited.</b> On S³ of radius a with the identity map, R/16πG = αe_Sk holds pointwise when a² = 8παG/(1 − 8παG); the Skyrme energy is 6π²(a + 1/a) ≥ 12π².</li>
+<li><b>Gravity is Newtonian at leading order.</b> iℏ∂ₜΨ = −(ℏ²/2m)∇²Ψ + U′(|Ψ|²)Ψ + mΦΨ with ∇²Φ = 4πGm|Ψ|² (Schrödinger–Newton).</li>
+<li><b>The constraint algebra closes for the parent</b> (hypersurface-deformation algebra); the closure term's covariant form is open (OBS-ARR-04).</li>
+<li><b>The clock and the flows.</b> dτ = ψ_C dt; α* = (D_c − 10)/B is stable iff D_c &gt; 10; g_Ω* = (2 − d_C)/A is stable iff d_C &lt; 2.</li>
+<li><b>Two exact numbers.</b> λ_D^D = λ_D + 1 gives C_rem/C_for = (λ_D + 1)² &gt; 4 for every D ≥ 2; 0.376412 − 47/125 = 103/250000.</li>
+<li><b>The stationary set is reached by contraction.</b> (I − εH⋆)ⁿ → projector onto ker H⋆ at rate (κ − 1)/(κ + 1); on E₄₇, κ = 16 gives 15/17.</li>
+</ol>
+<div class="files"><div class="file"><a href="files/field-layer/arrival_check.py">Arrival claims</a><small>field-layer/arrival_check.py · 4 KB · 17 checks</small></div><div class="file"><a href="files/field-layer/accordant_check.py">Parent and closure (SymPy)</a><small>field-layer/accordant_check.py · 3 KB · 5 checks</small></div><div class="file"><a href="files/field-layer/accordant_check2.py">Witness, curvature, RG</a><small>field-layer/accordant_check2.py · 5 KB · 12 checks</small></div></div>
+</section>
+
+<section id="ladder">
+<div class="num">06 · E0 · E1 · OPEN</div>
+<h2>The Moment Ladder</h2>
+<p>Every tensor order where the moment selector can even try sits on a Pell ladder; on the next three rungs its two roots never meet, and every higher rung allows at most finitely many spins. The full instrument lives at <a href="/e47-moment-ladder/">/e47-moment-ladder/</a>.</p>
+<div class="formula">σ ∈ ℚ ⇔ n = (x + 1)/2 ,  x² − 6y² = 1 :  n = 1, 3, 25, 243, 2401, 23763, …
+rung k : roots s_{k−1}c , s_k c ,  s = 1, 5, 45, 441, 4361, … ,  c = j(j+1)
+n = 3 : both roots land ⇔ 2j + 1 = F_k , k odd  →  j = 2 : K = (C − 6)(C − 30)
+n = 25 : 9B₁² − B₂² = 8 ⇒ c = 0 ;  n = 243, 2401 : (21a)² − B² = 440 , no proper solution
+k ≥ 2 : genus one ⇒ finitely many (Siegel) ;  rungs 5–9 : none with 2j + 1 &lt; 10¹⁰⁰⁰
+dim ker = F_k² + F_{k−2}L_k ,  47 = 5² + 2·11 ,  F_k·Ω → 3/φ</div>
+<div class="files"><div class="file"><a href="https://github.com/nicholaskouns-create/nicholaskouns-create.github.io/blob/main/e47-formalism/files/moment-ladder/The_Moment_Ladder.md">The Moment Ladder (page text)</a><small>moment-ladder/The_Moment_Ladder.md · 13 KB</small></div><div class="file"><a href="files/moment-ladder/e47_moment_ladder_certificate.py">Certificate script</a><small>moment-ladder/e47_moment_ladder_certificate.py · 14 KB · stdlib · rungs ≤ 6 by default</small></div><div class="file"><a href="files/moment-ladder/E47_MOMENT_LADDER_CERTIFICATE.json">Fresh certificate run</a><small>moment-ladder/E47_MOMENT_LADDER_CERTIFICATE.json · 11 KB · 18 / 18 PASS</small></div></div>
+</section>
+
+<section id="aes">
+<div class="num">07 · E1</div>
+<h2>The AES S-box, read as an energy</h2>
+<p>The same construction applied to the 39 quadratic relations of the AES S-box. Count violated relations on each of the 2¹⁶ pairs (x, y): the zero-energy states are exactly the graph of the S-box, and the gap and top fix the optimal step and rate just as Δ and M do for E₄₇.</p>
+<div class="formula">z = (x, y) ∈ GF(2)¹⁶ ,  E(z) = #{violated relations among 39}
+E = 0 ⇔ y = S(x) :  256 states, the graph of the AES S-box
+spec E = {0²⁵⁶, 7³, 8²², 9⁴⁷, 10¹³⁵, …, 33¹, 34¹} ,  gap 7 ,  top 34
+ε⋆ = 2/(7 + 34) = 2/41 ,  rate (34 − 7)/(34 + 7) = 27/41
+P = Πₖ₌₇³⁴ (1 − E/k) ,  degree 28 ,  max |P − 𝟙_{E=0}| = 0
+Chebyshev, degree n :  1/cosh(n·arccosh(41/27)) ;  n = 10 : 1.1·10⁻⁴ against (27/41)¹⁰ = 1.5·10⁻²</div>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 420" role="img" aria-label="AES S-box relation census: 256 zero-energy states, gap 7, maximum 34"><title>AES S-box relation census: 256 zero-energy states, gap 7, maximum 34</title><rect width="980" height="420" rx="14" fill="#121518"/><text x="32" y="44" font-family="Newsreader, Georgia, serif" font-size="20" fill="#f0eee8" text-anchor="start" font-weight="500" >Energy census of the 39 AES S-box relations over GF(2)¹⁶</text><text x="32" y="70" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="13" fill="#9aa5a8" text-anchor="start" font-weight="400" >E(x, y) = number of violated relations · 65 536 states · log scale</text><line x1="56" y1="340.0" x2="952.0" y2="340.0" stroke="#283035" stroke-width="0.6"/><text x="50" y="344.0" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="11" fill="#6f7a7d" text-anchor="end" font-weight="400" >1</text><line x1="56" y1="280.0" x2="952.0" y2="280.0" stroke="#283035" stroke-width="0.6"/><text x="50" y="284.0" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="11" fill="#6f7a7d" text-anchor="end" font-weight="400" >10</text><line x1="56" y1="220.0" x2="952.0" y2="220.0" stroke="#283035" stroke-width="0.6"/><text x="50" y="224.0" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="11" fill="#6f7a7d" text-anchor="end" font-weight="400" >100</text><line x1="56" y1="160.0" x2="952.0" y2="160.0" stroke="#283035" stroke-width="0.6"/><text x="50" y="164.0" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="11" fill="#6f7a7d" text-anchor="end" font-weight="400" >1 000</text><line x1="56" y1="100.0" x2="952.0" y2="100.0" stroke="#283035" stroke-width="0.6"/><text x="50" y="104.0" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="11" fill="#6f7a7d" text-anchor="end" font-weight="400" >10 000</text><rect x="72.0" y="195.50560208128903" width="21.2" height="144.49439791871097" rx="2" fill="#62d5cc" stroke="#62d5cc"/><text x="82.6" y="360" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="11.5" fill="#62d5cc" text-anchor="middle" font-weight="400" >0</text><text x="208.6" y="360" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="11.5" fill="#9aa5a8" text-anchor="middle" font-weight="400" >5</text><rect x="248.4" y="311.37272471682024" width="21.2" height="28.627275283179745" rx="2" fill="#171c1f" stroke="#283035"/><text x="259.0" y="360" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="11.5" fill="#9aa5a8" text-anchor="middle" font-weight="400" >7</text><rect x="273.6" y="259.4546391506676" width="21.2" height="80.54536084933237" rx="2" fill="#171c1f" stroke="#283035"/><rect x="298.79999999999995" y="239.67412852385695" width="21.2" height="100.32587147614305" rx="2" fill="#171c1f" stroke="#283035"/><rect x="324.0" y="212.17997389029964" width="21.2" height="127.82002610970036" rx="2" fill="#171c1f" stroke="#283035"/><text x="334.6" y="360" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="11.5" fill="#9aa5a8" text-anchor="middle" font-weight="400" >10</text><rect x="349.2" y="190.8567144111052" width="21.2" height="149.1432855888948" rx="2" fill="#171c1f" stroke="#283035"/><rect x="374.4" y="173.8373604354317" width="21.2" height="166.1626395645683" rx="2" fill="#171c1f" stroke="#283035"/><rect x="399.59999999999997" y="158.38350232245824" width="21.2" height="181.61649767754176" rx="2" fill="#171c1f" stroke="#283035"/><rect x="424.8" y="143.3709631621722" width="21.2" height="196.6290368378278" rx="2" fill="#171c1f" stroke="#283035"/><rect x="450.0" y="130.99332111408788" width="21.2" height="209.00667888591212" rx="2" fill="#171c1f" stroke="#283035"/><text x="460.6" y="360" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="11.5" fill="#9aa5a8" text-anchor="middle" font-weight="400" >15</text><rect x="475.2" y="120.160992723504" width="21.2" height="219.839007276496" rx="2" fill="#171c1f" stroke="#283035"/><rect x="500.4" y="113.42408690391343" width="21.2" height="226.57591309608657" rx="2" fill="#171c1f" stroke="#283035"/><rect x="525.5999999999999" y="108.30793534845773" width="21.2" height="231.69206465154227" rx="2" fill="#171c1f" stroke="#283035"/><rect x="550.8" y="105.24117362690097" width="21.2" height="234.75882637309903" rx="2" fill="#171c1f" stroke="#283035"/><rect x="576.0" y="105.50377003025656" width="21.2" height="234.49622996974344" rx="2" fill="#171c1f" stroke="#283035"/><text x="586.6" y="360" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="11.5" fill="#9aa5a8" text-anchor="middle" font-weight="400" >20</text><rect x="601.1999999999999" y="107.76874299923412" width="21.2" height="232.23125700076588" rx="2" fill="#171c1f" stroke="#283035"/><rect x="626.4" y="113.57281330112838" width="21.2" height="226.42718669887162" rx="2" fill="#171c1f" stroke="#283035"/><rect x="651.6" y="121.91927486927906" width="21.2" height="218.08072513072094" rx="2" fill="#171c1f" stroke="#283035"/><rect x="676.8" y="132.02354069264248" width="21.2" height="207.97645930735752" rx="2" fill="#171c1f" stroke="#283035"/><rect x="702.0" y="145.269239931151" width="21.2" height="194.730760068849" rx="2" fill="#171c1f" stroke="#283035"/><text x="712.6" y="360" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="11.5" fill="#9aa5a8" text-anchor="middle" font-weight="400" >25</text><rect x="727.1999999999999" y="161.61232878401808" width="21.2" height="178.38767121598192" rx="2" fill="#171c1f" stroke="#283035"/><rect x="752.4" y="181.51155336975404" width="21.2" height="158.48844663024596" rx="2" fill="#171c1f" stroke="#283035"/><rect x="777.6" y="203.00192627778702" width="21.2" height="136.99807372221298" rx="2" fill="#171c1f" stroke="#283035"/><rect x="802.8" y="224.5432428362871" width="21.2" height="115.4567571637129" rx="2" fill="#171c1f" stroke="#283035"/><rect x="828.0" y="260.66684231596486" width="21.2" height="79.33315768403516" rx="2" fill="#171c1f" stroke="#283035"/><text x="838.6" y="360" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="11.5" fill="#9aa5a8" text-anchor="middle" font-weight="400" >30</text><rect x="853.1999999999999" y="289.2941175991446" width="21.2" height="50.70588240085541" rx="2" fill="#171c1f" stroke="#283035"/><rect x="878.4" y="311.37272471682024" width="21.2" height="28.627275283179745" rx="2" fill="#171c1f" stroke="#283035"/><rect x="903.6" y="338" width="21.2" height="2" rx="2" fill="#171c1f" stroke="#283035"/><rect x="928.8" y="338" width="21.2" height="2" rx="2" fill="#171c1f" stroke="#283035"/><text x="939.4" y="360" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="11.5" fill="#9aa5a8" text-anchor="middle" font-weight="400" >34</text><text x="82.6" y="185.50560208128903" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="13" fill="#62d5cc" text-anchor="middle" font-weight="600" >256</text><text x="170.8" y="300" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="12" fill="#b88352" text-anchor="middle" font-weight="400" >gap 1…6 empty</text><text x="944" y="398" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-size="12.5" fill="#6f7a7d" text-anchor="end" font-weight="400" >kernel = graph of the S-box (256 states) · gap 7 · top 34 · ε⋆ = 2/41 · rate 27/41</text></svg>
+<figcaption>Energy census of the AES relations over all 65 536 states, log scale. The 256 zero-energy states are the S-box; nothing lies between E = 1 and E = 6.</figcaption></figure>
+<div class="files"><div class="file"><a href="files/aes-spectrum/aes_spectrum.py">Spectrum and phase oracles</a><small>aes-spectrum/aes_spectrum.py · 2 KB · numpy · writes the QASM</small></div><div class="file"><a href="files/aes-spectrum/aes_sbox_mq.txt">The 39 relations</a><small>aes-spectrum/aes_sbox_mq.txt · 12 KB · GF(2), x0 and y0 least significant</small></div><div class="file"><a href="files/aes-spectrum/verify_sbox_graph.py">S-box graph check</a><small>aes-spectrum/verify_sbox_graph.py · 1 KB · E = 0 is the graph of S</small></div><div class="file"><a href="files/aes-spectrum/aes_parity.qasm">Parity oracles (OpenQASM 2.0)</a><small>aes-spectrum/aes_parity.qasm · 19 KB · 39 gates</small></div><div class="file"><a href="files/aes-spectrum/aes_spectrum_output.txt">Run log</a><small>aes-spectrum/aes_spectrum_output.txt · 789 B</small></div></div>
+</section>
+
+<section id="pqc">
+<div class="num">08 · E0 · COND · OPEN</div>
+<h2>A Singular Post-Quantum Cryptography Solution in Linear Algebra</h2>
+<div class="card">
+<p>The poster is filed here as supplied: <a href="files/pqc/A_Singular_Post_Quantum_Cryptography_Solution_in_Linear_Algebra.pdf">open the PDF</a>. Its statements carry three classes.</p>
+<p><span class="chip e0">E0</span> The kernel layer removes errors exactly: P_E(x + e) = P_E(x) for every e ∈ im K, and ker K is a [125, 47] linear code over 𝔽_q for every prime q &gt; 42.</p>
+<p><span class="chip cond">COND</span> In the hybrid scheme, Adv^Hybrid ≤ Adv^ML-KEM + Adv^AEAD + Adv^PRF: hardness rests on MLWE, as typed in the <a href="https://github.com/nicholaskouns-create/E47-Kartekeya/blob/main/research/e47/UNIFIED_E47_PQC_FORMAL_VERIFICATION_MONOGRAPH_20261121.md">unified PQC monograph</a> and the <a href="/flowshield-pqc-primer.html">FlowShield PQC primer</a>.</p>
+<p><span class="chip open">OPEN</span> The factoring and key-replacement statements. No factorization is executed on this page or in its bundle.</p>
+</div>
+</section>
+
+<section id="files">
+<div class="num">09</div>
+<h2>Files, hashes and how to re-run</h2>
+<p>Everything above is in <a href="https://github.com/nicholaskouns-create/nicholaskouns-create.github.io/blob/main/e47-formalism/files/README.md">the bundle</a>, mirrored in the research corpus at <a href="https://github.com/nicholaskouns-create/E47-Kartekeya/tree/main/research/e47/formalism-2026-11-29">E47-Kartekeya/research/e47/formalism-2026-11-29</a>. <a href="files/MANIFEST.sha256">MANIFEST.sha256</a> fixes every file; <a href="files/manifest.json">manifest.json</a> records the runs.</p>
+<div class="formula warm">python3 quantum-energy/e47_quantum_energy_proof.py      # 56 checks · ≈ 2 s
+python3 paper/verify_distilled.py                       # 91 checks · ≈ 16 s
+python3 field-layer/arrival_check.py                    # 17 checks
+python3 field-layer/accordant_check.py                  #  5 checks (sympy)
+python3 field-layer/accordant_check2.py                 # 12 checks (sympy)
+python3 moment-ladder/e47_moment_ladder_certificate.py  # 18 checks · ≈ 13 s
+cd aes-spectrum &amp;&amp; python3 aes_spectrum.py &amp;&amp; python3 verify_sbox_graph.py</div>
+<div class="tbl"><table><thead><tr><th>file</th><th>bytes</th><th>sha-256</th></tr></thead><tbody><tr><td><a href="https://github.com/nicholaskouns-create/nicholaskouns-create.github.io/blob/main/e47-formalism/files/README.md">README.md</a></td><td>4,691</td><td title="50d1994bb7b0ae000e8c4bdb72b85f0d77a4e175c255b2fb4917b8ad796d6571">50d1994bb7b0ae00…</td></tr><tr><td><a href="files/aes-spectrum/aes_parity.qasm">aes-spectrum/aes_parity.qasm</a></td><td>19,528</td><td title="e87a7b68c2b118132fa01022524f1b989e9fc8697bf9bc7c5a7fcd235a290ac2">e87a7b68c2b11813…</td></tr><tr><td><a href="files/aes-spectrum/aes_sbox_mq.txt">aes-spectrum/aes_sbox_mq.txt</a></td><td>11,929</td><td title="fcea58adb543fc918e056913bce32d18d606f13fb8642c02b0f63a9f7b061b3f">fcea58adb543fc91…</td></tr><tr><td><a href="files/aes-spectrum/aes_spectrum.py">aes-spectrum/aes_spectrum.py</a></td><td>2,426</td><td title="9dc2ef97d0f46631fda8de5d03f1eb217fcd907bd13aaf0283e73220d954ede4">9dc2ef97d0f46631…</td></tr><tr><td><a href="files/aes-spectrum/aes_spectrum_output.txt">aes-spectrum/aes_spectrum_output.txt</a></td><td>789</td><td title="b766e257c338b1a15b7bb46967de49f489a122ef3bb0b6e7a6ce53823de0bf6d">b766e257c338b1a1…</td></tr><tr><td><a href="files/aes-spectrum/verify_sbox_graph.py">aes-spectrum/verify_sbox_graph.py</a></td><td>1,474</td><td title="6491de2562b7b379c4f6f37d5ff9d84b0d6f50ca07209079a42ddfcbfce27b24">6491de2562b7b379…</td></tr><tr><td><a href="files/aes-spectrum/verify_sbox_graph_output.txt">aes-spectrum/verify_sbox_graph_output.txt</a></td><td>94</td><td title="ba2d63492b0b95af75d28dceb55cd0727dfb26c999efd12ba48d6272033e7370">ba2d63492b0b95af…</td></tr><tr><td><a href="files/field-layer/accordant_check.py">field-layer/accordant_check.py</a></td><td>3,185</td><td title="6800fffb7971021914d0679aedc2fa50d8cb4acf684f332724861cf925be423b">6800fffb79710219…</td></tr><tr><td><a href="files/field-layer/accordant_check2.py">field-layer/accordant_check2.py</a></td><td>5,083</td><td title="35c569d8552e858f8c86c75ed907f67726ac5e22cfeabbf2335108101ae4a40e">35c569d8552e858f…</td></tr><tr><td><a href="files/field-layer/accordant_check2_output.txt">field-layer/accordant_check2_output.txt</a></td><td>783</td><td title="d1a584fef9170a1e92ea2b8242f920e26c3016c3f8091643d1304c9e43ee8a8d">d1a584fef9170a1e…</td></tr><tr><td><a href="files/field-layer/accordant_check_output.txt">field-layer/accordant_check_output.txt</a></td><td>403</td><td title="038a55007636544f3f7262cd34c125fa93480ed295d46d0601183888c1a852ef">038a55007636544f…</td></tr><tr><td><a href="files/field-layer/arrival_check.py">field-layer/arrival_check.py</a></td><td>4,181</td><td title="8d918786662ae644915e45e84dd09bb298f0009512428a2dd5cf5c33305555f2">8d918786662ae644…</td></tr><tr><td><a href="files/field-layer/arrival_check_output.txt">field-layer/arrival_check_output.txt</a></td><td>798</td><td title="cd0f06a637791a300b0623ca9ebcc5e4638599811af47f6a1b0b6f256fe7f1f6">cd0f06a637791a30…</td></tr><tr><td><a href="files/figures/fig_aes.svg">figures/fig_aes.svg</a></td><td>7,438</td><td title="b29487d7e5fc1946c920ff78a4081b6b91302e00dc3ed6d36bb20b3755b024e1">b29487d7e5fc1946…</td></tr><tr><td><a href="files/figures/fig_census.svg">figures/fig_census.svg</a></td><td>4,852</td><td title="f54e5d6636d102cabc9d48aec2f1d9c653221eabc02286142d22d3f4b4e7d512">f54e5d6636d102ca…</td></tr><tr><td><a href="files/figures/fig_chain.svg">figures/fig_chain.svg</a></td><td>4,910</td><td title="87b4024d7427dea94020f5aa28407683f547f42f51e5563ad074c4ac44ef3b4b">87b4024d7427dea9…</td></tr><tr><td><a href="files/figures/fig_energy.svg">figures/fig_energy.svg</a></td><td>3,878</td><td title="e9a7033a53c4351c2cf55cf83b7c2a8788a6df7a4c81aa523a0fa64a12e6fc3d">e9a7033a53c4351c…</td></tr><tr><td><a href="files/figures/make_figures.py">figures/make_figures.py</a></td><td>10,979</td><td title="678731f0be04f86703e049ad236b4aaaa5b4743db26f3aea87dd78096abb7018">678731f0be04f867…</td></tr><tr><td><a href="files/figures/paper/paper_fig1_generating_chain.pdf">figures/paper/paper_fig1_generating_chain.pdf</a></td><td>15,486</td><td title="7d105baf3ddd25195c9c28d562cff9a68f40242a2c08b4b4ccee3bcdaf33d923">7d105baf3ddd2519…</td></tr><tr><td><a href="files/figures/paper/paper_fig1_generating_chain.png">figures/paper/paper_fig1_generating_chain.png</a></td><td>67,491</td><td title="169dbafb5a60bbce584faa22a1bd65a5fff3b57e148a1d0b0bc1257cc7df35eb">169dbafb5a60bbce…</td></tr><tr><td><a href="files/figures/paper/paper_fig1_generating_chain.svg">figures/paper/paper_fig1_generating_chain.svg</a></td><td>113,271</td><td title="4a64d16b11115e3d59bf47510d9f651c7d037f1062538780204a34e633b45497">4a64d16b11115e3d…</td></tr><tr><td><a href="files/figures/paper/paper_fig1_generating_chain.tex">figures/paper/paper_fig1_generating_chain.tex</a></td><td>2,396</td><td title="93482590ab9a678d6a9e5c50b0271cd9be303e5f94ffc6181c1cc0750edbc0ba">93482590ab9a678d…</td></tr><tr><td><a href="files/figures/paper/paper_fig2_casimir_census.pdf">figures/paper/paper_fig2_casimir_census.pdf</a></td><td>8,589</td><td title="b0bc9953b83fca916499abc33e2db7080a6d1d9f2973baa233e5457de13e5252">b0bc9953b83fca91…</td></tr><tr><td><a href="files/figures/paper/paper_fig2_casimir_census.png">figures/paper/paper_fig2_casimir_census.png</a></td><td>20,975</td><td title="33669a60abd9e1a14d32e85161b32482b7aa5ec16f172dc5127a8d4eb0b91282">33669a60abd9e1a1…</td></tr><tr><td><a href="files/figures/paper/paper_fig2_casimir_census.svg">figures/paper/paper_fig2_casimir_census.svg</a></td><td>35,781</td><td title="3ff277cfcd22c9a15d198c551428b00439f8ff520a84c2e694976c53fe0a2717">3ff277cfcd22c9a1…</td></tr><tr><td><a href="files/figures/paper/paper_fig2_casimir_census.tex">figures/paper/paper_fig2_casimir_census.tex</a></td><td>1,454</td><td title="119bc5564af8904244cb08a075b1c963c2fa8492bc7e28655917d46e45ad18fe">119bc5564af89042…</td></tr><tr><td><a href="files/moment-ladder/E47_MOMENT_LADDER_CERTIFICATE.json">moment-ladder/E47_MOMENT_LADDER_CERTIFICATE.json</a></td><td>11,125</td><td title="7f56c34dffee87c439bae42e38b62a511899f6fb4fbd490c4f4caa8c5159e7d5">7f56c34dffee87c4…</td></tr><tr><td><a href="https://github.com/nicholaskouns-create/nicholaskouns-create.github.io/blob/main/e47-formalism/files/moment-ladder/The_Moment_Ladder.md">moment-ladder/The_Moment_Ladder.md</a></td><td>12,841</td><td title="6057d3dcb0b0dfd7f943fc750a6c63749ef1a4f17d21051a1e80070e14578110">6057d3dcb0b0dfd7…</td></tr><tr><td><a href="files/moment-ladder/e47_moment_ladder_certificate.py">moment-ladder/e47_moment_ladder_certificate.py</a></td><td>14,592</td><td title="1550922d48188f02c778b0b8c712e81065a6da45e54c3db0b459b81613cd1818">1550922d48188f02…</td></tr><tr><td><a href="files/moment-ladder/e47_moment_ladder_certificate_output.txt">moment-ladder/e47_moment_ladder_certificate_output.txt</a></td><td>1,089</td><td title="bc9c01ec320f355087682dd39477f3d6d708b1cdb48d253898ff00e003aecb80">bc9c01ec320f3550…</td></tr><tr><td><a href="files/paper/The_Kouns_Killion_Paradigm_distilled.pdf">paper/The_Kouns_Killion_Paradigm_distilled.pdf</a></td><td>108,669</td><td title="60bf94d43be013dbec35e2af9f06365d889e1e1a251a3f9fda26aaae0aa83cc3">60bf94d43be013db…</td></tr><tr><td><a href="files/paper/paper.tex">paper/paper.tex</a></td><td>45,091</td><td title="e293832b21456b7e4d1ec9a11663a1942b8624cc30f402aef55f830dbbaf0ee1">e293832b21456b7e…</td></tr><tr><td><a href="files/paper/verify_distilled.py">paper/verify_distilled.py</a></td><td>13,097</td><td title="aa22602cabeb8eee822950823e46f07937a30275d12435406882131f70e41d7a">aa22602cabeb8eee…</td></tr><tr><td><a href="files/paper/verify_distilled_output.txt">paper/verify_distilled_output.txt</a></td><td>130</td><td title="78b15b74953c109092d909ea1040bbed8bb76ec68f83e0e9189d356598c9c59f">78b15b74953c1090…</td></tr><tr><td><a href="files/pqc/A_Singular_Post_Quantum_Cryptography_Solution_in_Linear_Algebra.pdf">pqc/A_Singular_Post_Quantum_Cryptography_Solution_in_Linear_Algebra.pdf</a></td><td>175,148</td><td title="1ad8b3a717617362a16355718fa590cd1866345af8f246706a4a2a3e1389193d">1ad8b3a717617362…</td></tr><tr><td><a href="files/quantum-energy/e47_quantum_energy_proof.pdf">quantum-energy/e47_quantum_energy_proof.pdf</a></td><td>151,954</td><td title="db9eb1a6cf33f40edc223e85b84d76513b3d4459f1c2e31735d122091bc2694f">db9eb1a6cf33f40e…</td></tr><tr><td><a href="files/quantum-energy/e47_quantum_energy_proof.py">quantum-energy/e47_quantum_energy_proof.py</a></td><td>17,535</td><td title="64d312f30130165cebd06125c0d3d471f96254f0682fc974fa6c0f78659c3613">64d312f30130165c…</td></tr><tr><td><a href="files/quantum-energy/e47_quantum_energy_proof_output.txt">quantum-energy/e47_quantum_energy_proof_output.txt</a></td><td>4,472</td><td title="d9dc37007b6557e8a37375eb9ce6f7c6e9d7ab19f9d26fa645e3d9a6fe1b47a5">d9dc37007b6557e8…</td></tr></tbody></table></div>
+</section>
+
+<section id="boundary">
+<div class="num">10</div>
+<h2>What is proved, what is computed, what is open</h2>
+<div class="boundary">
+<div class="box"><h3 style="color:var(--live)">E0 · proved</h3><ul><li>Spectrum, census and kernel ker K = 5V₂ ⊕ 2V₅, dim 47</li><li>Energy law, ground manifold E₄₇ = ker H, gap 108² g, coercivity</li><li>Optimal step 1/99144 and rate 15/17, with equality only at ε⋆</li><li>Field layer items 1–5 and 7–8; item 9 conditional on H⋆</li><li>Moment ladder parts I–IV</li></ul></div>
+<div class="box"><h3 style="color:var(--lock)">E1 · computed exactly</h3><ul><li>200 / 200 checks re-run on 29 November 2026</li><li>AES census over all 2¹⁶ states; zero set = S-box graph</li><li>Ladder certificate 18 / 18 (rungs ≤ 6 in this run)</li><li>Float cross-checks: heat flow, Γⁿ, thermal limits, Haar mean</li></ul></div>
+<div class="box"><h3 style="color:var(--ghost)">Open</h3><ul><li>A variational principle that derives the moment rule itself; ℱ(P) = Tr[P(H − ½Δ)] selects P₆ + P₃₀ once H = K² is given</li><li>Closure covariance (OBS-ARR-04) and whether M⋆ is nonempty</li><li>Ladder rungs above the search bound (Siegel is ineffective)</li><li>The poster's factoring and key-replacement statements</li><li>No physical identification is claimed</li></ul></div>
+</div>
+</section>
+</main>
+
+<footer class="wrap">
+<nav aria-label="The way back"><a href="/">The Mathematical City</a><a href="/website/">City portal</a><a href="/e47-quantum-energy/">Quantum energy &amp; variational selection</a><a href="/e47-moment-ladder/">Moment Ladder</a><a href="/e47-transport-gradient/">Transport–gradient dynamics</a><a href="/e47-research-portal/">Research portal</a><a href="https://github.com/nicholaskouns-create/E47-Kartekeya/tree/main/research/e47/formalism-2026-11-29">Bundle on GitHub</a></nav>
+<p>The E₄₇ Formalism · E₄₇ corpus of Nicholas Shane Kouns · proof scripts, typesetting and diagrams by Claude (Anthropic), 29 November 2026. Finite algebra, number theory and classical field theory; every number on this page is recomputed by the scripts it links.</p>
+</footer>
+<!-- KKP-GRID-DOOR-1 · doorway to Grid, the live U.S. power-grid monitor (Identity/tools/grid/install_door.py) -->
+<a id="kkp-grid-door" href="https://nicholaskouns-create.github.io/Identity/grid/" title="Grid · live U.S. power-grid monitor with a certified spectral auditor" aria-label="Open Grid, the live U.S. power-grid monitor" style="position:fixed;left:12px;bottom:12px;z-index:2147483000;display:inline-flex;align-items:center;gap:7px;padding:7px 11px;border-radius:999px;background:rgba(9,11,13,.86);border:1px solid rgba(110,223,212,.38);color:#6edfd4;font:600 10px/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.16em;text-decoration:none;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);box-shadow:0 6px 24px rgba(0,0,0,.35)">GRID</a>
+<script src="https://nicholaskouns-create.github.io/Identity/grid/door.js" defer></script>
+<!-- /KKP-GRID-DOOR-1 -->
+</body>
+</html>
