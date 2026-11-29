@@ -1,13 +1,13 @@
 {
-  "collectedAt": "2026-11-28T19:56:38.222500+00:00",
+  "collectedAt": "2026-11-29T07:17:26.258378+00:00",
   "source": "GitHub REST API via scheduled repository workflow",
   "repositories": [
     {
       "name": "E47-Kartekeya",
       "stars": 2,
       "forks": 0,
-      "openIssues": 1,
-      "pushedAt": "2026-11-28T18:54:47Z",
+      "openIssues": 0,
+      "pushedAt": "2026-11-29T01:01:32Z",
       "url": "https://github.com/nicholaskouns-create/E47-Kartekeya"
     },
     {
@@ -15,7 +15,7 @@
       "stars": 1,
       "forks": 0,
       "openIssues": 0,
-      "pushedAt": "2026-11-28T14:53:03Z",
+      "pushedAt": "2026-11-29T05:58:47Z",
       "url": "https://github.com/nicholaskouns-create/nicholaskouns-create.github.io"
     },
     {
@@ -23,7 +23,7 @@
       "stars": 0,
       "forks": 0,
       "openIssues": 0,
-      "pushedAt": "2026-11-25T06:48:35Z",
+      "pushedAt": "2026-11-29T00:30:36Z",
       "url": "https://github.com/nicholaskouns-create/E47-Foundry-Lifetime-Intersection"
     },
     {
@@ -31,7 +31,7 @@
       "stars": 0,
       "forks": 0,
       "openIssues": 0,
-      "pushedAt": "2026-11-27T15:33:38Z",
+      "pushedAt": "2026-11-29T00:30:33Z",
       "url": "https://github.com/nicholaskouns-create/E47-Electroweak-Identities"
     },
     {
@@ -39,7 +39,7 @@
       "stars": 1,
       "forks": 0,
       "openIssues": 1,
-      "pushedAt": "2026-11-25T15:18:44Z",
+      "pushedAt": "2026-11-29T00:30:39Z",
       "url": "https://github.com/nicholaskouns-create/auth-kernel"
     },
     {
@@ -47,7 +47,7 @@
       "stars": 0,
       "forks": 0,
       "openIssues": 1,
-      "pushedAt": "2026-11-25T06:48:37Z",
+      "pushedAt": "2026-11-29T00:30:42Z",
       "url": "https://github.com/nicholaskouns-create/bi-a7-semimetal-proofs"
     },
     {
@@ -55,7 +55,7 @@
       "stars": 0,
       "forks": 0,
       "openIssues": 2,
-      "pushedAt": "2026-11-28T00:07:39Z",
+      "pushedAt": "2026-11-29T00:24:02Z",
       "url": "https://github.com/nicholaskouns-create/Time"
     },
     {
@@ -63,7 +63,7 @@
       "stars": 0,
       "forks": 0,
       "openIssues": 0,
-      "pushedAt": "2026-11-25T06:48:22Z",
+      "pushedAt": "2026-11-29T00:23:50Z",
       "url": "https://github.com/nicholaskouns-create/Genesis"
     },
     {
@@ -71,7 +71,7 @@
       "stars": 0,
       "forks": 0,
       "openIssues": 0,
-      "pushedAt": "2026-11-28T07:05:07Z",
+      "pushedAt": "2026-11-29T00:23:59Z",
       "url": "https://github.com/nicholaskouns-create/Radar"
     },
     {
@@ -79,15 +79,15 @@
       "stars": 0,
       "forks": 0,
       "openIssues": 2,
-      "pushedAt": "2026-11-25T15:18:23Z",
+      "pushedAt": "2026-11-29T00:24:15Z",
       "url": "https://github.com/nicholaskouns-create/tower"
     },
     {
       "name": "Identity",
       "stars": 2,
       "forks": 1,
-      "openIssues": 29,
-      "pushedAt": "2026-11-28T18:56:01Z",
+      "openIssues": 27,
+      "pushedAt": "2026-11-29T07:05:31Z",
       "url": "https://github.com/nicholaskouns-create/Identity"
     },
     {
@@ -95,14 +95,14 @@
       "stars": 0,
       "forks": 0,
       "openIssues": 0,
-      "pushedAt": "2026-11-25T15:18:40Z",
+      "pushedAt": "2026-11-29T00:31:18Z",
       "url": "https://github.com/nicholaskouns-create/Kiliani"
     }
   ],
   "totals": {
     "stars": 6,
     "forks": 1,
-    "openIssues": 36
+    "openIssues": 33
   },
   "traffic": {
     "E47-Kartekeya": {
