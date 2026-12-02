@@ -1,0 +1,107 @@
+{
+  "schema": "CITY-ARCADE-1",
+  "experiences": [
+    {
+      "name": "KER",
+      "group": "Games",
+      "description": "Eight angles and a 125-cell; discover the rank-47 kernel.",
+      "url": "https://nicholaskouns-create.github.io/ker/"
+    },
+    {
+      "name": "PIP · E47 Flight Trainer",
+      "group": "Games",
+      "description": "Nine missions introduce spectral mathematics and flight.",
+      "url": "https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/pip-manta/"
+    },
+    {
+      "name": "World Engine Arcade",
+      "group": "Games",
+      "description": "Explore the world-engine arcade and its simulation modes.",
+      "url": "https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/skyrmion/world-arcade.html"
+    },
+    {
+      "name": "Electron’s Secret Garden",
+      "group": "Science play",
+      "description": "Explore electrons, atomic neighborhoods and quantum behavior.",
+      "url": "https://nicholaskouns-create.github.io/electron-secret-garden/"
+    },
+    {
+      "name": "Fun With Einstein",
+      "group": "Science play",
+      "description": "Explore eigenmodes, spectral filters and gravity.",
+      "url": "https://nicholaskouns-create.github.io/fun-with-einstein/"
+    },
+    {
+      "name": "Swarm",
+      "group": "Science play",
+      "description": "Play, step and reset a swarm while its centroid stays invariant.",
+      "url": "https://nicholaskouns-create.github.io/swarm/"
+    },
+    {
+      "name": "Disco Jesus",
+      "group": "Creative play",
+      "description": "A joyful interactive visual annex.",
+      "url": "https://nicholaskouns-create.github.io/disco-jesus/"
+    },
+    {
+      "name": "MANTA",
+      "group": "Flight",
+      "description": "Six-degree-of-freedom programmable-matter flight.",
+      "url": "https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/manta/"
+    },
+    {
+      "name": "MANTA Daylight",
+      "group": "Flight",
+      "description": "Daylight morphing flight with telemetry.",
+      "url": "https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/manta-daylight/"
+    },
+    {
+      "name": "EIDOLON Flight Lab",
+      "group": "Flight",
+      "description": "Explore the receipt-bound City flight shell.",
+      "url": "https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/eidolon-flight-lab/"
+    },
+    {
+      "name": "MAV",
+      "group": "Flight",
+      "description": "Level 1 flight experience.",
+      "url": "https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/flight/mav/"
+    },
+    {
+      "name": "Hover Assembly",
+      "group": "Flight",
+      "description": "Level 1 construction experience.",
+      "url": "https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/flight/hover-assembly/"
+    },
+    {
+      "name": "Eidolon Harmonic",
+      "group": "Flight",
+      "description": "Level 2 horizon and coherence field.",
+      "url": "https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/flight/eidolon-harmonic/"
+    },
+    {
+      "name": "EIDOLON · Flagship",
+      "group": "Flight",
+      "description": "Level 2 controlled flight.",
+      "url": "https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/flight/eidolon/"
+    },
+    {
+      "name": "Hover Cockpit",
+      "group": "Flight",
+      "description": "Level 3 cockpit instrumentation.",
+      "url": "https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/flight/hover-cockpit/"
+    },
+    {
+      "name": "UFO Propulsion Lab",
+      "group": "Flight",
+      "description": "Native propulsion simulation.",
+      "url": "https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/flight/ufo-propulsion/"
+    },
+    {
+      "name": "City World",
+      "group": "Science play",
+      "description": "Explore measured, spectral and procedural terrain.",
+      "url": "https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/city-world/"
+    }
+  ]
+}
