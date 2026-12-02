@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#08090c">
+  <title>KER · The Mathematical City</title>
+  <meta name="description" content="KER — eight angles, a 125-cell, ker K = 47. Shear a ray, glide the braid, pack the kernel.">
+  <link rel="canonical" href="https://nicholaskouns-create.github.io/ker/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="KER · The Mathematical City">
+  <meta property="og:description" content="Eight angles. A 125-cell. Keep the phase between C=6 and C=30. The win is ker K = 47.">
+  <meta property="og:url" content="https://nicholaskouns-create.github.io/ker/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #08090c; --bone: #e7efe9; --mute: #8ea399; --line: #24312c;
+      --kernel: #3dffe0; --rust: #c45c26; --rust-dim: #3a2218; --paper: #101614;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--ink); color: var(--bone); font-family: "IBM Plex Mono", ui-monospace, monospace; }
+    button { cursor: pointer; border: 1px solid var(--line); background: var(--paper); color: var(--bone); font: inherit; }
+    a { color: var(--kernel); }
+    .city { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; align-items: center; padding: 12px 16px; border-bottom: 1px solid var(--line); }
+    .city a.brand { color: var(--bone); text-decoration: none; letter-spacing: 0.16em; font-size: 11px; }
+    .city nav { display: flex; gap: 14px; flex-wrap: wrap; }
+    .city nav a { color: var(--mute); text-decoration: none; font-size: 12px; }
+    .ker { min-height: 100dvh; padding: 16px 16px 32px; background: radial-gradient(1200px 480px at 50% -10%, rgba(61,255,224,.06), transparent 60%), var(--ink); }
+    .ker-top, .ker-readout, .ker-floors, .ker-tools, .ker-pad { display: flex; align-items: center; }
+    .ker-top { justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    h1 { margin: 0; font-family: "Instrument Serif", Georgia, serif; font-size: 40px; font-weight: 400; letter-spacing: -0.04em; line-height: 0.9; }
+    .ker-kicker, .ker-meta { margin: 4px 0 0; color: var(--mute); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; }
+    .ker-meta { color: var(--bone); letter-spacing: 0.06em; }
+    .ker-readout { gap: 14px; font-variant-numeric: tabular-nums; }
+    .ker-readout span { display: block; color: var(--mute); font-size: 9px; letter-spacing: 0.16em; text-transform: uppercase; }
+    .ker-readout strong { font-weight: 500; font-size: 14px; }
+    .ker-braid { position: relative; height: 28px; margin: 14px 0 8px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .ker-braid i { position: absolute; top: 6px; width: 8px; height: 16px; background: var(--bone); transform: translateX(-50%); }
+    .ker-braid.open i { background: var(--kernel); box-shadow: 0 0 12px var(--kernel); }
+    .ker-braid em { position: absolute; right: 0; top: 6px; color: var(--mute); font-size: 10px; font-style: normal; letter-spacing: 0.14em; text-transform: uppercase; }
+    .ker-stage { display: grid; gap: 12px; }
+    @media (min-width: 880px) { .ker-stage { grid-template-columns: minmax(280px, 420px) minmax(280px, 1fr); align-items: start; } }
+    .ker-floors { justify-content: space-between; margin-bottom: 8px; color: var(--mute); font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; }
+    .ker-floors div, .ker-tools { display: flex; gap: 6px; flex-wrap: wrap; }
+    .ker-floors button { min-width: 44px; min-height: 36px; }
+    .ker-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; aspect-ratio: 1; }
+    .ker-cell { position: relative; min-height: 44px; border: 1px solid var(--line); background: #0c100e; color: var(--bone); padding: 0; }
+    .ker-cell.here { outline: 2px solid var(--bone); outline-offset: -5px; }
+    .ker-cell.known-k { background: #164840; border-color: var(--kernel); }
+    .ker-cell.known-l { background: var(--rust-dim); border-color: #6a3818; }
+    .ker-cell.ray { box-shadow: inset 0 0 0 1px var(--rust); }
+    .ker-cell.ghost { box-shadow: inset 0 0 0 2px var(--bone); }
+    .ker-cell.shut { opacity: 0.22; }
+    .ker-cell.echo::after { content: ""; position: absolute; right: 4px; top: 4px; width: 4px; height: 4px; background: var(--bone); }
+    .ker-cell b { position: absolute; left: 6px; bottom: 4px; font-weight: 500; font-size: 11px; }
+    .ker-scout { position: absolute; width: 5px; height: 5px; background: var(--bone); }
+    .ker-scout.lie { background: var(--rust); }
+    .ker-sino { display: grid; gap: 4px; }
+    .ker-row { display: grid; grid-template-columns: 92px 1fr; gap: 8px; align-items: end; min-height: 44px; padding: 4px 8px; border: 1px solid var(--line); background: var(--paper); }
+    .ker-row.on { border-color: var(--kernel); }
+    .ker-row.packed { color: var(--kernel); }
+    .ker-row > button { border: 0; background: transparent; text-align: left; min-height: 36px; padding: 0; }
+    .ker-row small { display: block; color: var(--mute); font-size: 9px; letter-spacing: 0.12em; }
+    .ker-bins { display: grid; grid-template-columns: repeat(5, 1fr); gap: 3px; align-items: end; height: 36px; }
+    .ker-bins button { height: 36px; padding: 0; border: 0; background: transparent; display: flex; align-items: flex-end; }
+    .ker-bins i { position: relative; display: block; width: 100%; background: rgba(231,239,233,.35); }
+    .ker-bins em { position: absolute; left: 0; right: 0; bottom: 0; background: var(--rust); }
+    .ker-log { min-height: 2.6em; margin: 10px 0 0; color: var(--mute); font-size: 12px; line-height: 1.45; }
+    .ker-tools { margin-top: 12px; }
+    .ker-tools button, .ker-again { flex: 1 1 calc(33% - 6px); min-width: 72px; min-height: 44px; letter-spacing: 0.12em; text-transform: uppercase; font-size: 11px; }
+    .ker-tools button.on { border-color: var(--kernel); color: var(--kernel); }
+    .ker-pad { justify-content: center; gap: 18px; margin-top: 14px; flex-wrap: wrap; }
+    .ker-cross { display: grid; grid-template-columns: 52px 52px 52px; grid-template-areas: ". n ." "w . e" ". s ."; gap: 6px; }
+    .ker-cross button, .ker-z button { min-width: 52px; min-height: 52px; font-size: 11px; letter-spacing: 0.12em; touch-action: none; }
+    .ker-cross button:nth-child(1) { grid-area: n; }
+    .ker-cross button:nth-child(2) { grid-area: w; }
+    .ker-cross button:nth-child(3) { grid-area: e; }
+    .ker-cross button:nth-child(4) { grid-area: s; }
+    .ker-z { display: flex; flex-direction: column; gap: 6px; }
+    .ker-plate { margin-top: 16px; border-top: 1px solid var(--line); padding-top: 14px; }
+    .ker-plate h2 { margin: 0 0 8px; font-family: "Instrument Serif", Georgia, serif; font-size: 28px; font-weight: 400; }
+    .ker-plate dl { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 16px; margin: 0 0 12px; }
+    .ker-plate dt { color: var(--mute); font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; }
+    .ker-plate dd { margin: 2px 0 0; }
+    .ker-seed { display: flex; gap: 8px; align-items: center; margin-top: 14px; color: var(--mute); font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; }
+    .ker-seed input { width: 72px; min-height: 36px; border: 1px solid var(--line); background: var(--ink); color: var(--bone); font: inherit; padding: 0 8px; }
+    .mirror { margin: 18px 0 0; color: var(--mute); font-size: 11px; }
+  </style>
+</head>
+<body>
+  <header class="city">
+    <a class="brand" href="/">THE MATHEMATICAL CITY</a>
+    <nav aria-label="City">
+      <a href="/instruments/">Instruments</a>
+      <a href="/fun-with-einstein/">Einstein</a>
+      <a href="https://github.com/nicholaskouns-create/nicholaskouns-create.github.io/tree/main/ker">Source</a>
+    </nav>
+  </header>
+  <div id="app"></div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
