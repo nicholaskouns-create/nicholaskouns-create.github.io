@@ -1,0 +1,37 @@
+name: LATENT Pages browser validation
+on:
+  push:
+    branches: [main]
+    paths: ['latent/**', '.github/workflows/latent-browser-pages.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Retrieve pinned runtime release
+        run: |
+          curl --fail --location --retry 3 'https://github.com/nicholaskouns-create/Identity/releases/download/dynamic-proof-runtimes-7ceef8f21034/dynamic-proof-runtimes.tar.gz' -o /tmp/latent-runtime.tar.gz
+          echo 'c1aa054879d7fbb0029867d619fa122627469f06595edd5f4b051b738e77ab33  /tmp/latent-runtime.tar.gz' | sha256sum -c -
+      - run: |
+          mkdir -p /tmp/latent-test
+          cp latent/browser-test.cjs /tmp/latent-test/
+          cd /tmp/latent-test
+          npm install --save-exact playwright@1.51.1
+          npx playwright install --with-deps chromium
+      - name: Test static-host install and actual compilers
+        run: |
+          set -o pipefail
+          python3 -m http.server 8765 --bind 127.0.0.1 > /tmp/latent-server.log 2>&1 &
+          node /tmp/latent-test/browser-test.cjs /tmp/latent-runtime.tar.gz 2>&1 | tee /tmp/latent-browser.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: latent-pages-browser-receipts
+          path: /tmp/latent-*.log
