@@ -11,11 +11,11 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        target: [baseline, invariance]
+        target: [baseline, invariance, coq-reals]
     env:
       LATENT_TARGET: ${{ matrix.target }}
     runs-on: ubuntu-24.04
-    timeout-minutes: 40
+    timeout-minutes: 55
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
