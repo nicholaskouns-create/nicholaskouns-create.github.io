@@ -8,6 +8,12 @@ permissions:
   contents: read
 jobs:
   browser:
+    strategy:
+      fail-fast: false
+      matrix:
+        target: [baseline, invariance]
+    env:
+      LATENT_TARGET: ${{ matrix.target }}
     runs-on: ubuntu-24.04
     timeout-minutes: 40
     steps:
@@ -33,5 +39,5 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: latent-pages-browser-receipts
+          name: latent-pages-browser-receipts-${{ matrix.target }}
           path: /tmp/latent-*.log

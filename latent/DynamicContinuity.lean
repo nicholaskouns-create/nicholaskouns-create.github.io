@@ -42,9 +42,4 @@ theorem protected_observable (U V : Nat → X → X) (G : X → X)
   rw [protected_transport U V G h x hx n, iso]
 theorem census : 1+9+25+28+27+22+13 = 125 ∧ 25+22=47 := by decide
 theorem radius_identity : 15+2*1=17 := by decide
-#print axioms transport
-#print axioms moving_idempotent
-#print axioms moving_intertwining
-#print axioms protected_transport
-#print axioms protected_observable
 end E47Dynamic

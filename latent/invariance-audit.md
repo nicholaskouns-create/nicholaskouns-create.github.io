@@ -1,0 +1,2 @@
+# Browser compilation and audit
+The original DynamicContinuity source with its #print axioms commands is preserved as DynamicContinuityAuditSource.lean. The browser compilation copy omits these commands because the archived Lean WASM frontend rejects them in implicit module mode (run 47379753122). This is not an axiom audit. The invariance archive contains a separate native audit module. The CI matrix runs baseline and invariance independently; a compiler pass only covers the actual submitted source.
