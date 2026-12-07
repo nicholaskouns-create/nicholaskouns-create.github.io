@@ -102,6 +102,16 @@
       "status": "published",
       "evidence": "E0",
       "scope": "Compiled finite spectral theorems; public source declaration inventory, not compilation census."
+    },
+    {
+      "id": "e47-casimir-cohomology",
+      "name": "E₄₇ · Weyl characters and Casimir cohomology",
+      "kind": "mathematics",
+      "url": "https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/grid-stability/formal/cohomology/",
+      "source": "https://github.com/nicholaskouns-create/E47-Kartekeya/tree/main/website/interfaces/grid-stability/formal/cohomology",
+      "status": "published",
+      "evidence": "E0",
+      "scope": "Dual-compiled finite cochain homotopy certificate; exact Python cohomology ranks and nonlinear rational witness."
     }
   ]
 }
