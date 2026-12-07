@@ -70,6 +70,17 @@
       "source": "https://github.com/nicholaskouns-create/E47-Kartekeya",
       "status": "published",
       "evidence": "E1"
+    },
+    {
+      "id": "grid-nonlinear-casimir",
+      "name": "Grid · Nonlinear Casimir–Lagrangian bridge",
+      "kind": "mathematics",
+      "url": "https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/grid-stability/bridge.html",
+      "source": "https://github.com/nicholaskouns-create/E47-Kartekeya/tree/main/website/interfaces/grid-stability/formal",
+      "status": "published",
+      "evidence": "E0",
+      "scope": "Dual-compiled conditional invariant; empirical physical recovery coupling not established.",
+      "receipt": "https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/grid-stability/formal/nonlinear-dual-receipt.json"
     }
   ]
 }
