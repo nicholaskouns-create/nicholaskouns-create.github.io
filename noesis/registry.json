@@ -92,6 +92,16 @@
       "evidence": "E1",
       "receipt": "https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/grid-stability/formal/nonlinear-dual-receipt.json",
       "scope": "Dual-compiled conditional mathematical theorem; synthetic numerical witness; measured telemetry coupling NOT_ESTABLISHED"
+    },
+    {
+      "id": "e47-formal-source-index",
+      "name": "E₄₇ · Angular momentum and public proof index",
+      "kind": "mathematics",
+      "url": "https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/grid-stability/formal/cg/",
+      "source": "https://github.com/nicholaskouns-create/E47-Kartekeya/tree/main/website/interfaces/grid-stability/formal/cg",
+      "status": "published",
+      "evidence": "E0",
+      "scope": "Compiled finite spectral theorems; public source declaration inventory, not compilation census."
     }
   ]
 }
