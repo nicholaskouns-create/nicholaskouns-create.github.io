@@ -10,8 +10,8 @@
     },
     {
       "path": "noesis/registry.json",
-      "sha256": "8958c8bb91240906e1da133723b5a0d626cee4da589193aaebe24b6fe1344d39",
-      "bytes": 2810
+      "sha256": "8ce64d1becb8e3ff9d3b25b1e144172ce1e0f38694b7a63693e995a72635d82c",
+      "bytes": 4064
     },
     {
       "path": "noesis/resources.json",
