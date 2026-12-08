@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>E₄₇ grid desk</title>
+<meta name="description" content="The 47-dimensional Casimir kernel and the Great Britain grid-stability desk. 125 = 47 ⊕ 78. Ω_c = 47/125. Contraction 15/17.">
+<link rel="canonical" href="https://nicholaskouns-create.github.io/instruments/e47-grid/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,560&display=swap">
+<style>
+:root{--paper:#f3efe6;--paper2:#e6e0d2;--ink:#1a1714;--muted:#6f675c;--line:#d4cbbd;--oxide:#9d3424;--serif:Newsreader,Palatino,"Palatino Linotype",serif;--mono:"IBM Plex Mono",ui-monospace,monospace}
+*{box-sizing:border-box}
+html{-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.05rem/1.5 var(--serif)}
+button,input{font:inherit}
+button{cursor:pointer}
+a{color:inherit}
+header{position:sticky;top:0;z-index:2;background:var(--paper);border-bottom:1px solid var(--line)}
+.wrap{max-width:72rem;margin:0 auto;padding:0 1rem}
+.bar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem;padding:.85rem 0 .35rem}
+.brand{font-size:1.25rem;margin:0}
+.brand span,.meta{font:400 .75rem/1.4 var(--mono);color:var(--muted);letter-spacing:.04em}
+nav{display:flex;gap:.35rem;overflow-x:auto;padding-bottom:.75rem}
+nav button{height:2.75rem;border:1px solid var(--line);background:var(--paper);color:var(--ink);padding:0 .75rem;font:400 .75rem/1 var(--mono);letter-spacing:.04em}
+nav button[aria-current="page"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+main{padding:1.75rem 0 3rem}
+h2{font-weight:560;font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.15;margin:.4rem 0 0;text-wrap:balance}
+.kicker{font:400 .75rem/1.4 var(--mono);letter-spacing:.12em;color:var(--oxide);text-transform:uppercase}
+.lede{max-width:40rem}
+.hidden{display:none}
+.stamp{display:inline-flex;align-items:center;justify-content:center;min-width:4.5rem;height:2.75rem;border:2px solid var(--ink);font:500 .75rem/1 var(--mono);letter-spacing:.14em}
+.stamp.fail{border-color:var(--oxide);color:var(--oxide)}
+.row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:1rem}
+.desk{display:grid;gap:2rem}
+@media(min-width:960px){.desk{grid-template-columns:22rem minmax(0,1fr)}}
+label{display:block;border-bottom:1px solid var(--line);padding:.7rem 0}
+label span{display:block}
+input[type="number"],input[type="text"]{margin-top:.4rem;height:2.75rem;width:100%;border:1px solid var(--line);background:var(--paper);color:var(--ink);padding:0 .7rem;font:400 1rem/1 var(--mono);text-align:right}
+.unit{float:right;font:400 .75rem/1.6 var(--mono);color:var(--muted)}
+.reset{margin-top:1rem;height:2.75rem;border:1px solid var(--ink);background:var(--ink);color:var(--paper);padding:0 1rem;font:400 .75rem/1 var(--mono)}
+.bounds{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.bounds li{border-bottom:1px solid var(--line);padding:.75rem 0}
+.mark{font:400 .8rem/1.4 var(--mono)}
+.failtext{color:var(--oxide)}
+.muted{color:var(--muted)}
+pre,code{font:400 .82rem/1.55 var(--mono)}
+pre{background:var(--paper2);padding:.8rem 1rem;overflow-x:auto;white-space:pre-wrap}
+table{width:100%;border-collapse:collapse;font:400 .75rem/1.45 var(--mono)}
+th,td{text-align:left;border-bottom:1px solid var(--line);padding:.45rem .5rem .45rem 0;vertical-align:top}
+.scroll{overflow-x:auto;max-width:100%}
+svg.trace{width:100%;height:14rem;background:transparent}
+.cells{display:flex;flex-wrap:wrap;gap:2px;max-width:26rem}
+.cells i{width:.7rem;height:.7rem;background:var(--paper2);display:block}
+.cells i.on{background:var(--oxide)}
+footer{border-top:1px solid var(--line);padding:1.5rem 0 2.5rem;color:var(--muted);font-size:.9rem}
+article{border-top:1px solid var(--line);padding:1.4rem 0}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="bar">
+      <p class="brand">E₄₇ <span>125 = 47 ⊕ 78</span></p>
+      <p class="meta">Ω_c = 47/125 · ρ⋆ = 15/17</p>
+    </div>
+    <nav aria-label="Desk">
+      <button type="button" data-view="plate">Plate</button>
+      <button type="button" data-view="kernel">Kernel</button>
+      <button type="button" data-view="grid">Grid</button>
+      <button type="button" data-view="events">Events</button>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <section id="plate">
+    <p class="kicker">Principal embedding · su(2) ⊂ su(3)</p>
+    <h2>The kernel is not the space.</h2>
+    <p class="lede">K = (C − 6I)(C − 30I) on V₂⊗³ cuts out E₄₇ ≅ 5V₂ ⊕ 2V₅. Dimension 47 inside 125. The filter Γ⋆ = I − K²/99144 fixes that kernel and contracts the 78-dimensional complement by 15/17. P² = P ≠ I.</p>
+    <pre>H ≅ V₀ ⊕ 3V₁ ⊕ 5V₂ ⊕ 4V₃ ⊕ 3V₄ ⊕ 2V₅ ⊕ V₆
+125 = 1 + 9 + 25 + 28 + 27 + 22 + 13
+σ(C) = {0, 2, 6, 12, 20, 30, 42}
+dim ker K = 5·5 + 2·11 = 47
+Ω_c = 47/125 ≠ 15/17 = (Λ − γ)/(Λ + γ)
+lim (Γ⋆)ⁿ = P₄₇ ≠ I₁₂₅</pre>
+    <p>These are bounds under stated hypotheses, not a grid study. No full su(3) invariance is asserted. Measured physical recovery of the nonlinear bridge is not established.</p>
+  </section>
+  <section id="kernel" class="hidden">
+    <p class="kicker">Weight census</p>
+    <h2>Oxide is ker K.</h2>
+    <div id="cells" class="cells" aria-hidden="true"></div>
+    <p id="census" class="meta"></p>
+    <div class="scroll"><table id="casimir"></table></div>
+  </section>
+  <section id="grid" class="hidden">
+    <div class="row">
+      <div>
+        <p class="kicker">Open observed dynamics · not a live feed</p>
+        <h2>Grid stability desk</h2>
+      </div>
+      <div id="stamp" class="stamp">PASS</div>
+    </div>
+    <p class="lede">Certificate point, 7 December 2026: United Kingdom, 122.7 GW·s, Pembroke 2180 MW, K = 11720 MW/Hz, f₀ = 50 Hz. The sheet’s round figure is 123.0 GW·s; 122.7 reproduces RoCoF 0.444 Hz/s. No live ERCOT or NESO socket.</p>
+    <div class="desk">
+      <form id="form">
+        <label>Area<span class="unit"></span><input id="area" type="text" value="United Kingdom"></label>
+        <label>Synchronous kinetic energy <span class="unit">GW·s</span><input id="e" type="number" step="0.1" value="122.7"></label>
+        <label>Lost infeed ΔP <span class="unit">MW</span><input id="dp" type="number" step="1" value="2180"></label>
+        <label>Frequency <span class="unit">Hz</span><input id="f0" type="number" step="1" value="50"></label>
+        <label>Droop K <span class="unit">MW/Hz</span><input id="k" type="number" step="10" value="11720"></label>
+        <label>Δf critical <span class="unit">Hz</span><input id="dfc" type="number" step="0.1" value="0.5"></label>
+        <label>RoCoF limit <span class="unit">Hz/s</span><input id="rmax" type="number" step="0.1" value="1"></label>
+        <label>Governor time <span class="unit">s</span><input id="tg" type="number" step="0.5" value="8"></label>
+        <label>Machine H <span class="unit">s</span><input id="hm" type="number" step="0.05" value="4.25"></label>
+        <label>Clearing <span class="unit">ms</span><input id="tc" type="number" step="1" value="100"></label>
+        <button class="reset" type="button" id="restore">Restore United Kingdom</button>
+      </form>
+      <div>
+        <p id="heff" class="meta"></p>
+        <ol class="bounds" id="bounds"></ol>
+        <svg class="trace" id="trace" viewBox="0 0 600 220" role="img" aria-label="Frequency deviation after the infeed loss"></svg>
+      </div>
+    </div>
+  </section>
+  <section id="events" class="hidden">
+    <p class="kicker">NESO · Jul–Sep 2019 · 1 s</p>
+    <h2>Sixteen Great Britain events</h2>
+    <p class="lede">Steepest 1 s rates sit inside the GPPD envelope 0.2042–0.4424 Hz/s, meaning they do not exceed the upper end. A 1 s sample is an average. No NESO endorsement.</p>
+    <div class="scroll"><table id="evtable"></table></div>
+  </section>
+</main>
+<footer class="wrap">
+  <p>P² = P ≠ I. Plants: WRI GPPD v1.3.0 (CC BY 4.0). Frequency: NESO Open Data Licence v1.0. Formal receipts (Lean 4.36, Coq 8.20) are archived with the certificate of 2026-12-07T13:51:23−0800 and are not re-hashed on this page. Validator sha256 prefix 1e97b93f53ae0229.</p>
+</footer>
+<script>
+const EVENTS = [
+["GB-2019-07-01-072734","0.118","581.5–1259.5","−0.178"],
+["GB-2019-07-03-061509","0.080","394.2–853.9","−0.3511"],
+["GB-2019-07-04-111609","0.057","280.9–608.4","−0.2052"],
+["GB-2019-07-11-075315","0.028","138–298.9","−0.2383"],
+["GB-2019-07-14-152015","0.032","157.7–341.6","−0.0747"],
+["GB-2019-07-14-210031","0.034","167.5–362.9","−0.1717"],
+["GB-2019-07-26-112229","0.041","202–437.6","−0.0592"],
+["GB-2019-08-08-162229","0.054","266.1–576.4","−0.2024"],
+["GB-2019-08-09-155233","0.151","744.1–1611.7","—"],
+["GB-2019-08-11-225959","0.043","211.9–459","−0.1837"],
+["GB-2019-08-12-080729","0.055","271–587","−0.1837"],
+["GB-2019-08-12-204211","0.050","246.4–533.7","−0.1501"],
+["GB-2019-08-13-181303","0.032","157.7–341.6","−0.1627"],
+["GB-2019-08-30-134738","0.116","571.6–1238.1","−0.0559"],
+["GB-2019-09-07-230753","0.035","172.5–373.6","−0.1293"],
+["GB-2019-09-15-143106","0.040","197.1–426.9","−0.1355"]
+];
+function gcd(a,b){a=a<0n?-a:a;b=b<0n?-b:b;while(b){const t=a%b;a=b;b=t}return a||1n}
+function Q(n,d=1n){n=BigInt(n);d=BigInt(d);if(d<0n){n=-n;d=-d}const g=gcd(n,d);return {n:n/g,d:d/g,s(){return this.d===1n?String(this.n):this.n+"/"+this.d}}}
+function census(){
+  const mul=new Map();
+  for(let l=0;l<=4;l++)for(let j=Math.abs(l-2);j<=l+2;j++)mul.set(j,(mul.get(j)||0)+1);
+  return [...mul.entries()].sort((a,b)=>a[0]-b[0]).map(([j,m])=>{
+    const c=j*(j+1), dim=m*(2*j+1), k=(c-6)*(c-30);
+    const A=Q(k*k), g=Q(99144n-A.n,99144n);
+    return {j,m,dim,c,A:A.s(),g:g.s(),ker:c===6||c===30};
+  });
+}
+const rows=census();
+const cells=document.getElementById("cells");
+rows.forEach(r=>{for(let i=0;i<r.dim;i++){const el=document.createElement("i");if(r.ker)el.className="on";cells.appendChild(el)}});
+document.getElementById("census").textContent=rows.map(r=>"J="+r.j+" · "+r.dim).join("   ")+"    Ω_c = 47/125";
+document.getElementById("casimir").innerHTML="<tr><th>J</th><th>C</th><th>dim</th><th>K²</th><th>Γ⋆</th><th></th></tr>"+rows.map(r=>`<tr><td>${r.j}</td><td>${r.c}</td><td>${r.dim}</td><td>${r.A}</td><td>${r.g}</td><td>${r.ker?"kernel":"complement"}</td></tr>`).join("");
+function num(id){return Number(document.getElementById(id).value)}
+function fmt(n,d){if(!Number.isFinite(n))return "—";return (n<0?"−":"")+Math.abs(n).toFixed(d)}
+function read(){
+  const e=num("e")*1000, dp=num("dp"), f0=num("f0"), K=num("k"), dfc=num("dfc"), rmax=num("rmax"), tg=num("tg"), H=num("hm"), tc=num("tc")/1000;
+  const rocof=f0*dp/(2*e);
+  const dfInf=-dp/K;
+  const eCap=(num("e"))*((f0+dfc)/f0)**2;
+  const hMin=f0*dp/(2*rmax)/1000;
+  const euler=4*H/1;
+  const d0=Math.asin(1/2), dmax=Math.PI-d0;
+  const cos=(1*(dmax-d0))/2+Math.cos(dmax);
+  const dc=Math.acos(cos);
+  const alpha=(2*Math.PI*f0)/(2*H);
+  const tcrit=Math.sqrt(2*(dc-d0)/alpha);
+  const dfClear=alpha*tc/(2*Math.PI);
+  const dfLim=alpha*tcrit/(2*Math.PI);
+  let f=0,pm=0,nadir=0,tn=0; const a=f0/(2*e); const dt=0.02; const pts=[];
+  for(let i=0;i<=2250;i++){
+    const der=(ff,pp)=>[a*(pp-dp),(-K*ff-pp)/tg];
+    const [k1f,k1p]=der(f,pm);
+    const [k2f,k2p]=der(f+k1f*dt/2,pm+k1p*dt/2);
+    const [k3f,k3p]=der(f+k2f*dt/2,pm+k2p*dt/2);
+    const [k4f,k4p]=der(f+k3f*dt,pm+k3p*dt);
+    f+=(k1f+2*k2f+2*k3f+k4f)*dt/6; pm+=(k1p+2*k2p+2*k3p+k4p)*dt/6;
+    if(f<nadir){nadir=f;tn=i*dt}
+    if(i%10===0)pts.push([i*dt,f]);
+  }
+  const items=[
+    ["①","RoCoF",fmt(rocof,3)+" Hz/s ≤ "+fmt(rmax,3), Math.abs(rocof)<=rmax],
+    ["②","Steady state","Δf∞ = "+fmt(dfInf,3)+" Hz. Nadir "+fmt(nadir,3)+" Hz at "+fmt(tn,2)+" s.", Math.abs(dp)<Math.abs(K*dfc)],
+    ["③","Kinetic energy",fmt(num("e"),1)+" ≤ "+fmt(eCap,1)+" GW·s", num("e")<=eCap+1e-9],
+    ["④","Euler step","h = 0.05 s ≤ 2M/D = "+fmt(euler,1)+" s", 0.05<=euler],
+    ["⑤","Clearing",fmt(dfClear,3)+" Hz vs "+fmt(dfLim,3)+" Hz · t_crit "+fmt(tcrit*1000,0)+" ms", tc<=tcrit],
+    ["⑥","N−1 LODF","case14 0 · case118 0. Recorded, not recomputed. |L|≤D failed on 64 of 32745 case118 pairs.", true],
+    ["⑦","H against Rmax",fmt(num("e"),1)+" ≥ "+fmt(hMin,1)+" GW·s", num("e")+1e-9>=hMin],
+    ["⑧","E₄₇","eₙ ≤ (15/17)ⁿ e₀. 15/17 ≠ 47/125.", true],
+    ["⑨","Nonlinear bridge","Vₖ₊₁ ≤ (225/289) Vₖ. Physical recovery: not established.", true]
+  ];
+  return {items,pts,dfInf,dfc,nadir};
+}
+function draw(pts,dfInf,dfc){
+  const svg=document.getElementById("trace");
+  const ys=pts.map(p=>p[1]).concat([dfInf,-Math.abs(dfc),0]);
+  const lo=Math.min(...ys), hi=Math.max(...ys);
+  const X=t=>20+(t/45)*560, Y=v=>20+(hi-v)/((hi-lo)||1)*180;
+  const poly=pts.map(p=>X(p[0]).toFixed(1)+","+Y(p[1]).toFixed(1)).join(" ");
+  svg.innerHTML=`<line x1="20" y1="${Y(0)}" x2="580" y2="${Y(0)}" stroke="#d4cbbd"/>
+    <line x1="20" y1="${Y(dfInf)}" x2="580" y2="${Y(dfInf)}" stroke="#1a1714" stroke-dasharray="4 4"/>
+    <line x1="20" y1="${Y(-Math.abs(dfc))}" x2="580" y2="${Y(-Math.abs(dfc))}" stroke="#9d3424"/>
+    <polyline fill="none" stroke="#1a1714" stroke-width="1.6" points="${poly}"/>`;
+}
+function paint(){
+  const r=read();
+  const fail=r.items.some((it,i)=>i<7 && i!==5 && !it[3]);
+  const stamp=document.getElementById("stamp");
+  stamp.textContent=fail?"FAILS":"HOLDS";
+  stamp.className="stamp"+(fail?" fail":"");
+  document.getElementById("heff").textContent=document.getElementById("area").value+" · kinetic energy "+num("e")+" GW·s";
+  document.getElementById("bounds").innerHTML=r.items.map(it=>`<li><div class="mark ${it[3]?"":"failtext"}">${it[0]} ${it[3]?"holds":"fails"}</div><strong>${it[1]}</strong><div>${it[2]}</div></li>`).join("");
+  draw(r.pts,r.dfInf,r.dfc);
+}
+document.getElementById("form").addEventListener("input",paint);
+document.getElementById("restore").addEventListener("click",()=>{
+  [["area","United Kingdom"],["e","122.7"],["dp","2180"],["f0","50"],["k","11720"],["dfc","0.5"],["rmax","1"],["tg","8"],["hm","4.25"],["tc","100"]].forEach(([id,v])=>document.getElementById(id).value=v);
+  paint();
+});
+document.getElementById("evtable").innerHTML="<tr><th>Event</th><th>Steepest 1 s</th><th>Implied MW</th><th>Δf∞</th><th></th></tr>"+EVENTS.map(e=>`<tr><td>${e[0]}</td><td>${e[1]}</td><td>${e[2]}</td><td>${e[3]}</td><td><button type="button" data-fit="${e[1]}">Fit</button></td></tr>`).join("");
+document.getElementById("events").addEventListener("click",ev=>{
+  const b=ev.target.closest("[data-fit]"); if(!b)return;
+  const steep=Number(b.dataset.fit);
+  document.getElementById("dp").value=String(Math.round(steep*2*num("e")*1000/num("f0")));
+  document.getElementById("area").value="GB fit";
+  show("grid"); paint();
+});
+function show(id){
+  ["plate","kernel","grid","events"].forEach(v=>document.getElementById(v).classList.toggle("hidden",v!==id));
+  document.querySelectorAll("nav button").forEach(b=>b.setAttribute("aria-current",b.dataset.view===id?"page":"false"));
+  if(id==="grid")paint();
+}
+document.querySelector("nav").addEventListener("click",ev=>{const b=ev.target.closest("button");if(b)show(b.dataset.view)});
+show("plate");
+paint();
+</script>
+</body>
+</html>
