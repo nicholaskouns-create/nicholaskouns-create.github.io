@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#07090c"/>
+  <g stroke="#ece7dc" stroke-opacity="0.08" fill="none">
+    <path d="M0 48 H1200 M0 96 H1200 M0 144 H1200 M0 192 H1200 M0 240 H1200 M0 288 H1200 M0 336 H1200 M0 384 H1200 M0 432 H1200 M0 480 H1200 M0 528 H1200 M0 576 H1200"/>
+    <path d="M48 0 V630 M96 0 V630 M144 0 V630 M192 0 V630 M240 0 V630 M288 0 V630 M336 0 V630 M384 0 V630 M432 0 V630 M480 0 V630 M528 0 V630 M576 0 V630 M624 0 V630 M672 0 V630 M720 0 V630 M768 0 V630 M816 0 V630 M864 0 V630 M912 0 V630 M960 0 V630 M1008 0 V630 M1056 0 V630 M1104 0 V630 M1152 0 V630"/>
+  </g>
+  <path d="M64 64 H124 V124" fill="none" stroke="#2fbfa8" stroke-width="3"/>
+  <path d="M1136 64 V124 H1076" fill="none" stroke="#2fbfa8" stroke-width="3"/>
+  <path d="M64 566 V506 H124" fill="none" stroke="#2fbfa8" stroke-width="3"/>
+  <path d="M1136 566 H1076 V506" fill="none" stroke="#2fbfa8" stroke-width="3"/>
+  <text x="80" y="150" fill="#2fbfa8" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="18" letter-spacing="4">RECURSIVE INTELLIGENCE</text>
+  <text x="76" y="280" fill="#ece7dc" font-family="Palatino, STIX Two Text, serif" font-size="108">Unbreakable</text>
+  <text x="80" y="350" fill="#ece7dc" fill-opacity="0.8" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="26">rank-47 filter  ·  quinary Fourier  ·  one-time pad</text>
+  <text x="80" y="470" fill="#ece7dc" font-family="Palatino, STIX Two Text, serif" font-size="42">125 → K → 47</text>
+  <text x="80" y="530" fill="#c4a574" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="22">K = (C − 6I)(C − 30I)</text>
+  <text x="900" y="530" fill="#ece7dc" fill-opacity="0.55" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="16">NICHOLAS SHANE KOUNS</text>
+</svg>

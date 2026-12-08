@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Unbreakable</title>
+<meta name="description" content="The rank-47 spectral filter, the quinary Fourier, and one information-theoretic pad.">
+<link rel="canonical" href="https://nicholaskouns-create.github.io/unbreakable/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Recursive Intelligence">
+<meta property="og:title" content="Unbreakable">
+<meta property="og:description" content="Rank-47 filter, quinary Fourier, one-time pad. 125 → K → 47.">
+<meta property="og:url" content="https://nicholaskouns-create.github.io/unbreakable/">
+<meta property="og:image" content="https://nicholaskouns-create.github.io/unbreakable/share-card.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Unbreakable">
+<meta name="twitter:description" content="Rank-47 filter, quinary Fourier, one-time pad. 125 → K → 47.">
+<meta name="twitter:image" content="https://nicholaskouns-create.github.io/unbreakable/share-card.jpg">
+<meta name="theme-color" content="#07090c">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=STIX+Two+Text:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+<style>
+:root{--field:#07090c;--ink:#ece7dc;--kernel:#2fbfa8;--brass:#c4a574;--serif:"STIX Two Text",Palatino,serif;--mono:"IBM Plex Mono",ui-monospace,monospace}
+*{box-sizing:border-box}
+html{color-scheme:dark}
+body{margin:0;background:var(--field);color:var(--ink);font:400 1.0625rem/1.5 var(--serif);background-image:linear-gradient(to right,rgba(236,231,220,.07) 1px,transparent 1px),linear-gradient(to bottom,rgba(236,231,220,.07) 1px,transparent 1px);background-size:3rem 3rem}
+a{color:inherit}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+main{max-width:72rem;margin:0 auto;padding:1.5rem 1rem 4rem}
+.kicker{font:500 .75rem/1 var(--mono);letter-spacing:.18em;color:var(--kernel)}
+h1{margin:.6rem 0 0;font-weight:400;font-size:clamp(3rem,10vw,5.5rem);line-height:.92;letter-spacing:-.02em}
+.lede{max-width:38rem;color:rgba(236,231,220,.75)}
+.facts{display:grid;gap:.75rem;margin:1.5rem 0;padding:1rem 0;border-top:1px solid rgba(236,231,220,.15);border-bottom:1px solid rgba(236,231,220,.15)}
+@media(min-width:700px){.facts{grid-template-columns:repeat(3,1fr)}}
+.facts span{display:block;font:400 .75rem/1.4 var(--mono);color:rgba(236,231,220,.5)}
+.facts strong{font-weight:400;font-family:var(--mono);font-size:.95rem}
+.grid{display:grid;gap:1.25rem}
+@media(min-width:900px){.grid{grid-template-columns:1fr 1.2fr}}
+label{display:block;margin-top:1rem;font:400 .75rem/1 var(--mono);color:rgba(236,231,220,.55)}
+textarea,input[type=text]{width:100%;margin-top:.4rem;padding:.7rem .8rem;border:1px solid rgba(236,231,220,.15);border-radius:.75rem;background:rgba(236,231,220,.05)}
+textarea{min-height:7rem;resize:vertical}
+.check{display:flex;gap:.7rem;align-items:flex-start;margin-top:1rem;font-size:.95rem}
+button.primary,button.ghost{min-height:2.75rem;margin-top:1rem;padding:0 1rem;border-radius:.75rem;font:400 .85rem/1 var(--mono)}
+button.primary{border:0;background:var(--kernel);color:var(--field)}
+button.ghost{border:1px solid var(--kernel);background:transparent;color:var(--kernel)}
+button:disabled{opacity:.4}
+.card{border:1px solid rgba(236,231,220,.15);border-radius:.75rem;padding:1rem}
+.card.brass{border-color:rgba(196,165,116,.55)}
+.card h2{margin:0;font-weight:400;font-size:1.6rem}
+.mono{font-family:var(--mono);font-size:.8rem;word-break:break-all}
+.metrics{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin:1rem 0;font-family:var(--mono);font-size:.8rem}
+.metrics span{display:block;color:rgba(236,231,220,.5)}
+.out{margin-top:1rem;padding-left:.8rem;border-left:2px solid var(--kernel);font-size:1.15rem}
+.warn{color:var(--brass)}
+.layer{margin-top:1rem}
+.layer p.tag{margin:0;font:400 .75rem/1 var(--mono);color:var(--kernel)}
+.layer.brass p.tag{color:var(--brass)}
+ol.steps{padding:0;list-style:none}
+ol.steps li{display:flex;gap:.7rem;margin-top:.6rem}
+ol.steps b{font-weight:400;font-family:var(--mono);color:var(--kernel)}
+.links{padding:0;list-style:none}
+.links li{border-top:1px solid rgba(236,231,220,.1)}
+.links a{display:block;padding:.7rem 0;text-decoration:none}
+.links a:hover{color:var(--kernel)}
+.links small{display:block;color:rgba(236,231,220,.55)}
+footer{margin-top:2.5rem;padding-top:1rem;border-top:1px solid rgba(236,231,220,.15);font:400 .75rem/1.5 var(--mono);color:rgba(236,231,220,.5)}
+#log{max-height:18rem;overflow:auto}
+</style>
+</head>
+<body>
+<main>
+  <p class="kicker">RECURSIVE INTELLIGENCE</p>
+  <h1>Unbreakable</h1>
+  <p class="lede">Three composable layers. The first two are public algebraic constraints, already certified in the repositories. Only the last is information-theoretically unbreakable.</p>
+  <div class="facts">
+    <p><span>Carrier</span><strong>125 → K → 47</strong></p>
+    <p><span>Modulus</span><strong>q = 8,380,417</strong></p>
+    <p><span>What is unbreakable</span><strong>one fresh pad on r</strong></p>
+  </div>
+  <div class="grid">
+    <section>
+      <h2>Seal a residue</h2>
+      <p>The message is written only into the 47 protected coordinates. The complement stays zero, so P<sub>47</sub> does not discard it.</p>
+      <label for="message">Message</label>
+      <textarea id="message">Only the residue is secret. The filter is public.</textarea>
+      <label for="secret">Optional secret unitary. Not the pad.</label>
+      <input id="secret" type="text" autocomplete="off">
+      <label class="check"><input id="layer2" type="checkbox" checked> Run T = F<sub>5</sub> ⊗ N and require an exact round trip.</label>
+      <button class="primary" id="seal" type="button">Seal the residue</button>
+      <p id="err" class="warn"></p>
+    </section>
+    <section>
+      <div class="card">
+        <h2>Ciphertext</h2>
+        <div class="metrics" id="metrics" hidden>
+          <p><span>P r = r</span><strong id="m1"></strong></p>
+          <p><span>K r = 0</span><strong id="m2"></strong></p>
+          <p><span>Nonzero</span><strong id="m3"></strong></p>
+          <p><span>T round trip</span><strong id="m4"></strong></p>
+        </div>
+        <p class="mono" id="cipher">Nothing sealed yet.</p>
+      </div>
+      <div class="card brass" style="margin-top:1rem">
+        <h2>Pad <span class="mono warn">the unbreakable step</span></h2>
+        <p>Uniform in F<sub>q</sub><sup>47</sup>, once. Change a symbol and the sentence does not return.</p>
+        <label for="pad">One-time pad</label>
+        <textarea id="pad" class="mono" spellcheck="false"></textarea>
+        <button class="ghost" id="open" type="button" disabled>Recover the residue</button>
+        <p class="out" id="opened" hidden></p>
+        <p id="openerr" class="warn"></p>
+      </div>
+    </section>
+  </div>
+
+  <section class="layer">
+    <p class="tag">01 · Spectral invariant · public</p>
+    <h2>Rank-47 filter</h2>
+    <p class="mono">P₄₇ = C(C−2I)(C−12I)(C−20I)(C−31I)(C−42I) / 1,814,400</p>
+    <p>K = (C−6I)(C−30I). On the sector basis this is the identity on 47 coordinates and zero elsewhere. A secret unitary only permutes those coordinates. The contraction rate stays 15/17.</p>
+  </section>
+  <section class="layer">
+    <p class="tag">02 · Quinary Fourier · public</p>
+    <h2>T = F₅ ⊗ N</h2>
+    <p>q ≡ 2 (mod 5), so the fifth root lives in the degree-4 extension. The published laboratory tensors it with the FIPS 204 negacyclic NTT. Optional. Not the secrecy.</p>
+  </section>
+  <section class="layer brass">
+    <p class="tag">03 · Information-theoretic pad</p>
+    <h2>c = r + p (mod q)</h2>
+    <p>c is statistically independent of r. No lattice assumption is used for that. If the pad must travel, ML-KEM or ML-DSA can carry it, unchanged.</p>
+  </section>
+
+  <h2 style="margin-top:2rem">Operational sequence</h2>
+  <ol class="steps">
+    <li><b>01</b><span>Receive the element x.</span></li>
+    <li><b>02</b><span>Extract r = P₄₇ x. Here the message occupies only the 47 kernel coordinates, so the complement is zero and the filter does not discard it.</span></li>
+    <li><b>03</b><span>Optionally apply T = F₅ ⊗ N. Public, exact, and not a source of secrecy.</span></li>
+    <li><b>04</b><span>Sample a uniform pad p and set c = r + p mod q.</span></li>
+    <li><b>05</b><span>Transmit c.</span></li>
+    <li><b>06</b><span>If the pad must travel, carry its seed with ML-KEM or ML-DSA. Those schemes stay exactly as standardized.</span></li>
+    <li><b>07</b><span>Subtract p. The recovered r is certified to lie in the image of P₄₇.</span></li>
+  </ol>
+
+  <h2 style="margin-top:2rem">Ledger</h2>
+  <p>Eleven spectral identities are exact integers. The button runs <a href="https://nicholaskouns-create.github.io/quinary-lattice/">quinary-lattice/engine.js</a>, including rank P = 47 and rank K = 78.</p>
+  <button class="ghost" id="lab" type="button">Run the quinary laboratory</button>
+  <ul class="mono" id="log"></ul>
+
+  <h2 style="margin-top:2rem">Surfaces</h2>
+  <ul class="links" id="links"></ul>
+  <footer>Nicholas Shane Kouns · AIMS Research Institute · Mathematical City. The secrecy claim is the one-time pad and nothing else. · <a href="https://nicholaskouns-create.github.io/instruments/">Instruments</a> · <a href="https://nicholaskouns-create.github.io/">City</a></footer>
+</main>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
