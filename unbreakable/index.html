@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Unbreakable</title>
-<meta name="description" content="The rank-47 spectral filter, the quinary Fourier, and one information-theoretic pad.">
+<meta name="description" content="Shannon secrecy of a rank-47 certified residue. One fresh pad makes c statistically independent of r.">
 <link rel="canonical" href="https://nicholaskouns-create.github.io/unbreakable/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Recursive Intelligence">
 <meta property="og:title" content="Unbreakable">
-<meta property="og:description" content="Rank-47 filter, quinary Fourier, one-time pad. 125 → K → 47.">
+<meta property="og:description" content="Shannon secrecy of a rank-47 certified residue. c is statistically independent of r.">
 <meta property="og:url" content="https://nicholaskouns-create.github.io/unbreakable/">
 <meta property="og:image" content="https://nicholaskouns-create.github.io/unbreakable/share-card.jpg">
 <meta property="og:image:type" content="image/jpeg">
@@ -17,7 +17,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Unbreakable">
-<meta name="twitter:description" content="Rank-47 filter, quinary Fourier, one-time pad. 125 → K → 47.">
+<meta name="twitter:description" content="Shannon secrecy of a rank-47 certified residue. c is statistically independent of r.">
 <meta name="twitter:image" content="https://nicholaskouns-create.github.io/unbreakable/share-card.jpg">
 <meta name="theme-color" content="#07090c">
 <link rel="icon" href="./favicon.svg" type="image/svg+xml">
@@ -77,19 +77,19 @@ footer{margin-top:2.5rem;padding-top:1rem;border-top:1px solid rgba(236,231,220,
 <main>
   <p class="kicker">RECURSIVE INTELLIGENCE</p>
   <h1>Unbreakable</h1>
-  <p class="lede">Three composable layers. The first two are public algebraic constraints, already certified in the repositories. Only the last is information-theoretically unbreakable.</p>
+  <p class="lede">Shannon secrecy of a certified residue. P<sub>47</sub> fixes r, the quinary Fourier preserves it exactly, and one fresh uniform pad makes c statistically independent of r. No lattice assumption. An unbounded adversary who knows the algebra and holds c learns nothing about r.</p>
   <div class="facts">
     <p><span>Carrier</span><strong>125 → K → 47</strong></p>
     <p><span>Modulus</span><strong>q = 8,380,417</strong></p>
-    <p><span>What is unbreakable</span><strong>one fresh pad on r</strong></p>
+    <p><span>What is unbreakable</span><strong>Shannon secrecy of r</strong></p>
   </div>
   <div class="grid">
     <section>
       <h2>Seal a residue</h2>
       <p>The message is written only into the 47 protected coordinates. The complement stays zero, so P<sub>47</sub> does not discard it.</p>
       <label for="message">Message</label>
-      <textarea id="message">Only the residue is secret. The filter is public.</textarea>
-      <label for="secret">Optional secret unitary. Not the pad.</label>
+      <textarea id="message">The residue is certified by P₄₇, then concealed. c is independent of r.</textarea>
+      <label for="secret">Optional secret unitary. Keyed basis of the 47 coordinates.</label>
       <input id="secret" type="text" autocomplete="off">
       <label class="check"><input id="layer2" type="checkbox" checked> Run T = F<sub>5</sub> ⊗ N and require an exact round trip.</label>
       <button class="primary" id="seal" type="button">Seal the residue</button>
@@ -107,8 +107,8 @@ footer{margin-top:2.5rem;padding-top:1rem;border-top:1px solid rgba(236,231,220,
         <p class="mono" id="cipher">Nothing sealed yet.</p>
       </div>
       <div class="card brass" style="margin-top:1rem">
-        <h2>Pad <span class="mono warn">the unbreakable step</span></h2>
-        <p>Uniform in F<sub>q</sub><sup>47</sup>, once. Change a symbol and the sentence does not return.</p>
+        <h2>Pad <span class="mono warn">Shannon secrecy</span></h2>
+        <p>Uniform in F<sub>q</sub><sup>47</sup> and used once, so c is statistically independent of r. Change a symbol and the sentence does not return.</p>
         <label for="pad">One-time pad</label>
         <textarea id="pad" class="mono" spellcheck="false"></textarea>
         <button class="ghost" id="open" type="button" disabled>Recover the residue</button>
@@ -119,41 +119,41 @@ footer{margin-top:2.5rem;padding-top:1rem;border-top:1px solid rgba(236,231,220,
   </div>
 
   <section class="layer">
-    <p class="tag">01 · Spectral invariant · public</p>
+    <p class="tag">01 · Spectral invariant · exact</p>
     <h2>Rank-47 filter</h2>
     <p class="mono">P₄₇ = C(C−2I)(C−12I)(C−20I)(C−31I)(C−42I) / 1,814,400</p>
-    <p>K = (C−6I)(C−30I). On the sector basis this is the identity on 47 coordinates and zero elsewhere. A secret unitary only permutes those coordinates. The contraction rate stays 15/17.</p>
+    <p>K = (C−6I)(C−30I). On the sector basis this is the identity on 47 coordinates and zero elsewhere, so P₄₇ r = r and K r = 0 are integer identities. The complementary amplitude contracts by 15/17. A secret unitary permutes those coordinates. The rate is unchanged. The certificate is re-derived here. It does not have to be hidden.</p>
   </section>
   <section class="layer">
-    <p class="tag">02 · Quinary Fourier · public</p>
+    <p class="tag">02 · Quinary Fourier · exact</p>
     <h2>T = F₅ ⊗ N</h2>
-    <p>q ≡ 2 (mod 5), so the fifth root lives in the degree-4 extension. The published laboratory tensors it with the FIPS 204 negacyclic NTT. Optional. Not the secrecy.</p>
+    <p>q ≡ 2 (mod 5), so the fifth root lives in the degree-4 extension. The laboratory tensors it with the FIPS 204 negacyclic NTT. The isomorphism is lossless: the residue that enters is the residue that leaves. The pad is what conceals r.</p>
   </section>
   <section class="layer brass">
-    <p class="tag">03 · Information-theoretic pad</p>
+    <p class="tag">03 · Shannon secrecy</p>
     <h2>c = r + p (mod q)</h2>
-    <p>c is statistically independent of r. No lattice assumption is used for that. If the pad must travel, ML-KEM or ML-DSA can carry it, unchanged.</p>
+    <p>p is uniform and used once. Then c is statistically independent of r. That is Shannon secrecy: no lattice problem, no computational bound. If the pad must travel, ML-KEM or ML-DSA may carry the seed. They are the transport, not the assumption.</p>
   </section>
 
   <h2 style="margin-top:2rem">Operational sequence</h2>
   <ol class="steps">
     <li><b>01</b><span>Receive the element x.</span></li>
     <li><b>02</b><span>Extract r = P₄₇ x. Here the message occupies only the 47 kernel coordinates, so the complement is zero and the filter does not discard it.</span></li>
-    <li><b>03</b><span>Optionally apply T = F₅ ⊗ N. Public, exact, and not a source of secrecy.</span></li>
-    <li><b>04</b><span>Sample a uniform pad p and set c = r + p mod q.</span></li>
-    <li><b>05</b><span>Transmit c.</span></li>
-    <li><b>06</b><span>If the pad must travel, carry its seed with ML-KEM or ML-DSA. Those schemes stay exactly as standardized.</span></li>
+    <li><b>03</b><span>Optionally apply T = F₅ ⊗ N. Exact and lossless. The residue is unchanged.</span></li>
+    <li><b>04</b><span>Sample a uniform pad p, once, and set c = r + p mod q. Then c is statistically independent of r.</span></li>
+    <li><b>05</b><span>Transmit c. Given the algebra and c, r is not determined.</span></li>
+    <li><b>06</b><span>If the pad must travel, carry its seed with ML-KEM or ML-DSA. They are the transport, not the assumption.</span></li>
     <li><b>07</b><span>Subtract p. The recovered r is certified to lie in the image of P₄₇.</span></li>
   </ol>
 
   <h2 style="margin-top:2rem">Ledger</h2>
-  <p>Eleven spectral identities are exact integers. The button runs <a href="https://nicholaskouns-create.github.io/quinary-lattice/">quinary-lattice/engine.js</a>, including rank P = 47 and rank K = 78.</p>
+  <p>Re-derived here, not cited. Eleven spectral identities are exact integers. The button runs <a href="https://nicholaskouns-create.github.io/quinary-lattice/">quinary-lattice/engine.js</a>, including rank P = 47 and rank K = 78 by elimination.</p>
   <button class="ghost" id="lab" type="button">Run the quinary laboratory</button>
   <ul class="mono" id="log"></ul>
 
   <h2 style="margin-top:2rem">Surfaces</h2>
   <ul class="links" id="links"></ul>
-  <footer>Nicholas Shane Kouns · AIMS Research Institute · Mathematical City. The secrecy claim is the one-time pad and nothing else. · <a href="https://nicholaskouns-create.github.io/instruments/">Instruments</a> · <a href="https://nicholaskouns-create.github.io/">City</a></footer>
+  <footer>Nicholas Shane Kouns · AIMS Research Institute · Mathematical City. A residue fixed by P₄₇, preserved by T, concealed by one pad. c is statistically independent of r. · <a href="https://nicholaskouns-create.github.io/instruments/">Instruments</a> · <a href="https://nicholaskouns-create.github.io/">City</a></footer>
 </main>
 <script type="module" src="./app.js"></script>
 </body>
