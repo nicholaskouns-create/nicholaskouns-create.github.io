@@ -30,8 +30,8 @@
     },
     {
       "path": "flowshield.html",
-      "sha256": "233188bedff087c6839bb47c2486b8ef823ce4426425394714bc4af10138dc80",
-      "bytes": 13602
+      "sha256": "dbb899e00da381643cae026e7a0ee9890f63fc314f2153e71890944ee6d97349",
+      "bytes": 30038
     },
     {
       "path": "flowshield-engine.js",
