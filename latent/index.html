@@ -33,4 +33,6 @@ $('invariantload').onclick=async()=>{if(busy)return;try{const p=await readInv();
 $('invariantpair').onclick=()=>task(async()=>{const p=await readInv(),tests=[];for(const [kind,name] of [['lean','Invariance.lean'],['coq','Invariance.v']]){try{tests.push({name,...await check(kind,p[name])});}catch(e){tests.push({name,engine:kind,outcome:'error',diagnostic:String(e)});}}return {outcome:tests.every(t=>t.outcome==='accepted')?'pass':'fail',archiveSha256:invSha,tests};});
 </script>
 <aside id="e47-stability-research-20261206" style="margin:1rem auto;padding:1rem;max-width:70rem;border:1px solid currentColor;border-radius:.5rem"><a href="https://nicholaskouns-create.github.io/unified/grid-stability-formalism/" style="color:inherit">E₄₇ · Power-system stability and spectral convergence — formalism, exact data and diagrams</a></aside>
+
+<aside style="padding:1rem;margin:1rem auto;max-width:72ch"><a href="https://nicholaskouns-create.github.io/invariant-truth/">The Invariant Truth of Recursive Transformation</a> · Twenty-domain companion proof and reproducible evidence.</aside>
 </body></html>
