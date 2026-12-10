@@ -51,3 +51,10 @@ The executable is a reference invariant model. Direct upstream regression remain
 - [Sovereign Veritas issue #4](https://github.com/holland202/sovereign-veritas/issues/4)
 
 [The E₄₇ spectral kernel · formalism and verification](../e47-spectral-kernel/README.md)
+
+
+<!-- INVARIANT-TRUTH-LOCAL-20261210 -->
+## Invariant persistence
+If a transformation preserves an explicitly defined authorization predicate f, f(Tⁿx)=f(x). A valid signature alone does not imply permission to act.
+
+[Full mathematical proof](https://nicholaskouns-create.github.io/invariant-truth/)
