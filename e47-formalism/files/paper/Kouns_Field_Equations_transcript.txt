@@ -1,0 +1,786 @@
+# The Kouns Field Equations — text transcript
+
+Nicholas Shane Kouns, DO · AIMS Research Institute · 11 December 2026
+
+This is an extracted text transcript of the 17-page monograph. Mathematical typography and figure graphics are not reproduced faithfully by PDF text extraction; consult the typeset edition for exact layout. The accompanying Python and JSON are separate original artifacts.
+
+<PARSED TEXT FOR PAGE: 1 / 17>
+AIMS RESEARCH INSTITUTE / KKP-R
+
+
+
+
+The Kouns
+Field Equations
+First-principles construction of recursive
+informational geometrodynamics
+
+
+
+Nicholas Shane Kouns, DO
+Research monograph prepared from the author’s supplied documented forms
+11 December 2026
+
+
+
+
+                                      H = V2⊗3 = E47 ⊕ E78
+                               Σ −→ Γ −→ Λ −→ Ψ −→ Ωe −→ α
+                                                 47        15
+                            dim E47 = 47,  Ωc =     ,  r∗ = .
+                                                125        17
+
+
+
+
+DERIVATION / COMPUTATION / QUANTUM SIMULATION
+29 executed checks passed. Symbolic algebra, spin-2 matrices, eight-qubit dilation, density-matrix
+evolution, cosmological integration and a Schrödinger–Poisson analog.
+<PARSED TEXT FOR PAGE: 2 / 17>
+AIMS RESEARCH INSTITUTE — KKP-R                                                     FIELD EQUATIONS
+
+
+Abstract
+
+The Kouns field equations are organized here as three complementary levels: recursive informational
+dynamics, covariant spacetime dynamics, and finite-dimensional spectral stabilization. We preserve
+the supplied expressions as historical definitions, then construct an explicit variational realization
+using a nonminimally coupled scalar, a Dirac field, and an optional 125-component internal field. The
+metric variation yields the Kouns modified Einstein form with effective coupling κ/F and vacuum term
+κV /F , including the derivative terms required when F varies. The scalar and spinor equations follow
+from independent variations; their differential identities enforce the Bianchi compatibility relation. A
+vector-valued completion of the Continuity Recursion Field (CRF) is presented without identifying its
+divergence law with the full Einstein equation. The exact SU (2) carrier V2⊗3 yields a rank-47 spectral
+projector, an optimal linear contraction 15/17, and a selector-squared gap of 11664. A moving-projector
+connection, an eight-qubit unitary dilation and a trace-preserving reset channel are derived. The
+weak-field, nonrelativistic reduction gives a Schrödinger–Newton system subject to explicit assumptions.
+A new computational run passes 29 checks, including exact symbolic identities, nonminimal FLRW
+constraint propagation and quantum-state evolution. The physical identification of information with
+mass or gravity, and a unique microscopic-to-metric constitutive law, remain model hypotheses. No
+empirical or hardware quantum experiment is claimed.
+
+
+Contents
+
+Abstract                                                                                               1
+
+1 Premises, notation and status of the equations                                                       2
+
+2 Recursive informational dynamics                                                                     2
+
+3 Variational Kouns modified Einstein field equations                                                  4
+
+4 Continuity Recursion Field: covariant completion                                                     6
+
+5 The exact E47 spectral field                                                                         7
+
+6 Quantum realization and recursive continuity                                                         9
+
+7 Dirac analogue and gravitational nonrelativistic limit                                             11
+
+8 Independent continuum computations                                                                 12
+
+9 Computational certificate and reproducibility                                                      14
+
+10 Unified system and research consequences                                                          15
+
+
+
+
+                                                   1
+<PARSED TEXT FOR PAGE: 3 / 17>
+AIMS RESEARCH INSTITUTE — KKP-R                                                            FIELD EQUATIONS
+
+
+1     Premises, notation and status of the equations
+
+Axioms used in this construction. (A1) Informational primacy is a physical postulate: information
+is the proposed underlying state variable. (A2) Continuity requires differentiable transitions where
+continuum derivatives are used. (A3) The internal carrier is V2⊗3 with the diagonal SU (2) action. (A4) A
+positive quadratic spectral cost governs the proposed relaxation. (A5) A local diffeomorphism-invariant
+effective action, with metric and scalar independent at variation, is chosen to realize the documented
+gravitational and fermionic equations. A3–A5 are explicit mathematical modeling assumptions; A5 is a
+new constructive choice, not an inference from A1 alone.
+Use units ℏ = c = 1, signature (−, +, +, +), κ = 8πG > 0, □ = ∇µ ∇µ , and the curvature convention
+yielding G00 = 3H 2 in spatially flat FLRW. Φ is a canonically dimensioned scalar; ρI is an informational
+density, with its physical units specified by a constitutive model. C denotes the internal Casimir, not
+the spacetime tensor C µν . K is the dimensionless selector and P its orthogonal kernel projector. Λeff is
+a spacetime curvature coefficient, not the recursive compression map Λ or the mass-like coefficient in
+the historical Dirac analogue.
+
+
+1.1   Documented forms and their mathematical role
+
+The supplied research summary lists the following equations (the original AIMS pages and previously
+mentioned certificates were not independently retrieved in this run):
+
+             R(x) = lim f ◦n (x),                           ∂t ρI + ∇ · JI = 0,                         (1.1)
+                     n→∞
+         H(f (x)) < H(x),                                            ∆Φ = λΦ,                           (1.2)
+           µ(sM ) = sD µ(M ),                                          D = log N/ log S,                (1.3)
+                                −S(t)/Sthreshold
+             C(t) = S(t)(1 − e                     ),            Ppred (x) = arg min E[H(f (y)) | x].   (1.4)
+                                                                                  y
+
+The CRF and modified Einstein equations are retained in Sections 3–4. The additional named Faraday,
+fractal Schrödinger, holographic, cognitive-fluid, semantic-lock and consciousness maps are not fully
+defined in the supplied text. Section 2 gives optional realizations of some, not purported reconstructions
+of unspecified original formulas.
+
+
+2     Recursive informational dynamics
+
+2.1   Continuity and compression
+                                                                     d         3
+                                                                       ∫             ∫
+For a smooth density, the local conservation law is equivalent to dt     U ρI d x = − ∂U JI · ndA for
+fixed regions U . In spacetime, the covariant form is ∇µ jIµ = 0. A conserved charge on a spacelike
+Cauchy surface is obtained when boundary flux vanishes. For JI = −D∇ρI , D > 0, one gets diffusion
+∂t ρI = D∆ρI . On a closed or no-flux domain with ρI > 0, the relative entropy to the uniform density
+satisfies
+                                                           |∇ρI |2 3
+                               ∫                         ∫
+                            d
+                                 ρI log(ρI /ρ̄)d3 x = −D          d x ≤ 0.                       (2.1)
+                            dt                               ρI
+Here Shannon entropy itself increases under diffusion; the decreasing cost is relative entropy. More
+generally let H denote a Lyapunov functional rather than assert that arbitrary Shannon or von Neumann
+entropy decreases. A strictly descending H alone does not ensure convergence of f n ; a contraction,
+
+
+                                                        2
+<PARSED TEXT FOR PAGE: 4 / 17>
+AIMS RESEARCH INSTITUTE — KKP-R                                                      FIELD EQUATIONS
+
+
+compactness plus a suitable invariance condition, or a spectral gap supplies the missing premise. At a
+fixed point strict decrease is replaced by equality.
+For a positive self-adjoint operator A, choose 0 < ϵ < 2/λmax (A) and define xn+1 = (I − ϵA)xn . The
+spectral theorem gives xn → Pker A x0 in finite dimension, with a geometric complement bound. In
+continuous recursion τ , ẋ = −Ax and dτ  d
+                                            (x† Ax) = −2∥Ax∥2 . This τ is an evolution parameter, not yet
+physical proper time. An ∫ τ emergent time functional requires calibration, e.g. a monotonic accumulated
+dissipation trec (τ ) = η 0 ∥Ax(s)∥2 ds; it saturates at a fixed point and is not a universal clock.
+
+
+2.2   Identity, scaling and prediction
+
+For L = −∆ ≥ 0 with self-adjoint boundary conditions, spectral modes are LΦ = ℓΦ, so the documented
+λ = −ℓ under the chosen Laplacian sign. The zero mode on a connected compact manifold with no flux
+is constant; an E47 kernel is instead selected from nonzero Casimir eigenspaces. For N equal pieces with
+linear scaling 1/S, S > 1, mass balance N S −D = 1 yields the listed dimension; general fractal measures
+require additional hypotheses. For S(t) ≥ 0 and Sthreshold > 0, the listed complexity is quadratic at
+small S and asymptotically linear at large S; its physical meaning requires a specified S. The predictive
+map is an optimization over an admissible set, with an explicit conditional distribution and a tie rule or
+a set-valued argmin. No future knowledge follows from the definition alone.
+Possible continuum realizations of the named maps include dv/dt = −D∇S, a gradient descent with
+dS/dt = −D|∇S|2 when ẋ = v is replaced by ẋ = −D∇S; these two dynamics are distinct. For
+electromagnetic recursion, one can apply f to a potential while defining Fem = dAem , so dFem = 0
+identically. An informational Schrödinger field may use a real potential VI so the Hamiltonian is
+self-adjoint. A cognitive-flow analogy may use incompressible Navier–Stokes with a specified pressure
+and forcing, but neither cognition nor consciousness follows mathematically from this analogy.
+
+
+
+
+                                                    3
+<PARSED TEXT FOR PAGE: 5 / 17>
+AIMS RESEARCH INSTITUTE — KKP-R                                                      FIELD EQUATIONS
+
+
+3     Variational Kouns modified Einstein field equations
+
+3.1   Action and independent field variations
+
+Choose a differentiable positive dimensionless F (Φ) and potential V (Φ). The action is a covariant
+realization of the supplied KMEFE, with the standard scalar–tensor structure [2, 3]:
+                                             √
+                                         ∫            [
+                                                   4    F (Φ)R 1
+                         S[g, Φ, ψ, χ] =       −g d x          − (∇Φ)2 − V (Φ)
+                                          M                2κ      2
+                                         +LD (g, ψ, Φ) + Lχ + Lm + LQFT ] ,                   (3.1)
+                                         i( µ
+                                            ψ̄γ Dµ ψ − (Dµ ψ̄)γ µ ψ
+                                                                    )
+                                  LD =
+                                         2
+                                         − (m + gc Φ)ψ̄ψ,                                     (3.2)
+                                 Lχ = − 21 (Dµ χ)T Dµ χ − U (Φ, χ),                                  (3.3)
+                            U (Φ, χ) = 12 M 2 (Φ)χT χ + 21 b(Φ)χT K2 χ.                              (3.4)
+
+Here χ ∈ R125 is an optional internal multiplet; b has mass dimension two and is nonnegative for a
+positive spectral penalty. For the spinor use Clifford convention {γ µ , γ ν } = −2g µν so the flat-space
+Dirac Hamiltonian has the usual Hermitian matrices. D is an internal metric-compatible derivative
+(ordinary scalar derivative for a fixed carrier). Boundary variations are taken compactly supported
+or with the corresponding generalized gravitational boundary term. Renormalized QFT stress can be
+included as an effective covariant source; it is not computed here.
+                                                                                                 √
+The stress convention is Tµν = −2(−g)−1/2 δSnongrav /δg µν . For the curvature term, δ −g =
+    √
+− 12 −ggµν δg µν and integration by parts of δR give
+                            √         . √
+                          δ( −gF R) = −g [F Gµν + (gµν □ − ∇µ ∇ν )F ] δg µν .                        (3.5)
+                                     kin = ∇ Φ∇ Φ − 1 g (∇Φ)2 . The metric equation is
+Define Dµν F = ∇µ ∇ν F − gµν □F and Tµν     µ  ν    2 µν
+
+                                               ∗
+                                    F Gµν = κ[Tµν − V gµν ] + Dµν F,                                 (3.6)
+
+where T ∗ = Tm + TQFT + TD + Tχ + T kin . The other variations (assuming the matter and QFT
+Lagrangians have no explicit Φ coupling) yield
+
+                                                              F ′R
+                                  □Φ − V ′ = gc ψ̄ψ + U,Φ −        ,                                 (3.7)
+                                                               2κ
+                                      (iγ µ Dµ − m − gc Φ)ψ = 0,                                     (3.8)
+                                  Dµ Dµ χ − M 2 (Φ)I + b(Φ)K2 χ = 0.
+                                             [                ]
+                                                                                                     (3.9)
+
+Additional explicit scalar-dependent matter terms contribute −∂Φ Lm and its QFT analog to (3.7). The
+scalar source SRI is thus given an explicit realization, rather than left unspecified. When χ = 0, the
+metric, scalar and spinor equations form the minimal completion tested in selected sectors below.
+
+
+3.2   Normalization, trace and differential compatibility
+
+Division by F ̸= 0 gives the normalized KMEFE:
+
+                                            κV      κ ∗    Dµν F
+                                    Gµν +      gµν = Tµν +       .                                 (3.10)
+                                             F      F       F
+
+                                                     4
+<PARSED TEXT FOR PAGE: 6 / 17>
+AIMS RESEARCH INSTITUTE — KKP-R                                                      FIELD EQUATIONS
+
+
+Thus κeff = κ/F and Λeff = κV /F . If one insists on the original fixed-κ form, define Teff = T ∗ /F +
+DF/(κF ). The split into Λ0 + ΛQFT + ΛRI is obtained by splitting V = V0 + VQFT + VRI with the same
+factor κ/F , without double-counting vacuum stress in T ∗ . For nonconstant F , its derivative terms are
+essential; the supplied simpler certificate F G = κT −κV g is the constant-F (or derivative-term-absorbed)
+case.
+The four-dimensional trace of (3.6) is
+
+                                         −F R = κT ∗ − 4κV − 3□F.                                   (3.11)
+
+Using ∇µ Gµν = 0 and ∇µ Dµν F = Rνσ ∇σ F , we find
+
+                                    ∇µ (F Gµν − Dµν F ) = − 12 R∇ν F.                               (3.12)
+
+The scalar and other field equations give ∇µ (Tµν ∗ − V g ) = −R∇ F/(2κ) on shell. For example, the
+                                                          µν         ν
+scalar kinetic and potential stress exchanges gc ψ̄ψ∇ν Φ + U,Φ ∇ν Φ with the spinor and multiplet. If the
+internal connection is external, its force term must also be accounted for; the fixed-connection-free case
+or a fully dynamical connection has the usual total identity. Equivalently ∇µ Teff,µν = κ−1 ∂ν Λeff in the
+normalized convention. The variable vacuum term cannot be arbitrarily varied independently of the
+effective stress.
+Mass dimensions: [R] = 2, [κ] = −2, [Φ] = [χ] = 1, [ψ] = 3/2, [V ] = [T ] = 4, [F ] = [gc ] = 0, and every
+term of (3.6) has mass dimension two. For the minimally chosen kinetic terms and F > 0, the conformal
+Einstein-frame scalar kinetic coefficient is 1/F + 3(F ′ /F )2 /(2κ) > 0; positivity of the potential and
+stability of a background still require further choices.
+
+
+
+
+                                                    5
+<PARSED TEXT FOR PAGE: 7 / 17>
+AIMS RESEARCH INSTITUTE — KKP-R                                                        FIELD EQUATIONS
+
+
+4     Continuity Recursion Field: covariant completion
+
+The documented equation is
+                                             ∇µ C µν = κJrec
+                                                         ν
+                                                             + Λg µν ρI .                    (CRF-original)
+The final term carries an extra free µ index, whereas the left side is a vector. The equation as written
+is not a tensor equality. Retain it as a source expression and consider two optional rank-consistent
+versions:
+
+                                 ∇µ C µν = κJrec
+                                             ν
+                                                 + ℓ∇ν ρI ,                                            (4.1)
+                                        µν       ν
+                                 ∇µ C        = κJrec + ℓu ρI uν ,    µ
+                                                                    u uµ = −1.                         (4.2)
+
+Here ℓ, ℓu carry whichever dimensions make the equation homogeneous. In the gradient form one can
+absorb the additional term into C µν − ℓρI g µν for constant ℓ. The velocity form requires an actual
+timelike flow; it is not equivalent in general. The conservation law ∇µ jIµ = 0 is independent of this
+sourced rank-two divergence law.
+An explicit constitutive embedding of the gradient form is
+
+                                     C µν = F Gµν − Dµν F + ℓρI g µν ,                                 (4.3)
+                                       ν      R
+                                     Jrec = − ∇ν F.                                                    (4.4)
+                                              2κ
+For constant ℓ, (4.1) follows identically from the Bianchi identity. Together with the independent
+metric equation (3.6), it becomes a continuity relation for the effective stress. This is an existence
+construction; it does not uniquely determine a microscopic CRF, nor can a divergence law alone recover
+all ten components of an Einstein equation. Adding an arbitrary conserved symmetric tensor leaves the
+divergence unchanged.
+
+
+4.1   High-coherence Einstein limit
+
+Suppose a family of solutions has Φ → Φ0 , F → F0 > 0 with first and second spacetime derivatives
+vanishing, V → V0 , and residual stresses converging to Tmacro . Then (3.10) gives exactly the limiting
+Einstein form
+                           Gµν + Λeff
+                                   0 gµν = 8πGeff Tmacro,µν ,  Geff = G/F0 .                      (4.5)
+A constant scalar must satisfy its own stationarity equation, V ′ (Φ0 ) + gc ψ̄ψ + U,Φ − F ′ (Φ0 )R/(2κ) = 0.
+Thus F ′ (Φ0 ) = 0 and a stationary source-free potential are a simple consistent option, not an automatic
+consequence of spectral coherence.
+To identify mass with stabilized information, choose a calibration ρmass = m∗ ρstable
+                                                                                 I    , where m∗ is a
+                                                                               2
+mass per information unit if ρI is a number density. In the Newtonian limit, ∇ UN = 4πGeff ρmass and
+a = −∇UN . An entropic identification UN = ηSI would then require η∇2 SI = 4πGeff m∗ ρstable
+                                                                                        I    , not just
+an asserted proportionality of gradients. Both m∗ and η need physical calibration.
+
+
+
+
+                                                          6
+<PARSED TEXT FOR PAGE: 8 / 17>
+AIMS RESEARCH INSTITUTE — KKP-R                                                          FIELD EQUATIONS
+
+
+5     The exact E47 spectral field
+
+5.1   Representation-theoretic construction
+                                                                                                 ⨁4
+The spin-2 representation V2 has dimension five. Angular momentum addition gives V2 ⊗ V2 =        L=0 VL
+and VL ⊗ V2 = L+2
+               ⨁
+                  j=|L−2| Vj . Counting yields
+
+                               H = V0 ⊕ 3V1 ⊕ 5V2 ⊕ 4V3 ⊕ 3V4 ⊕ 2V5 ⊕ V6 .                            (5.1)
+          ∑    (1)  (2)  (3) 2
+For C =    a (Ja + Ja + Ja ) , C|Vj = j(j + 1)I. Define K = (C − 6I)(C − 30I).
+
+
+                        j     j(j + 1)   multiplicity       dimension   K 2 eigenvalue
+                        0            0             1               1            32400
+                        1            2             3               9            12544
+                        2            6             5              25                0
+                        3           12             4              28            11664
+                        4           20             3              27            19600
+                        5           30             2              22                0
+                        6           42             1              13           186624
+
+
+                            ker K = 5V2 ⊕ 2V5 ,   dim ker K = 47,       Ωc = 47/125.                  (5.2)
+P commutes with the collective SU (2) action and permutations of tensor factors. The ratio 47/125 is
+the normalized rank (also the mean occupancy of a Haar-random state); it is not a universal occupancy
+of every individual state. The projector is the exact polynomial
+                                C(C − 2I)(C − 12I)(C − 20I)(C − 31I)(C − 42I)
+                         P =                                                  .                       (5.3)
+                                                   1814400
+Evaluate at the seven Casimir nodes: p(6) = p(30) = 1, all others zero. Functional calculus then
+proves P 2 = P = P † , KP = 0, and Q = I − P is the orthogonal complement. This is also the unique
+interpolating polynomial of degree at most six.
+The SU (2) commutant restricted to E47 is M5 (C) ⊕ M2 (C) by Schur’s lemma. Multiplicity degrees of
+freedom form noiseless subsystems under collective rotations. This does not imply immunity to arbitrary
+local noise.
+
+
+5.2   Optimal contraction and its continuous counterpart
+
+Use A = K2 , since K itself is indefinite. The nonzero eigenvalues lie in [a, b] = [11664, 186624], where
+b = 16a. For Γ = I − ϵA, maxλ∈σ(A)\{0} |1 − ϵλ| is minimized by equating the absolute endpoint values.
+Hence
+                                       2        1              b−a     15
+                                ϵ∗ =       =       ,     r∗ =      = .                               (5.4)
+                                     a+b     99144             b+a     17
+                    Γn = P + QΓn Q,         ∥Γn − P ∥2 = r∗n ,   ∥Qxn ∥ ≤ r∗n ∥Qx0 ∥.                (5.5)
+For the quadratic cost E = x† Ax/2, Γ preserves P x and contracts E by at most r∗2 per step. In recursion
+time τ , e−τ A converges to P with norm e−aτ . A quantum Hamiltonian Hspec = gK2 with g > 0 has
+gap 11664g; its real-time unitary preserves each spectral population and does not implement relaxation.
+Imaginary-time filtering or an open channel is needed for convergence.
+
+                                                        7
+<PARSED TEXT FOR PAGE: 9 / 17>
+AIMS RESEARCH INSTITUTE — KKP-R                                                       FIELD EQUATIONS
+
+
+5.3   Field coupling and moving kernels
+
+The multiplet action of Section 3 yields, on a constant background, squared masses M 2 (Φ) + b(Φ)λi (K2 ).
+The spectral cost separates core and complement by 11664b in squared mass, when b > 0. This is
+an explicit coupling of the field theory to the internal kernel, with free functions M, b, F, V . It is not
+a derivation of measured particle masses from the rank alone. Similarly no electroweak ratios follow
+uniquely from the Fermi constant without specifying the requisite dimensionless relations and units; the
+supplied summary does not give those identities, so they are not recomputed here.
+For differentiable orthogonal projectors P (τ ) of constant rank, differentiation gives P Ṗ P = 0 and
+Ṗ = Ṗ P + P Ṗ . Define B = [Ṗ , P ], an anti-Hermitian connection. Then [B, P ] = Ṗ . If U̇ = BU and
+U (0) = I, U † P U = P (0); a protected initial state stays in the moving kernel. A co-moving relaxation is
+
+                              ẋ = Bx − γA(τ )x,    γ > 0,   A(τ )P (τ ) = 0.                         (5.6)
+
+For a uniform complement gap a, the derivative of ∥Q(τ )x∥2 is −2γx† Ax ≤ −2γa∥Qx∥2 . This follows
+by differentiating in the co-moving frame, where the projector is fixed. Thus transport and spectral
+contraction can coexist. For spacetime-dependent P (x) a connection Bµ = [∂µ P, P ] and Dµ = ∂µ − Bµ
+obey Dµ P = 0 in the induced endomorphism derivative. A nonflat connection can have holonomy within
+the subspaces; no identification of this internal curvature with spacetime Riemann curvature is assumed.
+
+
+
+
+                                                    8
+<PARSED TEXT FOR PAGE: 10 / 17>
+AIMS RESEARCH INSTITUTE — KKP-R                                                           FIELD EQUATIONS
+
+
+6     Quantum realization and recursive continuity
+
+6.1    Eight-qubit unitary dilation
+
+Encode the 125 basis states in seven qubits, leaving three unused. The 47-dimensional sector could
+separately be encoded in six qubits (17 unused). The full filter Γ is√Hermitian and contractive. Extend
+Γ by identity on the three unused basis states to Γ7 and put B7 = I − Γ27 . The eight-qubit unitary is
+                                       (          )
+                                         Γ7 −B7
+                                U8 =                ,    U8† U8 = I256 .                           (6.1)
+                                         B7 Γ7
+
+The two blocks label the ancilla states. Commutation of Γ7 , B7 and the defining square root prove uni-
+tarity. For an encoded |ψ⟩, initialize the ancilla to |0⟩; then U8 |0, ψ⟩ = |0⟩Γ7 |ψ⟩ + |1⟩B7 |ψ⟩. Postselection
+on zero implements the normalized filter with probability ∥Γ7 ψ∥2 . Repeating gives an unnormalized
+branch Γn ψ; its success probability tends to ∥P ψ∥2 . If P ψ = 0, successful filtering cannot create core
+support. The 8-qubit unitary acts on a simulator, not on physical quantum hardware, and its explicit
+gate synthesis is not claimed.
+
+
+6.2    Trace-preserving dissipative channel
+
+In an orthonormal eigenbasis of A, denote filter eigenvalues by αj . Fix one normalized core vector |c⟩.
+Set                                              √
+                            M0 = Γ,      Mj = 1 − αj2 |c⟩⟨j| (j ∈ Q).                             (6.2)
+     ∑ †
+                                                 Mj ρMj† is completely positive and trace preserving.
+                                               ∑
+Then    Mj Mj = I (including M0 ), so T (ρ) =
+Every state supported on P is fixed. Moreover,
+                                            ∑
+                             Tr(QT n (ρ)) =     |αj |2n ρjj ≤ r∗2n Tr(Qρ).                      (6.3)
+                                                 j∈Q
+
+The channel deposits discarded complement population into |c⟩; it is not the same as postselection,
+is not generally unital, and is not asserted to preserve all input information. Pure dephasing with a
+Hermitian Lindblad jump K alone preserves populations,√   so it cannot replace this pumping mechanism.
+An alternative continuous relaxation uses jumps Lj = γλj (A)|c⟩⟨j| in a Lindblad equation [4]. It
+yields ρ̇jj = −γλj ρjj in the complement. The reset choice is optional and does not prescribe a unique
+physical bath.
+
+
+
+
+                                                       9
+<PARSED TEXT FOR PAGE: 11 / 17>
+AIMS RESEARCH INSTITUTE — KKP-R                                                     FIELD EQUATIONS
+
+
+6.3   Executed contraction result
+
+                               E47 contraction on a seeded quantum state
+                   10 1                                         Complement amplitude (spectral)
+                                                                Exact upper bound
+                   10 3
+      Amplitude
+
+
+
+                   10 5
+                   10 7
+                   10 9
+                  10 11
+                          0       50            100                 150             200
+                                               Recursion step
+
+The seeded state had initial protected population 0.43906049. The one-step postselection success
+probability was 0.84699418. At 220 steps the matrix-computed complement amplitude was 5.8654×10−13 ,
+below its input-specific bound 8.2371 × 10−13 . Spectral coordinates give complement probability
+3.4393 × 10−25 . The channel’s core population was unity to floating-point precision (reported as
+1 + 2.2 × 10−16 ). These are state-dependent simulations, not empirical measurements.
+
+
+
+
+                                                10
+<PARSED TEXT FOR PAGE: 12 / 17>
+AIMS RESEARCH INSTITUTE — KKP-R                                                          FIELD EQUATIONS
+
+
+7    Dirac analogue and gravitational nonrelativistic limit
+
+The historical Dirac analogue is (γ µ ieµ − Λ)ϕ = 0. If eµ is identified with the covariant momentum
+derivative in natural units and Λ = m + gc Φ, equation (3.8) realizes the expression. In ordinary units
+one restores ℏ and the appropriate factors of c; Λ is a mass-like coefficient in this notation, distinct from
+cosmological Λeff .
+In flat spacetime with constant Φ, let me = m + gc Φ > 0 and HD = α · p + βme . The anticommutators
+of the standard Hermitian Dirac matrices give HD 2 = (p2 + m2 )I . Positive-energy dispersion is
+                                                             e 4
+
+                                                p2   p4
+                                   E − me =        −    + O(p6 /m5e ).                                   (7.1)
+                                               2me 8m3e
+
+For a weak, slowly varying scalar perturbation around Φ0 and Newtonian potential UN , the leading
+large-component equation, after removal of the constant rest phase, is
+
+                                  ∇2
+                             [                       ]
+                      i∂t φ = −      + m0 UN + gc δΦ φ,       m0 = m + gc Φ0 .               (7.2)
+                                 2m0
+
+Spatial mass variation beyond this order requires derivative terms and a Hermitian ordering; spin,
+relativistic and tidal corrections are omitted. In the static scalar, constant-F limit, the weak-field Einstein
+equation reduces to the Poisson equation. With a semiclassical or mean-field source T00 ≃ m0 |φ|2 and
+negligible background vacuum curvature on the length scale considered, one obtains
+
+                                                   ∇2
+                                          i∂t φ = −   φ + m0 UN φ,                                       (7.3)
+                                                  2m0
+                                        ∇2 UN = 4π(G/F0 )m0 |φ|2 .                                       (7.4)
+
+With isolated three-dimensional boundary conditions, UN (r) = −Geff m0 |φ(r′ )|2 /|r − r′ | d3 r′ . This is
+                                                                          ∫
+
+the Schrödinger–Newton system, a known nonrelativistic limit under semiclassical assumptions [5, 6].
+A mean-field interpretation is distinct from a fundamental nonlinear one-particle quantum law. The
+optional multiplet can be restricted to P χ = χ in a compatible connection; that removes its spectral
+penalty, not all its stress. No claim is made that the kernel alone produces the Newtonian coupling.
+Executed quantum check. A two-qubit spinor state space with me = 1.34 and p = (0.13, −0.07, 0.11)
+gives eigenvalues ±1.3525901079, each twice. The numerical Hamiltonian square agrees with the
+dispersion identity, and its exponential is unitary. Halving p/me gives nonrelativistic approximation
+error ratios 15.7661, 15.9404, 15.9850, converging to the analytic fourth-order ratio of 16.
+
+
+
+
+                                                      11
+<PARSED TEXT FOR PAGE: 13 / 17>
+AIMS RESEARCH INSTITUTE — KKP-R                                                      FIELD EQUATIONS
+
+
+8     Independent continuum computations
+
+8.1   Nonminimal FLRW dynamics
+
+For ds2 = −dt2 + a(t)2 dx2 , H = ȧ/a, R = 6(Ḣ + 2H 2 ), with vanishing spinor, multiplet and ordinary
+matter, (3.6) and (3.7) give
+
+                              C = 3F H 2 − κ(Φ̇2 /2 + V ) + 3H Ḟ = 0,                              (8.1)
+                             A = 2F Ḣ + κΦ̇2 + F̈ − H Ḟ = 0,                                      (8.2)
+                                                   ′      ′         2
+                              S = κ(Φ̈ + 3H Φ̇ + V ) − 3F (Ḣ + 2H ) = 0.                           (8.3)
+
+Direct symbolic differentiation gives the exact identity C˙ = 3HA − Φ̇S. Thus solving the two evolution
+equations propagates the Friedmann constraint without independently imposing it at each time step.
+For F = 1 + 0.2Φ2 , V = 0.1 + 0.245Φ2 , κ = 1, set Φ(0) = 0.4, Φ̇(0) = 0.15 and a(0) = 1; choose the
+expanding root of C = 0. Integrate the two-by-two linear system for (Ḣ, Φ̈) using SciPy DOP853 on
+0 ≤ t ≤ 10 with 501 reported samples. Fine tolerance 10−11 yields maximum absolute constraint residual
+1.4181 × 10−12 ; coarse tolerance 10−7 gives 3.5242 × 10−9 . The final state difference is 2.4492 × 10−9 .
+
+
+                                         Nonminimal FLRW solution
+                                                                                    Scalar field
+          0.4                                                                       Hubble rate
+          0.3
+          0.2
+          0.1
+          0.0
+          0.1
+                 0              2              4              6              8              10
+                                              Dimensionless time
+
+The example checks the completed field dynamics with a varying F , rather than testing normalization
+alone. Parameters are dimensionless illustrative choices, not cosmological fits.
+
+
+8.2   Schrödinger–Poisson wave simulation
+
+The executed second continuum experiment uses a one-dimensional periodic analog with m = ℏ = 1,
+∂x2 U = |φ|2 − ⟨|φ|2 ⟩. Subtracting the mean is required for periodic solvability. The spatial domain
+has length 20 and 256 Fourier nodes. A normalized Gaussian evolves for one unit of time under
+i∂t φ = (−∂x2 /2 + U )φ. A Strang split-step method∫ alternates phase and Fourier kinetic evolution; U is
+recomputed at each potential substep. Energy is (|∂x φ|2 /2 + U |φ|2 /2)dx.
+
+
+
+
+                                                   12
+<PARSED TEXT FOR PAGE: 14 / 17>
+AIMS RESEARCH INSTITUTE — KKP-R                                                      FIELD EQUATIONS
+
+
+
+                                           Schrodinger Poisson analog
+                                                                                   Initial density
+                 0.5                                                               Final density
+                 0.4
+       Density
+
+
+                 0.3
+                 0.2
+                 0.1
+                 0.0
+                       10.0   7.5    5.0       2.5      0.0       2.5    5.0      7.5        10.0
+                                                Periodic coordinate
+
+For time steps 0.01, 0.005 and 0.0025, the consecutive wave difference ratio was 4.0000403 (second-order
+convergence). The finest run gave norm drift 9.33 × 10−15 , Poisson residual 2.44 × 10−13 and maximum
+energy drift 4.68 × 10−8 . This is a numerical test of a periodic analog, not a three-dimensional isolated
+Schrödinger–Newton simulation or a QPU experiment.
+
+
+
+
+                                                    13
+<PARSED TEXT FOR PAGE: 15 / 17>
+AIMS RESEARCH INSTITUTE — KKP-R                                                      FIELD EQUATIONS
+
+
+9    Computational certificate and reproducibility
+
+All tests listed below were newly executed with Python 3.13.5, NumPy 2.3.5, SciPy 1.17.0, SymPy
+1.14.0; random seed 47125. Matrices were built from spin-2 ladder operators, not from a pre-entered
+diagonal spectrum. Exact symbolic results use integer/rational arithmetic; numerical residuals use
+double precision. Matrix norms are Frobenius unless stated. Tolerances are declared in the supplied
+source, and PASS denotes satisfying that check, not experimental confirmation of a theory.
+
+          Check                                                         Residual      Tolerance
+         projector polynomial exact                                            0               0
+         normalization exact                                                   0               0
+         metric trace exact                                                    0               0
+         FLRW constraint propagation exact                                     0               0
+         Casimir integer spectrum                                    6.39 × 10−14   1.00 × 10−10
+         projector idempotence                                       2.37 × 10−14   1.00 × 10−12
+         selector annihilation relative                              1.38 × 10−15   1.00 × 10−12
+         polynomial projector                                        1.19 × 10−13   1.00 × 10−10
+         collective symmetry                                         7.66 × 10−14   1.00 × 10−11
+         contraction spectral radius                                 9.99 × 10−16   1.00 × 10−12
+         8-qubit dilation unitarity Frobenius                        9.31 × 10−14   1.00 × 10−11
+         ancilla zero branch vs contraction                          3.38 × 10−15   1.00 × 10−12
+         unused code leakage                                                    0   1.00 × 10−12
+         220-step contraction inequality excess                                 0   1.00 × 10−12
+         Kraus completeness                                                     0   1.00 × 10−14
+         channel positivity negative part                            5.63 × 10−16   1.00 × 10−12
+         channel trace drift                                         4.44 × 10−16   1.00 × 10−12
+         channel occupation identity                                 5.55 × 10−16   1.00 × 10−12
+         moving idempotence                                          2.39 × 10−14   1.00 × 10−11
+         Kato derivative identity                                    4.81 × 10−15   1.00 × 10−11
+         transport intertwining                                      3.56 × 10−15   1.00 × 10−11
+         protected transport leakage                                 2.39 × 10−14   1.00 × 10−11
+         FLRW constraint max absolute                                1.42 × 10−12    1.00 × 10−9
+         Dirac dispersion matrix                                     8.88 × 10−16   1.00 × 10−12
+         Dirac unitary                                               7.07 × 10−16   1.00 × 10−12
+         Dirac NR fourth order ratio deviation                        2.34 × 10−1    5.00 × 10−1
+         Schrodinger-Poisson norm drift                              9.33 × 10−15   1.00 × 10−11
+         Poisson residual                                            2.44 × 10−13   1.00 × 10−10
+         split-step refinement ratio deviation                        4.03 × 10−5    1.00 × 10−1
+
+29 of 29 checks passed. Run independently with:
+
+python -m pip install numpy scipy sympy matplotlib
+python kouns_validation.py results
+
+The companion JSON contains full values and environment metadata. The simulation source writes the
+three vector figures, all checks, and a machine-readable result. No external data or prior certificate is
+required to rerun it. Quantum simulations are classical computations of statevectors, a unitary dilation
+and density matrices, not quantum hardware. No Lean/Coq compiler execution is claimed in this
+edition.
+
+
+
+
+                                                   14
+<PARSED TEXT FOR PAGE: 16 / 17>
+AIMS RESEARCH INSTITUTE — KKP-R                                                             FIELD EQUATIONS
+
+
+10     Unified system and research consequences
+
+For clarity the proposed minimal covariant realization is collected here:
+                                           ∗
+                                F Gµν = κ(Tµν − V gµν ) + Dµν F,                                      (10.1)
+                                       ′                          ′
+                             □Φ − V = gc ψ̄ψ + U,Φ − F R/(2κ),                                        (10.2)
+                   µ
+                (iγ Dµ − m − gc Φ)ψ = 0,                                                              (10.3)
+                                   µ            2        2
+                              Dµ D χ = (M I + bK )χ,                                                  (10.4)
+                                ∇µ jIµ = 0,                                                           (10.5)
+                                       ẋ = [Ṗ , P ]x − γK2 x,                                       (10.6)
+                                    K = (C − 6I)(C − 30I),            P = 1{0} (K),   Tr P = 47.      (10.7)
+
+The last evolution is a relaxation law in recursion time, separate from the reversible action dynamics. A
+concrete KKP-R loop may aggregate a carrier state (Σ), normalize (Γ in the loop nomenclature), filter
+on the selector (Λ), evolve the normalized coherent state (Ψ), read a protected or conditional outcome
+(Ωe ), and reinitialize an independently specified input (α). The loop’s normalization label is distinct
+from the linear filter Γ = I − ϵK2 used in Section 5. Reinitialization is not fixed by the field equations.
+
+
+10.1    Established statements versus open constitutive choices
+
+Exact: rank and spectral decomposition; projector identities; optimal filter bound; Bianchi and
+trace identities; variational equations conditional on the chosen action; dilation unitarity and Kraus
+completeness; moving-projector transport. Computed: 125-dimensional matrix spectrum and checks,
+the seeded eight-qubit simulation, trace-preserving channel evolution, nonminimal FLRW trajectory,
+Dirac dispersion and periodic Schrödinger–Poisson evolution. Conditional limits: Einstein form
+at stationary scalar and decoupling limit; Schrödinger–Newton under weak-field, nonrelativistic and
+semiclassical source assumptions. Postulates: informational primacy, physical interpretation of
+stabilized informational density, entropic gravity, and a unique microscopic map from P or χ to the
+spacetime metric. The action provides one permissible coupling, not a unique prediction of those
+postulates.
+A direct route to a quantitative next result is to select and calibrate F, V, M, b and the informational
+current. In a weak-field linearization Φ = Φ0 + δΦ, the scalar response is controlled by its effective
+mass and the curvature and Yukawa source. The resulting force or cosmological perturbation can
+be compared with data, without conflating the fixed dimensionless E47 rank and gap with observed
+dimensionful quantities. Independently, simulations of the full coupled scalar–spinor–multiplet dynamics
+and isolated three-dimensional Newtonian limit would extend the present sector checks. The exact
+internal decomposition and contraction survive changes of external calibration, so these questions can
+be investigated independently.
+Conclusion. The documented suite admits a coherent, explicit mathematical realization in which
+covariant field equations and spectral stabilization coexist. The new derivation connects the normalized
+source, scalar equation, Dirac equation, conservation identities and protected internal carrier without
+discarding their distinct roles. The result is a reproducible mathematical research foundation with
+explicit physical assumptions, not a claim of empirical verification of informational geometrodynamics.
+
+
+
+
+                                                        15
+<PARSED TEXT FOR PAGE: 17 / 17>
+AIMS RESEARCH INSTITUTE — KKP-R                                                           FIELD EQUATIONS
+
+
+References
+
+[1] N. S. Kouns, supplied extract, “Kouns field equations: documented forms,” 11 December 2026. Primary basis
+    for this edition; underlying pages and previous certificates not independently retrieved.
+
+[2] C. Brans and R. H. Dicke, Mach’s Principle and a Relativistic Theory of Gravitation, Phys. Rev. 124, 925
+    (1961). DOI.
+
+[3] Fundamental constants: from measurement to the universe, a window on gravitation and cosmology, Living
+    Reviews in Relativity (2025), scalar–tensor action discussion. DOI.
+
+[4] G. Lindblad, On the generators of quantum dynamical semigroups, Commun. Math. Phys. 48, 119–130 (1976).
+    DOI.
+
+[5] D. Giulini and A. Großardt, The Schrödinger–Newton equation as a non-relativistic limit of self-gravitating
+    Klein–Gordon and Dirac fields, Class. Quantum Grav. 29, 215010 (2012). DOI.
+
+[6] M. Bahrami, A. Großardt, S. Donadi and A. Bassi, The Schrödinger–Newton equation and its foundations,
+    New J. Phys. 16, 115007 (2014). DOI.
+
+
+
+
+                                                      16
