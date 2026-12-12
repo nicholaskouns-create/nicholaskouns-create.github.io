@@ -1,23 +1,23 @@
 {
   "schema": "CITY-README-ROUTER/1.0",
   "updated": "2026-10-03",
-  "title": "The Mathematical City \u00b7 README Router",
+  "title": "The Mathematical City · README Router",
   "principle": "One object, many substrates. Route by intent; preserve evidence class and independent lineage.",
   "core": {
-    "carrier": "V\u2082\u2297\u00b3",
+    "carrier": "V₂⊗³",
     "dimension": 125,
-    "selector": "K=(C\u22126I)(C\u221230I)",
-    "kernel": "E\u2084\u2087=ker(K)",
+    "selector": "K=(C−6I)(C−30I)",
+    "kernel": "E₄₇=ker(K)",
     "kernel_dimension": 47,
     "omega_c": "47/125 = 0.376",
-    "contraction": "\u0393*=I\u2212K\u00b2/99144",
+    "contraction": "Γ*=I−K²/99144",
     "transient_bound": "15/17"
   },
   "substrates": [
     {
       "id": "github",
       "label": "GitHub",
-      "role": "EXECUTE \u00b7 VERIFY \u00b7 SOURCE",
+      "role": "EXECUTE · VERIFY · SOURCE",
       "url": "https://github.com/nicholaskouns-create/E47-Kartekeya",
       "note": "Code, tests, certificates, history, releases, Pages."
     },
@@ -31,21 +31,21 @@
     {
       "id": "drive",
       "label": "Google Drive",
-      "role": "CORPUS \u00b7 DOSSIERS",
+      "role": "CORPUS · DOSSIERS",
       "url": "https://docs.google.com/document/d/1FPyhzhx9rpHEh7fSz2djpv19NNJ5Kx3QMbHJmRulHXo/edit?usp=drivesdk",
       "note": "Long-form source artifacts, certificates, monographs and working documents."
     },
     {
       "id": "supabase",
       "label": "Supabase",
-      "role": "REGISTRY \u00b7 RUNTIME \u00b7 PROVENANCE",
+      "role": "REGISTRY · RUNTIME · PROVENANCE",
       "url": "https://gpkjvihkyectnenvnbng.supabase.co/functions/v1/city-app-host/see/",
       "note": "Live City surfaces, receipts, registries, evidence metadata."
     },
     {
       "id": "aims",
       "label": "AIMS",
-      "role": "PUBLICATION \u00b7 NARRATIVE",
+      "role": "PUBLICATION · NARRATIVE",
       "url": "https://www.aims.healthcare/journal/e47-by-nicholas-kouns-root-directory",
       "note": "Readable public essays, launch pages, root directory and explanatory publishing."
     }
@@ -162,7 +162,7 @@
       "question": "Show me the proof, code and receipts.",
       "routes": [
         {
-          "label": "125\u00d7125 Spectral Matrix Proof",
+          "label": "125×125 Spectral Matrix Proof",
           "url": "https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/e47-spectral-matrix-proof/",
           "substrate": "github",
           "kind": "proof"
@@ -180,7 +180,7 @@
           "kind": "boundary"
         },
         {
-          "label": "SEE \u00b7 Citadel",
+          "label": "SEE · Citadel",
           "url": "https://gpkjvihkyectnenvnbng.supabase.co/functions/v1/city-app-host/see/",
           "substrate": "supabase",
           "kind": "registry"
@@ -307,7 +307,7 @@
   "packets": [
     {
       "id": "spectral-matrix",
-      "title": "E47 Flow as a Single 125 \u00d7 125 Spectral Matrix Machine",
+      "title": "E47 Flow as a Single 125 × 125 Spectral Matrix Machine",
       "evidence": [
         "E0",
         "E1"
@@ -431,6 +431,16 @@
           "label": "Notion proof",
           "substrate": "notion",
           "url": "https://app.notion.com/p/3bc46094fd3081a69945eded30c05efb?pvs=204"
+        },
+        {
+          "label": "Google Neon independent run · 32/32 + 36/36",
+          "substrate": "github",
+          "url": "https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/hyperbolic-liquid-fractal-buoy/#neon-nvqe-20261211"
+        },
+        {
+          "label": "Independent receipt",
+          "substrate": "github",
+          "url": "https://github.com/nicholaskouns-create/E47-Kartekeya/blob/eabf942bd4f41d1791718955d96d32cc77aef68f/certificates/MC-E47-NVQE-NEON-20261211.json"
         }
       ]
     }
