@@ -26,26 +26,36 @@ function field(canvas,values,angle,visible=null){
  c.globalAlpha=.21+.75*power;c.fillStyle=v>=0?"#9de7d9":"#d6b78b";c.shadowBlur=power*14;c.shadowColor=c.fillStyle;c.beginPath();c.arc(X*s,Y*s,Math.max(1,r),0,TAU);c.fill()}
  c.restore();
 }
-let clockOffset=0,disturbances=0,epoch=performance.now(),leak=[0,0];
+let disturbances=0,clockApi=null,linearState=null,matchedState=null,linearPhase=0,matchedPhase=0,linearRetention=1,matchedRetention=1;
 function clock(canvas,phase,gold){
  const c=canvas.getContext("2d"),w=canvas.width,r=w*.42;c.clearRect(0,0,w,w);c.save();c.translate(w/2,w/2);
  c.strokeStyle="#304542";c.lineWidth=1.5;c.beginPath();c.arc(0,0,r,0,TAU);c.stroke();
  for(let i=0;i<12;i++){let a=i*TAU/12;c.beginPath();c.moveTo(Math.sin(a)*r*.82,-Math.cos(a)*r*.82);c.lineTo(Math.sin(a)*r*.94,-Math.cos(a)*r*.94);c.stroke()}
  c.strokeStyle=gold?"#d6b78b":"#9de7d9";c.shadowColor=c.strokeStyle;c.shadowBlur=12;c.lineWidth=3;c.lineCap="round";c.beginPath();c.moveTo(0,0);c.lineTo(Math.sin(phase)*r*.72,-Math.cos(phase)*r*.72);c.stroke();c.fillStyle=c.strokeStyle;c.beginPath();c.arc(0,0,5,0,TAU);c.fill();c.restore();
 }
-function paint(t){let a=reduced?.65:t*.00028,phase=(t-epoch)*TAU/8000;
+function paint(t){let a=reduced?.65:t*.00028;
  field($("portal"),baseField,a);field($("message-field"),messageField,a);field($("sculpture-field"),sculptureField,a,mask);
- clock($("normal-clock"),phase+clockOffset,true);
- // Logical amplitudes a,b retain their relative phase; orthogonal leak is separate.
- const ar=Math.SQRT1_2,br=Math.cos(phase)*Math.SQRT1_2,bi=Math.sin(phase)*Math.SQRT1_2;
- const protectedPhase=Math.atan2(ar*bi,ar*br);
- clock($("protected-clock"),protectedPhase,false);
+ clock($("normal-clock"),linearPhase,true);
+ clock($("protected-clock"),matchedPhase,false);
  if(!reduced)requestAnimationFrame(paint);
 }
 requestAnimationFrame(paint);
 const repaint=()=>{if(reduced)paint(performance.now())};
-$("shake").onclick=()=>{clockOffset+=.8+.8*Math.abs(rng());leak=randomVec(2);disturbances++;$("clock-result").textContent="Still in rhythm."; $("clock-status").textContent=disturbances+" structured disturbances · protected phase retained.";repaint()};
-$("reset-clock").onclick=()=>{clockOffset=0;leak=[0,0];disturbances=0;epoch=performance.now();$("clock-result").textContent="One rhythm."; $("clock-status").textContent="Both clocks are synchronized.";repaint()};
+$("shake").onclick=()=>{
+ if(!clockApi)return;
+ const {reduced,liouvillian,applySuper,readout,cexpm,cscale}=clockApi;
+ const params={omega:TAU/8,c:1.6,gamma:1.2};
+ const advance=(state,clockName)=>{const {H,R}=reduced({...params,clock:clockName});return applySuper(cexpm(cscale(liouvillian(H,[R]),2)),state)};
+ linearState=advance(linearState,"linear");matchedState=advance(matchedState,"matched");disturbances++;
+ const l=readout(linearState),m=readout(matchedState);
+ linearPhase=Math.atan2(l.coherence[1],l.coherence[0]);matchedPhase=Math.atan2(m.coherence[1],m.coherence[0]);
+ linearRetention=Math.hypot(...l.coherence)*2;matchedRetention=Math.hypot(...m.coherence)*2;
+ const expected=disturbances*2*params.omega,err=Math.abs(Math.atan2(Math.sin(matchedPhase+expected),Math.cos(matchedPhase+expected)));
+ $("clock-result").textContent="Same disturbance. Different time.";
+ $("clock-status").textContent=disturbances+" pulses · linear coherence "+(100*linearRetention).toFixed(2)+"% · matched "+(100*matchedRetention).toFixed(2)+"%.";
+ window.museumClockReceipt={disturbances,linearRetention,matchedRetention,matchedPhaseError:err};repaint();
+};
+$("reset-clock").onclick=()=>{if(!clockApi)return;linearState=clockApi.clockState();matchedState=clockApi.clockState();disturbances=0;linearPhase=matchedPhase=0;linearRetention=matchedRetention=1;$("clock-result").textContent="One rhythm.";$("clock-status").textContent="Both clocks are synchronized.";repaint()};
 function selectRows(){
  let residual=B.map(r=>r.slice()),selected=[];
  for(let j=0;j<D;j++){
@@ -80,6 +90,8 @@ $("refresh-oracle").onclick=async()=>{try{$("oracle-status").textContent="Openin
 async function init(){
  try{
   const {Carrier}=await import("/Time/engine/carrier.js");
+  const [node,lin]=await Promise.all([import("/Time/engine/node.js"),import("/Time/engine/linalg.js")]);
+  clockApi={...node,...lin};$("reset-clock").onclick();$("shake").disabled=false;$("reset-clock").disabled=false;
   car=new Carrier();let a=car.basis(6),b=car.basis(30);
   B=vec(N,i=>[...a.a.slice(i*a.m,(i+1)*a.m),...b.a.slice(i*b.m,(i+1)*b.m)]);
   if(B[0].length!==D)throw Error("Carrier rank mismatch");
