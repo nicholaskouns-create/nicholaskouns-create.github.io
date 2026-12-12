@@ -171,7 +171,7 @@ A mathematical three-stage alignment → binding → commitment map (𝒪=A∘B�
 - [auth-kernel](https://github.com/nicholaskouns-create/auth-kernel) — Authorization separation kernel (White Hats)
 - [bi-a7-semimetal-proofs](https://github.com/nicholaskouns-create/bi-a7-semimetal-proofs) — Bismuth A7 cell certificates and semimetal edge proof (Python-validated)
 - [Genesis](https://github.com/nicholaskouns-create/Genesis) — Open EEG intent-decoder benchmark
-- [Kiliani](https://github.com/nicholaskouns-create/Kiliani) — Critical dossier of the Passiones of St Kilian and the Killion–Kouns family archive
+- [Kiliani](https://github.com/nicholaskouns-create/Kiliani) — Critical dossier of the Passiones of St Kilian and the Killion–Kouns family archive · [Linea Familiae](https://nicholaskouns-create.github.io/Kiliani/family.html#linea-familiae)
 
 Root site: [nicholaskouns-create.github.io](https://nicholaskouns-create.github.io/).
 
