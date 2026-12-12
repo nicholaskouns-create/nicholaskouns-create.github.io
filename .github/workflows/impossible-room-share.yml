@@ -1,0 +1,50 @@
+name: Impossible Room share assets
+on:
+  push:
+    branches: [main]
+    paths: ['impossible-room/share.svg','impossible-room/favicon.svg','.github/workflows/impossible-room-share.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: impossible-room-share
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install cairosvg==2.7.1 pillow==11.2.1
+      - name: Render and verify social assets
+        run: |
+          python - <<'PY'
+          import cairosvg
+          from PIL import Image
+          from pathlib import Path
+          p=Path('impossible-room')
+          for source,dest,w,h in [('share.svg','share.png',1200,630),('favicon.svg','apple-touch-icon.png',180,180),('favicon.svg','favicon-32.png',32,32)]:
+              cairosvg.svg2png(url=str(p/source),write_to=str(p/dest),output_width=w,output_height=h)
+              with Image.open(p/dest) as im:
+                  assert im.size==(w,h) and im.format=='PNG'
+                  im.verify()
+              print(dest,w,h)
+          PY
+      - name: Publish assets
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add impossible-room/share.png impossible-room/apple-touch-icon.png impossible-room/favicon-32.png
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Museum: render share image and device icons'
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git rebase origin/main
+            if git push origin HEAD:main; then exit 0; fi
+            sleep 3
+          done
+          exit 1
