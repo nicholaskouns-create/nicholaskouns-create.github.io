@@ -1,0 +1,52 @@
+name: Impossible Room public exhibits
+on:
+  push:
+    branches: [main]
+    paths: ['impossible-room/**', '.github/workflows/impossible-room.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-save playwright@1.51.1
+      - run: npx playwright install --with-deps chromium
+      - name: Exercise live museum in mobile Chromium
+        run: |
+          node --input-type=module <<'JS'
+          import {chromium} from 'playwright';
+          import assert from 'node:assert/strict';
+          const b=await chromium.launch({headless:true});
+          const p=await b.newPage({viewport:{width:390,height:844},reducedMotion:'reduce'});
+          const url='https://nicholaskouns-create.github.io/impossible-room/';
+          try {
+            let ready=false;
+            for(let i=0;i<8;i++){
+              try{
+                const r=await p.goto(url+'?test='+Date.now(),{waitUntil:'domcontentloaded'});
+                if(r.ok()){await p.waitForFunction(()=>window.museumReceipt?.tests===16,{},{timeout:15000});ready=true;break}
+              }catch(e){console.log('Deployment retry',String(e))}
+              await new Promise(r=>setTimeout(r,10000));
+            }
+            assert(ready,'Live deployment and carrier failed to load');
+            const rec=await p.evaluate(()=>window.museumReceipt);
+            assert.equal(rec.rank,47);assert(rec.maxReconstructionError<1e-9);
+            await p.fill('#secret','Mathematical magic 🕺');
+            await p.click('#scramble');assert.equal(await p.inputValue('#secret'),'');
+            await p.click('#recover');assert.equal(await p.locator('#message-result').textContent(),'Mathematical magic 🕺');
+            await p.click('#hide');assert.equal(await p.locator('#sculpture-result').textContent(),'47 lights.');
+            await p.click('#reconstruct');assert.equal(await p.locator('#sculpture-result').textContent(),'125 lights.');
+            for(let i=0;i<5;i++)await p.click('#shake');
+            const clock=await p.evaluate(()=>window.museumClockReceipt);
+            assert(clock.matchedRetention>.999999);assert(clock.linearRetention<clock.matchedRetention);assert(clock.matchedPhaseError<1e-9);
+            await p.click('#refresh-oracle');
+            await p.waitForFunction(()=>document.querySelector('#oracle-count').textContent.includes('scored'),{},{timeout:25000});
+            assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Mobile horizontal overflow');
+            console.log(JSON.stringify({public_url:url,receipt:rec,clock,oracle:await p.locator('#oracle-count').textContent(),status:'PASS'}));
+          } finally {await b.close()}
+          JS
