@@ -10,6 +10,7 @@ on:
       - "website/**"
       - "unified/**"
       - "electroweak/**"
+      - "E47-Electroweak-Identities/**"
       - "meta-ai-artifact/**"
       - "README.md"
       - "certificates/**"
@@ -79,11 +80,12 @@ jobs:
         run: |
           set -euo pipefail
           base="https://${GITHUB_REPOSITORY_OWNER}.github.io"
-          for route in "/" "/website/" "/e47-identity/"; do
+          for route in "/" "/website/" "/e47-identity/" "/website/electroweak/" "/E47-Electroweak-Identities/"; do
             case "$route" in
               "/") marker="The Mathematical City · Nicholas Kouns";;
               "/website/") marker="<title>The Mathematical City</title>";;
               "/e47-identity/") marker="<title>E47 Identity | Mathematical City</title>";;
+              "/website/electroweak/"|"/E47-Electroweak-Identities/") marker="<title>E47 Electroweak Identities</title>";;
             esac
             verified=0
             for attempt in $(seq 1 24); do
