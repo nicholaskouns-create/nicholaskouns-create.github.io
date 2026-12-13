@@ -32,7 +32,7 @@ async function read(x){
  ops=circuit;psi=x.statevector.map(z=>C(z[0],z[1]));measured=x.measurement.collapsed;lastOutcome=x.measurement.outcome;
  draw();render();log('> RECEIPT IMPORTED · REPLAY VERIFIED');status('Imported; digest and circuit replay verified.');
 }
-$('receipt-export').onclick=async()=>{try{const r=await receipt(),a=document.createElement('a'),u=URL.createObjectURL(new Blob([JSON.stringify(r,null,2)],{type:'application/json'}));a.href=u;a.download='matrix-quantum-receipt.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),2000);status('JSON receipt exported.');}catch(e){status(e.message)}};
+$('receipt-export').onclick=async()=>{try{const r=await receipt();void import('/latent/circuit.mjs').then(m=>{m.mountCircuit(document.querySelector('main'),'MATRIX');m.publish('MATRIX',r)}).catch(()=>{});const a=document.createElement('a'),u=URL.createObjectURL(new Blob([JSON.stringify(r,null,2)],{type:'application/json'}));a.href=u;a.download='matrix-quantum-receipt.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),2000);status('JSON receipt exported.');}catch(e){status(e.message)}};
 $('receipt-copy').onclick=async()=>{try{await navigator.clipboard.writeText(JSON.stringify(await receipt(),null,2));status('Receipt copied.');}catch(e){status(e.message)}};
 $('receipt-import').onclick=()=>$('receipt-file').click();
 $('receipt-file').onchange=async e=>{try{const f=e.target.files[0];if(f){if(f.size>100000)throw Error('Receipt too large');await read(JSON.parse(await f.text()));}}catch(err){status('Import rejected: '+err.message)}e.target.value='';};

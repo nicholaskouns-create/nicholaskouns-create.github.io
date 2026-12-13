@@ -1,7 +1,7 @@
 // Independent, same-origin publication/readout circuit. No commands, keys, raw data,
 // or remote writes. Attribution is descriptive, not authentication.
-export const SCHEMA='CITY-SPECTRAL-PUBLICATION-1';
-export const KINDS=['GRID','TIME','RADAR','DENSITY','QGNN','ENTRAIN','EDGE','LATENT'];
+export const SCHEMA='CITY-SPECTRAL-PUBLICATION-2';
+export const KINDS=['GRID','TIME','RADAR','DENSITY','QGNN','ENTRAIN','EDGE','LATENT','NEURAL_LAB','RASTER','RELAY','MATRIX','SKYRMION'];
 export const DECAY=[[32400,1],[12544,9],[11664,28],[19600,27],[186624,13]].flatMap(([v,n])=>Array(n).fill(1-v/99144));
 const N=KINDS.length, owners=DECAY.map((_,j)=>j%N), counts=KINDS.map((_,i)=>owners.filter(j=>j===i).length);
 const finite=x=>typeof x==='number'&&Number.isFinite(x);
@@ -14,7 +14,12 @@ export function encode(kind,r){
  case 'RADAR': {if(r?.format!=='Grid Multimodal Radar v1')throw Error('Radar snapshot');const c=Object.values(r.counts??{});if(!c.length||c.some(v=>!finite(v)||v<0))throw Error('Radar count');return scalar(Math.log1p(c.reduce((a,b)=>a+b,0)),8);}
  case 'DENSITY':return scalar(r?.holdout_rmse_p47-r?.holdout_rmse_raw);
  case 'QGNN':return scalar(r?.expectation);
- case 'ENTRAIN':return scalar(r?.mse);
+ case 'NEURAL_LAB':return scalar(r?.mse);
+ case 'ENTRAIN':return scalar(r?.entrained_residual-r?.control_residual);
+ case 'RASTER':if(r?.carrier!==125||r?.kernel_rank!==47)throw Error('Raster spectral receipt');return scalar(r.retained_energy_fraction);
+ case 'RELAY':{if(r?.schema!=='KKP-GRID-RELAY-1.0')throw Error('RELAY snapshot');const loads=Object.values(r.isos??{}).map(v=>v.load_mw).filter(finite);if(!loads.length)throw Error('No available load');return scalar(loads.reduce((a,b)=>a+b,0),300000);}
+ case 'MATRIX':{if(r?.schema!=='city.quantum.state-receipt.v1'||r.statevector?.length!==8||!r.statevector.every(v=>Array.isArray(v)&&v.length===2&&v.every(finite)))throw Error('Matrix receipt');return scalar(r.statevector[0].reduce((s,v)=>s+v*v,0));}
+ case 'SKYRMION':if(r?.schema!=='CITY-FLIGHT-STATE-1.0')throw Error('Flight receipt');return scalar(r.speedMps,100);
  case 'EDGE':return scalar(r?.finalResidual);
  case 'LATENT':if(!['accepted','rejected','error','pass','fail'].includes(r?.outcome))throw Error('Compiler receipt');return r.outcome==='accepted'||r.outcome==='pass'?1:0;
  default:throw Error('Unknown publisher');
@@ -41,7 +46,7 @@ export function createLearner(kind){
 }
 const instances=new Map(),lastGridTick=new Map();let channel=null;
 function bus(){if(channel)return channel;if(typeof window==='undefined'||typeof BroadcastChannel!=='function')return null;
- channel=new BroadcastChannel('mathematical-city-spectral-publications-v1');
+ channel=new BroadcastChannel('mathematical-city-spectral-publications-v2');
  channel.onmessage=e=>{if(valid(e.data))for(const l of instances.values())l.accept(e.data);};return channel;
 }
 function get(kind){if(!instances.has(kind))instances.set(kind,createLearner(kind));return instances.get(kind);}
@@ -54,6 +59,7 @@ export function publish(kind,record){
 }
 export function localReadout(kind){bus();return get(kind).snapshot();}
 export function proofLink(engine='lean'){if(!['lean','coq'].includes(engine))throw Error('Unknown prover');return '/latent/?proof=projector-preservation&engine='+engine;}
+export function generateShellClaim(engine,c){if(!['lean','coq'].includes(engine)||![0,2,6,12,20,30,42].includes(c))throw Error('Unsupported exact shell claim');const k=((c-6)*(c-30))**2,delta=Math.abs(99144-k);if(c===6||c===30)return engine==='lean'?`theorem shell_fixed : ${k} = 0 := by decide\n`:`Theorem shell_fixed : ${k} = 0. Proof. reflexivity. Qed.\n`;return engine==='lean'?`theorem shell_bound : 17 * ${delta} ≤ 15 * 99144 := by decide\n`:`Require Import ZArith Lia.\nOpen Scope Z_scope.\nTheorem shell_bound : 17 * ${delta} <= 15 * 99144. Proof. lia. Qed.\n`;}
 export function mountCircuit(root,kind){
  if(!root||root.querySelector('[data-spectral-kind="'+kind+'"]'))return;bus();get(kind);
  const section=document.createElement('details'),title=document.createElement('summary'),note=document.createElement('p'),out=document.createElement('pre'),link=document.createElement('a');

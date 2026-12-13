@@ -62,7 +62,13 @@ jobs:
           path: circuit-receipt.json
       - run: sudo apt-get update -qq && sudo apt-get install -y coq
       - run: coqc latent/ProjectorPreservation.v
+      - name: Generate and compile exact shell claims (Coq)
+        run: |
+          node --input-type=module -e 'import {generateShellClaim as g} from "./latent/circuit.mjs";import {writeFileSync} from "node:fs";for(const c of [0,2,6,12,20,30,42])writeFileSync(`/tmp/Shell${c}.v`,g("coq",c))'
+          for c in 0 2 6 12 20 30 42; do coqc /tmp/Shell$c.v; done
       - run: |
           curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o /tmp/elan-init.sh
           sh /tmp/elan-init.sh -y --default-toolchain leanprover/lean4:v4.35.0 --no-modify-path
           "$HOME/.elan/bin/lean" latent/ProjectorPreservation.lean
+          node --input-type=module -e 'import {generateShellClaim as g} from "./latent/circuit.mjs";import {writeFileSync} from "node:fs";for(const c of [0,2,6,12,20,30,42])writeFileSync(`/tmp/Shell${c}.lean`,g("lean",c))'
+          for c in 0 2 6 12 20 30 42; do "$HOME/.elan/bin/lean" /tmp/Shell$c.lean; done
