@@ -28,36 +28,37 @@ export function createLearner(kind){
  const k=KINDS.indexOf(kind);let z=Array(78).fill(0),w=Array(79).fill(0),u=w.slice(),last=null,n=0,ownLoss=0,sharedLoss=0,seen=new Set();
  const own=x=>x.map((v,j)=>j===0||owners[j-1]===k?v:0);
  function snapshot(){return {kind,cases:n,own_mse:n?ownLoss/n:null,shared_mse:n?sharedLoss/n:null,weights_79:w.slice(),own_weights_79:u.slice(),memory_78:z.slice(),scope:'Prequential next local normalized observable; diagnostic only, no native model mutation.'}}
- function accept(p){
-  if(!valid(p)||seen.has(p.id))return false;seen.add(p.id);if(seen.size>4096)seen.delete(seen.values().next().value);
-  if(p.kind===kind&&last){const a=bounded(dot(w,last)),b=bounded(dot(u,own(last))),e=p.value-a,f=p.value-b;
+ function accept(p,local=false){
+  if(!valid(p)||seen.has(p.id)||(p.kind===kind&&!local))return false;seen.add(p.id);if(seen.size>4096)seen.delete(seen.values().next().value);
+  if(local&&p.kind===kind&&last){const a=bounded(dot(w,last)),b=bounded(dot(u,own(last))),e=p.value-a,f=p.value-b;
    sharedLoss+=e*e;ownLoss+=f*f;n++;
    const xx=last,yy=own(last);const ra=.1/(1+dot(xx,xx)),rb=.1/(1+dot(yy,yy));
    w=w.map((v,j)=>bounded(v+ra*e*xx[j]));u=u.map((v,j)=>bounded(v+rb*f*yy[j]));
   }
-  z=step(z,p);if(p.kind===kind)last=[1,...z];return true;
+  z=step(z,p);if(local&&p.kind===kind)last=[1,...z];return true;
  }
  return {accept,snapshot};
 }
-const instances=new Map();let channel=null;
+const instances=new Map(),lastGridTick=new Map();let channel=null;
 function bus(){if(channel)return channel;if(typeof window==='undefined'||typeof BroadcastChannel!=='function')return null;
  channel=new BroadcastChannel('mathematical-city-spectral-publications-v1');
  channel.onmessage=e=>{if(valid(e.data))for(const l of instances.values())l.accept(e.data);};return channel;
 }
 function get(kind){if(!instances.has(kind))instances.set(kind,createLearner(kind));return instances.get(kind);}
 export function publish(kind,record){
+ if(kind==='GRID'){const tick=record?.folds?.at(-1)?.tick;if(typeof tick!=='string'||lastGridTick.get(kind)===tick)return null;lastGridTick.set(kind,tick);}
  const value=encode(kind,record),p={schema:SCHEMA,kind,id:crypto.randomUUID(),at:Date.now(),value};
- get(kind);for(const l of instances.values())l.accept(p);try{bus()?.postMessage(p)}catch{}
+ get(kind);for(const [k,l] of instances.entries())l.accept(p,k===kind);try{bus()?.postMessage(p)}catch{}
  if(typeof window!=='undefined')window.dispatchEvent(new CustomEvent('city:spectral-publication',{detail:structuredClone(p)}));
  return p;
 }
 export function localReadout(kind){bus();return get(kind).snapshot();}
 export function proofLink(engine='lean'){if(!['lean','coq'].includes(engine))throw Error('Unknown prover');return '/latent/?proof=projector-preservation&engine='+engine;}
 export function mountCircuit(root,kind){
- if(!root||root.dataset.spectralCircuit)return;root.dataset.spectralCircuit='1';bus();get(kind);
+ if(!root||root.querySelector('[data-spectral-kind="'+kind+'"]'))return;bus();get(kind);
  const section=document.createElement('details'),title=document.createElement('summary'),note=document.createElement('p'),out=document.createElement('pre'),link=document.createElement('a');
- title.textContent='E₄₇ · independent complementary-memory learner';note.textContent='Same-origin open tabs exchange bounded normalized observables. Next-publication diagnostic; native model and evidence class unchanged. No authenticated transport or cross-device execution.';
+ section.dataset.spectralKind=kind;title.textContent='E₄₇ · '+kind+' complementary-memory learner';note.textContent='Same-origin open tabs exchange bounded normalized observables. Next-publication diagnostic; native model and evidence class unchanged. No authenticated transport or cross-device execution.';
  link.href=proofLink();link.target='_blank';link.rel='noopener';link.textContent='LATENT · projector-preservation proof ↗';
  const render=()=>{const r=localReadout(kind);out.textContent=JSON.stringify({kind:r.kind,cases:r.cases,own_mse:r.own_mse,shared_mse:r.shared_mse},null,2);};
- const timer=setInterval(render,3000);window.addEventListener('pagehide',()=>clearInterval(timer),{once:true});section.append(title,note,out,link);root.append(section);render();
+ const timer=setInterval(render,3000);window.addEventListener('pagehide',()=>clearInterval(timer),{once:true});const save=document.createElement('button');save.type='button';save.textContent='Export local readout';save.onclick=()=>{const url=URL.createObjectURL(new Blob([JSON.stringify(localReadout(kind),null,2)],{type:'application/json'})),a=document.createElement('a');a.href=url;a.download='city-'+kind.toLowerCase()+'-readout.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};section.append(title,note,out,link,save);root.append(section);render();
 }
