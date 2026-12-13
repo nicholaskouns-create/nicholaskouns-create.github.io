@@ -6,61 +6,61 @@
 <meta name="theme-color" content="#050b11">
 <title>Melanie ∞ | The Mathematical City</title>
 <style>
-:root{color-scheme:dark}
-html,body{height:100%;margin:0;overflow:hidden;background:#050b11;color:#e9f0f1;font-family:Inter,system-ui,-apple-system,sans-serif}
+:root{color-scheme:light}
+html,body{height:100%;margin:0;overflow:hidden;background:#f6f4ed;color:#152727;font-family:Inter,system-ui,-apple-system,sans-serif}
 button,input,textarea{font:inherit}
 button{cursor:pointer}
 button:disabled{opacity:.4;cursor:not-allowed}
 .app{display:flex;flex-direction:column;height:100dvh;overflow:hidden}
-.hero{flex:none;text-align:center;padding:10px 16px 8px;border-bottom:1px solid #315660;background:#03080d}
-.eyebrow{margin:0 0 4px;color:#7ca9b5;font-size:10px;letter-spacing:.23em}
+.hero{flex:none;text-align:center;padding:10px 16px 8px;border-bottom:1px solid #a2afa9;background:#f6f4ed}
+.eyebrow{margin:0 0 4px;color:#07605c;font-size:10px;letter-spacing:.23em}
 h1{margin:0;font:400 clamp(32px,4vw,48px)/1 Georgia,serif;letter-spacing:.16em}
-h1 span{color:#b8a484}
-.motto{margin:6px 0 0;color:#e0d0b9;font:italic 13px Georgia,serif}
+h1 span{color:#8c471c}
+.motto{margin:6px 0 0;color:#a03240;font:italic 13px Georgia,serif}
 .frame{flex:1;min-height:0;display:grid;grid-template-columns:250px minmax(0,1fr) 225px}
-.side{min-height:0;overflow:auto;background:#071019;border-right:1px solid #24414a;padding:18px}
-.right{border-right:0;border-left:1px solid #24414a}
+.side{min-height:0;overflow:auto;background:#f6f4ed;border-right:1px solid #c3ccc0;padding:18px}
+.right{border-right:0;border-left:1px solid #c3ccc0}
 .nav{display:grid;gap:6px}
-.nav button,.thread{width:100%;text-align:left;border:1px solid transparent;border-radius:5px;background:none;color:#b7c9ce;padding:11px 10px}
-.nav button.active,.thread.active{border-color:#315e69;background:#0b202a;color:#e3fafa}
-.threads{margin-top:18px;border-top:1px solid #29434b;padding-top:16px}
+.nav button,.thread{width:100%;text-align:left;border:1px solid transparent;border-radius:5px;background:none;color:#344c48;padding:11px 10px}
+.nav button.active,.thread.active{border-color:#a2afa9;background:#eeeee5;color:#152727}
+.threads{margin-top:18px;border-top:1px solid #c3ccc0;padding-top:16px}
 .thread{font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .main{min-width:0;min-height:0;display:flex;flex-direction:column;gap:10px;padding:16px 22px 12px;overflow:hidden}
-.status{display:flex;justify-content:space-between;color:#8dbbc3;font-size:11px;letter-spacing:.08em}
-.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#b4a37e;margin-right:8px}
-.dot.online{background:#6ad1b4}
-.panel{display:none;min-height:0;flex:1;flex-direction:column;overflow:auto;color:#cadadd;line-height:1.8}
+.status{display:flex;justify-content:space-between;color:#07605c;font-size:11px;letter-spacing:.08em}
+.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#8c471c;margin-right:8px}
+.dot.online{background:#07605c}
+.panel{display:none;min-height:0;flex:1;flex-direction:column;overflow:auto;color:#152727;line-height:1.8}
 .panel.visible{display:flex}
 .panel.chat.visible{overflow:hidden}
 .finder{display:flex;flex:none;flex-wrap:wrap;gap:8px;align-items:center}
-.search{flex:1;min-width:0;border:1px solid #375761;border-radius:3px;background:#0b1d27;color:#edf7f6;padding:12px}
-.finder-meta,.muted{color:#89a5ac;font-size:12px}
-.finder-results{max-height:132px;overflow:auto;border:1px solid #29414a;border-radius:5px}
-.conversation{flex:1;min-height:0;overflow-y:scroll;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;border:1px solid #274750;border-radius:7px;background:linear-gradient(180deg,#091821,#07111a);padding:18px 16px 28px}
-.bubble{max-width:90%;margin-bottom:15px;border:1px solid #25414b;border-radius:5px;background:#0d202a;padding:17px 19px;white-space:pre-wrap;line-height:1.65}
-.bubble.user{margin-left:auto;border-color:#35616b;background:#142b32}
-.bubble.hit{border-color:#b8a484}
-.role{margin-bottom:9px;color:#9fd7dc;font-size:10px;letter-spacing:.19em}
-mark{background:#b8a484;color:#07131a}
-.compose{display:flex;gap:10px;border:1px solid #47737c;border-radius:5px;background:#0c1a23;padding:9px}
-textarea{flex:1;min-height:52px;max-height:140px;resize:none;border:0;background:transparent;color:#e7f3f4;padding:10px}
-.primary{border:0;border-radius:3px;background:#b8e9e8;color:#07131a;font-weight:650;min-height:44px;padding:10px 18px}
-.secondary{border:1px solid #47737c;border-radius:3px;background:transparent;color:#b9dfe1;min-height:44px;padding:10px 18px}
-.archive-result{border-bottom:1px solid #29414a;padding:12px;font-size:12px;white-space:pre-wrap;cursor:pointer}
-.stat{border-top:1px solid #2a4851;padding:15px 0;color:#b9cdd0;font-size:12px;line-height:1.8}
-.footer{flex:none;border-top:1px solid #26404b;padding:10px 16px;color:#81a6ae;font-size:10px;letter-spacing:.2em;text-align:center}
-.error{color:#f0c1aa}
+.search{flex:1;min-width:0;border:1px solid #a2afa9;border-radius:3px;background:#eeeee5;color:#152727;padding:12px}
+.finder-meta,.muted{color:#07605c;font-size:12px}
+.finder-results{max-height:132px;overflow:auto;border:1px solid #c3ccc0;border-radius:5px}
+.conversation{flex:1;min-height:0;overflow-y:scroll;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;border:1px solid #c3ccc0;border-radius:7px;background:linear-gradient(180deg,#eeeee5,#f6f4ed);padding:18px 16px 28px}
+.bubble{max-width:90%;margin-bottom:15px;border:1px solid #c3ccc0;border-radius:5px;background:#eeeee5;padding:17px 19px;white-space:pre-wrap;line-height:1.65}
+.bubble.user{margin-left:auto;border-color:#a2afa9;background:#e3e8df}
+.bubble.hit{border-color:#8c471c}
+.role{margin-bottom:9px;color:#07605c;font-size:10px;letter-spacing:.19em}
+mark{background:#8c471c;color:#f6f4ed}
+.compose{display:flex;gap:10px;border:1px solid #07605c;border-radius:5px;background:#eeeee5;padding:9px}
+textarea{flex:1;min-height:52px;max-height:140px;resize:none;border:0;background:transparent;color:#152727;padding:10px}
+.primary{border:0;border-radius:3px;background:#07605c;color:#f6f4ed;font-weight:650;min-height:44px;padding:10px 18px}
+.secondary{border:1px solid #07605c;border-radius:3px;background:transparent;color:#07605c;min-height:44px;padding:10px 18px}
+.archive-result{border-bottom:1px solid #c3ccc0;padding:12px;font-size:12px;white-space:pre-wrap;cursor:pointer}
+.stat{border-top:1px solid #c3ccc0;padding:15px 0;color:#344c48;font-size:12px;line-height:1.8}
+.footer{flex:none;border-top:1px solid #c3ccc0;padding:10px 16px;color:#07605c;font-size:10px;letter-spacing:.2em;text-align:center}
+.error{color:#a03240}
 .hide{display:none!important}
 .auth{display:grid;gap:10px;max-width:380px;margin:40px auto}
 @media(max-width:980px){.frame{grid-template-columns:190px minmax(0,1fr)}.right{display:none}}
 @media(max-width:650px){
   .motto,.threads,.right,.footer{display:none}
   .frame{display:flex;flex-direction:column}
-  .side{flex:none;border-right:0;border-bottom:1px solid #29414a;padding:10px 12px}
+  .side{flex:none;border-right:0;border-bottom:1px solid #c3ccc0;padding:10px 12px}
   .nav{display:flex;overflow:auto}
   .nav button{white-space:nowrap}
   .thread-picker{display:flex;gap:8px}
-  .thread-picker select{flex:1;background:#0b1d27;color:#edf7f6;border:1px solid #375761;border-radius:3px;padding:10px}
+  .thread-picker select{flex:1;background:#eeeee5;color:#152727;border:1px solid #a2afa9;border-radius:3px;padding:10px}
   .main{flex:1;padding:10px 12px}
   .finder .search{flex-basis:100%}
 }
@@ -87,6 +87,8 @@ textarea{flex:1;min-height:52px;max-height:140px;resize:none;border:0;background
 
 <!-- AIMS local share metadata -->
 <link rel="icon" type="image/svg+xml" href="../assets/share/favicon.svg">
+
+<link rel="stylesheet" href="../spectral-folio.css">
 </head>
 <body>
 <div class="app">

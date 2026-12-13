@@ -25,37 +25,37 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=STIX+Two+Text:ital,wght@0,400;0,500;0,600;1,400&display=swap">
 <style>
-:root{--field:#07090c;--ink:#ece7dc;--kernel:#2fbfa8;--brass:#c4a574;--serif:"STIX Two Text",Palatino,serif;--mono:"IBM Plex Mono",ui-monospace,monospace}
+:root{--field:#f6f4ed;--ink:#152727;--kernel:#07605c;--brass:#8c471c;--serif:"STIX Two Text",Palatino,serif;--mono:"IBM Plex Mono",ui-monospace,monospace}
 *{box-sizing:border-box}
-html{color-scheme:dark}
-body{margin:0;background:var(--field);color:var(--ink);font:400 1.0625rem/1.5 var(--serif);background-image:linear-gradient(to right,rgba(236,231,220,.07) 1px,transparent 1px),linear-gradient(to bottom,rgba(236,231,220,.07) 1px,transparent 1px);background-size:3rem 3rem}
+html{color-scheme:light}
+body{margin:0;background:var(--field);color:var(--ink);font:400 1.0625rem/1.5 var(--serif);background-image:linear-gradient(to right,rgba(21,39,39,.07) 1px,transparent 1px),linear-gradient(to bottom,rgba(21,39,39,.07) 1px,transparent 1px);background-size:3rem 3rem}
 a{color:inherit}
 button,input,textarea{font:inherit;color:inherit}
 button{cursor:pointer}
 main{max-width:72rem;margin:0 auto;padding:1.5rem 1rem 4rem}
 .kicker{font:500 .75rem/1 var(--mono);letter-spacing:.18em;color:var(--kernel)}
 h1{margin:.6rem 0 0;font-weight:400;font-size:clamp(3rem,10vw,5.5rem);line-height:.92;letter-spacing:-.02em}
-.lede{max-width:38rem;color:rgba(236,231,220,.75)}
-.facts{display:grid;gap:.75rem;margin:1.5rem 0;padding:1rem 0;border-top:1px solid rgba(236,231,220,.15);border-bottom:1px solid rgba(236,231,220,.15)}
+.lede{max-width:38rem;color:rgba(21,39,39,.75)}
+.facts{display:grid;gap:.75rem;margin:1.5rem 0;padding:1rem 0;border-top:1px solid rgba(21,39,39,.15);border-bottom:1px solid rgba(21,39,39,.15)}
 @media(min-width:700px){.facts{grid-template-columns:repeat(3,1fr)}}
-.facts span{display:block;font:400 .75rem/1.4 var(--mono);color:rgba(236,231,220,.5)}
+.facts span{display:block;font:400 .75rem/1.4 var(--mono);color:rgba(21,39,39,.5)}
 .facts strong{font-weight:400;font-family:var(--mono);font-size:.95rem}
 .grid{display:grid;gap:1.25rem}
 @media(min-width:900px){.grid{grid-template-columns:1fr 1.2fr}}
-label{display:block;margin-top:1rem;font:400 .75rem/1 var(--mono);color:rgba(236,231,220,.55)}
-textarea,input[type=text]{width:100%;margin-top:.4rem;padding:.7rem .8rem;border:1px solid rgba(236,231,220,.15);border-radius:.75rem;background:rgba(236,231,220,.05)}
+label{display:block;margin-top:1rem;font:400 .75rem/1 var(--mono);color:rgba(21,39,39,.55)}
+textarea,input[type=text]{width:100%;margin-top:.4rem;padding:.7rem .8rem;border:1px solid rgba(21,39,39,.15);border-radius:.75rem;background:rgba(21,39,39,.05)}
 textarea{min-height:7rem;resize:vertical}
 .check{display:flex;gap:.7rem;align-items:flex-start;margin-top:1rem;font-size:.95rem}
 button.primary,button.ghost{min-height:2.75rem;margin-top:1rem;padding:0 1rem;border-radius:.75rem;font:400 .85rem/1 var(--mono)}
 button.primary{border:0;background:var(--kernel);color:var(--field)}
 button.ghost{border:1px solid var(--kernel);background:transparent;color:var(--kernel)}
 button:disabled{opacity:.4}
-.card{border:1px solid rgba(236,231,220,.15);border-radius:.75rem;padding:1rem}
-.card.brass{border-color:rgba(196,165,116,.55)}
+.card{border:1px solid rgba(21,39,39,.15);border-radius:.75rem;padding:1rem}
+.card.brass{border-color:rgba(140,71,28,.55)}
 .card h2{margin:0;font-weight:400;font-size:1.6rem}
 .mono{font-family:var(--mono);font-size:.8rem;word-break:break-all}
 .metrics{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin:1rem 0;font-family:var(--mono);font-size:.8rem}
-.metrics span{display:block;color:rgba(236,231,220,.5)}
+.metrics span{display:block;color:rgba(21,39,39,.5)}
 .out{margin-top:1rem;padding-left:.8rem;border-left:2px solid var(--kernel);font-size:1.15rem}
 .warn{color:var(--brass)}
 .layer{margin-top:1rem}
@@ -65,13 +65,15 @@ ol.steps{padding:0;list-style:none}
 ol.steps li{display:flex;gap:.7rem;margin-top:.6rem}
 ol.steps b{font-weight:400;font-family:var(--mono);color:var(--kernel)}
 .links{padding:0;list-style:none}
-.links li{border-top:1px solid rgba(236,231,220,.1)}
+.links li{border-top:1px solid rgba(21,39,39,.1)}
 .links a{display:block;padding:.7rem 0;text-decoration:none}
 .links a:hover{color:var(--kernel)}
-.links small{display:block;color:rgba(236,231,220,.55)}
-footer{margin-top:2.5rem;padding-top:1rem;border-top:1px solid rgba(236,231,220,.15);font:400 .75rem/1.5 var(--mono);color:rgba(236,231,220,.5)}
+.links small{display:block;color:rgba(21,39,39,.55)}
+footer{margin-top:2.5rem;padding-top:1rem;border-top:1px solid rgba(21,39,39,.15);font:400 .75rem/1.5 var(--mono);color:rgba(21,39,39,.5)}
 #log{max-height:18rem;overflow:auto}
 </style>
+
+<link rel="stylesheet" href="../spectral-folio.css">
 </head>
 <body>
 <main>

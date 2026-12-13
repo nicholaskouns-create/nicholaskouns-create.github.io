@@ -10,29 +10,29 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
   <style>
-    :root{--bg:#0b0c0e;--surface:#121518;--raised:#171c1f;--line:#283035;--fg:#f0eee8;--muted:#9aa5a8;--faint:#6f7a7d;--live:#62d5cc;--lock:#b9e6c8;--ghost:#b88352;--danger:#d98e7d;--display:'Newsreader',Georgia,serif;--sans:'IBM Plex Sans',system-ui,sans-serif;--mono:'IBM Plex Mono',ui-monospace,monospace}
+    :root{--bg:#f6f4ed;--surface:#eeeee5;--raised:#eeeee5;--line:#e3e8df;--fg:#152727;--muted:#4c615b;--faint:#4c615b;--live:#07605c;--lock:#07605c;--ghost:#8c471c;--danger:#a03240;--display:'Newsreader',Georgia,serif;--sans:'IBM Plex Sans',system-ui,sans-serif;--mono:'IBM Plex Mono',ui-monospace,monospace}
     *{box-sizing:border-box}html,body{margin:0;height:100%;background:var(--bg);color:var(--fg);font-family:var(--sans)}
     button,input{font:inherit;color:inherit}button{cursor:pointer}
     .app{min-height:100dvh;display:flex;flex-direction:column}
-    header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 18px;border-bottom:1px solid var(--line);background:rgba(11,12,14,.96)}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 18px;border-bottom:1px solid var(--line);background:rgba(246,244,237,.96)}
     .kicker{margin:0;color:var(--muted);font:500 11px var(--mono);letter-spacing:.18em;text-transform:uppercase}
     h1{margin:2px 0 0;font:500 40px/0.95 var(--display);letter-spacing:-.03em}
     .sub{margin:0;color:var(--muted);font:italic 16px var(--display)}
     .title{display:flex;align-items:baseline;gap:12px}
     .meta{display:flex;align-items:center;gap:12px}
     .readout{text-align:right;font:11px var(--mono);color:var(--muted)}
-    .pill{border-radius:999px;padding:7px 12px;font:500 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;background:rgba(185,230,200,.14);color:var(--lock)}
-    .pill.bad{background:rgba(217,142,125,.16);color:var(--danger)}
+    .pill{border-radius:999px;padding:7px 12px;font:500 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;background:rgba(7,96,92,.14);color:var(--lock)}
+    .pill.bad{background:rgba(160,50,64,.16);color:var(--danger)}
     a.city{color:var(--live);font:500 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;text-decoration:none}
     main{flex:1;display:grid;grid-template-columns:minmax(0,1fr) 360px;min-height:0}
-    .plate{position:relative;min-height:52vh;background:radial-gradient(circle at 50% 42%,#142026 0,#0b0c0e 62%)}
+    .plate{position:relative;min-height:52vh;background:radial-gradient(circle at 50% 42%,#eeeee5 0,#f6f4ed 62%)}
     canvas{display:block;width:100%;height:100%;touch-action:none}
     aside{overflow:auto;border-left:1px solid var(--line);background:var(--surface);padding:16px;display:flex;flex-direction:column;gap:12px}
     section{background:var(--raised);border-radius:9px;padding:14px}
     section h2{margin:0 0 8px;font:500 22px var(--display)}
     .row{display:flex;gap:8px}
     .row button,.chips button{border:1px solid var(--line);background:transparent;border-radius:999px;padding:10px 12px;font:600 11px var(--mono);letter-spacing:.04em}
-    .row button.primary,.chips button.on{background:var(--live);border-color:var(--live);color:#071112}
+    .row button.primary,.chips button.on{background:var(--live);border-color:var(--live);color:#f6f4ed}
     .row button.icon{width:44px;padding:0}
     label.slider{display:block;margin-top:10px;color:var(--faint);font:11px var(--mono);letter-spacing:.08em;text-transform:uppercase}
     input[type=range]{width:100%;accent-color:var(--live);margin-top:6px}
@@ -64,6 +64,8 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+
+<link rel="stylesheet" href="../spectral-folio.css">
 </head>
 <body>
   <div class="app">

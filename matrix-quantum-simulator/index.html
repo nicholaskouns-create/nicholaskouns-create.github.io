@@ -3,20 +3,20 @@
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Matrix | Quantum Simulator</title>
 <style>
-body{margin:0;background:#030b09;color:#54ff43;font:14px 'Courier New',monospace}
+body{margin:0;background:#f6f4ed;color:#24603f;font:14px 'Courier New',monospace}
 main{max-width:1100px;margin:0 auto;padding:24px}
-a{color:#54ff43}.card{border:1px solid #357b55;border-radius:12px;padding:18px;margin:14px 0;background:#07110e}
+a{color:#24603f}.card{border:1px solid #a2afa9;border-radius:12px;padding:18px;margin:14px 0;background:#f6f4ed}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}
-.btn{display:block;border:1px solid #357b55;border-radius:10px;padding:12px;text-decoration:none;position:relative}
-.btn:hover{background:#0d1c16}
+.btn{display:block;border:1px solid #a2afa9;border-radius:10px;padding:12px;text-decoration:none;position:relative}
+.btn:hover{background:#eeeee5}
 .btn small{opacity:.7}
 .actions{display:flex;gap:6px;margin-top:6px;font-size:11px}
-.actions button,.actions a{background:transparent;border:1px solid #357b55;color:#54ff43;padding:4px 8px;border-radius:6px;cursor:pointer;text-decoration:none}
-.status{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;margin-bottom:12px;padding:8px 12px;background:#05150f;border:1px solid #357b55;border-radius:8px}
+.actions button,.actions a{background:transparent;border:1px solid #a2afa9;color:#24603f;padding:4px 8px;border-radius:6px;cursor:pointer;text-decoration:none}
+.status{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;margin-bottom:12px;padding:8px 12px;background:#f6f4ed;border:1px solid #a2afa9;border-radius:8px}
 .status span{opacity:.85}
-iframe{width:100%;height:70vh;border:1px solid #357b55;border-radius:12px;background:#000}
-.footer{margin-top:24px;padding-top:12px;border-top:1px solid #357b55;font-size:11px;opacity:.7;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-.footer a{color:#7fe8d6}
+iframe{width:100%;height:70vh;border:1px solid #a2afa9;border-radius:12px;background:#f6f4ed}
+.footer{margin-top:24px;padding-top:12px;border-top:1px solid #a2afa9;font-size:11px;opacity:.7;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.footer a{color:#07605c}
 </style>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Mathematical City">
@@ -26,6 +26,8 @@ iframe{width:100%;height:70vh;border:1px solid #357b55;border-radius:12px;backgr
 <meta property="og:image" content="https://nicholaskouns-create.github.io/assets/og/matrix-quantum-simulator.jpg">
 <link rel="icon" href="https://nicholaskouns-create.github.io/invariant-truth/favicon.svg" type="image/svg+xml">
 <meta name="twitter:card" content="summary_large_image">
+
+<link rel="stylesheet" href="../spectral-folio.css">
 </head><body><main>
 <h1>THE MATRIX: QUANTUM SIMULATOR</h1>
 <p>Three-qubit circuit laboratory, state visualization, presets, and embedded browser surface.</p>
@@ -61,10 +63,10 @@ document.querySelectorAll('.btn').forEach(a=>{
  actions.appendChild(copy);
 });
 </script>
-<aside style="margin:18px auto;padding:16px 19px;background:#0c1c2c;color:#dbe9f2;border:1px solid #3b6671;border-radius:10px;font:14px/1.55 system-ui;max-width:1100px"><strong>Unified E₄₇ spectral kernel · PQC & formal verification suite</strong><p style="margin:6px 0 9px;color:#a9c3cb">Canonical four-panel monograph covering the 125→47 kernel, K² minimax contraction, ML-KEM/threshold-RLWE design, NTT/SHOE checks, CPTP channels, and paired Lean/Coq proof excerpts.</p><a href="/e47-casimir-filter/unified-pqc.html" style="color:#8ce5d8;text-decoration:underline">Open the complete unified research suite ↗</a></aside><!-- KKP-GRID-DOOR-1 · doorway to Grid, the live U.S. power-grid monitor (Identity/tools/grid/install_door.py) -->
+<aside style="margin:18px auto;padding:16px 19px;background:#eeeee5;color:#152727;border:1px solid #a2afa9;border-radius:10px;font:14px/1.55 system-ui;max-width:1100px"><strong>Unified E₄₇ spectral kernel · PQC & formal verification suite</strong><p style="margin:6px 0 9px;color:#07605c">Canonical four-panel monograph covering the 125→47 kernel, K² minimax contraction, ML-KEM/threshold-RLWE design, NTT/SHOE checks, CPTP channels, and paired Lean/Coq proof excerpts.</p><a href="/e47-casimir-filter/unified-pqc.html" style="color:#07605c;text-decoration:underline">Open the complete unified research suite ↗</a></aside><!-- KKP-GRID-DOOR-1 · doorway to Grid, the live U.S. power-grid monitor (Identity/tools/grid/install_door.py) -->
 <a id="kkp-grid-door" href="https://nicholaskouns-create.github.io/Identity/grid/" title="Grid · live U.S. power-grid monitor with a certified spectral auditor" aria-label="Open Grid, the live U.S. power-grid monitor" style="position:fixed;left:12px;bottom:12px;z-index:2147483000;display:inline-flex;align-items:center;gap:7px;padding:7px 11px;border-radius:999px;background:rgba(9,11,13,.86);border:1px solid rgba(110,223,212,.38);color:#6edfd4;font:600 10px/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.16em;text-decoration:none;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);box-shadow:0 6px 24px rgba(0,0,0,.35)">GRID</a>
 <script src="https://nicholaskouns-create.github.io/Identity/grid/door.js" defer></script>
 <!-- /KKP-GRID-DOOR-1 -->
-<!-- AIMS-E47-RESEARCH-LINKS-20261124 --><aside aria-label="AIMS connected instruments" style="max-width:1100px;margin:24px auto 64px;padding:16px;background:#090b0e;color:#eee;border:1px solid #555;font:13px/1.6 system-ui;position:relative;z-index:1"><div style="letter-spacing:.15em;font:600 11px monospace">AIMS RESEARCH INSTITUTE · CONNECTED INSTRUMENTS</div><div style="display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:10px"><a style="color:#d9f4f5;text-decoration:underline" href="https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/kartekeya-spec001/">Kartekeya SPEC 001</a><a style="color:#d9f4f5;text-decoration:underline" href="https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/matrix/">Matrix City</a><a style="color:#d9f4f5;text-decoration:underline" href="https://nicholaskouns-create.github.io/matrix-quantum-simulator/">Matrix Quantum Simulator</a><a style="color:#d9f4f5;text-decoration:underline" href="https://nicholaskouns-create.github.io/e47-identity/">E47 Identity</a><a style="color:#d9f4f5;text-decoration:underline" href="https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/runtime-e47-bridge/">Runtime E47 Bridge</a><a style="color:#d9f4f5;text-decoration:underline" href="https://nicholaskouns-create.github.io/quantum-clock/phase-retention/">Protected Clock</a><a style="color:#d9f4f5;text-decoration:underline" href="https://nicholaskouns-create.github.io/Time/">Time</a><a style="color:#d9f4f5;text-decoration:underline" href="https://nicholaskouns-create.github.io/E47-Kartekeya/">Mathematical City</a><a style="color:#d9f4f5;text-decoration:underline" href="https://nicholaskouns-create.github.io/scientific-apps/">Scientific Apps</a><a style="color:#d9f4f5;text-decoration:underline" href="https://nicholaskouns-create.github.io/Identity/">Identity</a></div><small>Independent instruments · navigation only · evidence and runtimes remain distinct.</small></aside><!-- /AIMS-E47-RESEARCH-LINKS-20261124 -->
+<!-- AIMS-E47-RESEARCH-LINKS-20261124 --><aside aria-label="AIMS connected instruments" style="max-width:1100px;margin:24px auto 64px;padding:16px;background:#f6f4ed;color:#152727;border:1px solid #a2afa9;font:13px/1.6 system-ui;position:relative;z-index:1"><div style="letter-spacing:.15em;font:600 11px monospace">AIMS RESEARCH INSTITUTE · CONNECTED INSTRUMENTS</div><div style="display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:10px"><a style="color:#152727;text-decoration:underline" href="https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/kartekeya-spec001/">Kartekeya SPEC 001</a><a style="color:#152727;text-decoration:underline" href="https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/matrix/">Matrix City</a><a style="color:#152727;text-decoration:underline" href="https://nicholaskouns-create.github.io/matrix-quantum-simulator/">Matrix Quantum Simulator</a><a style="color:#152727;text-decoration:underline" href="https://nicholaskouns-create.github.io/e47-identity/">E47 Identity</a><a style="color:#152727;text-decoration:underline" href="https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/runtime-e47-bridge/">Runtime E47 Bridge</a><a style="color:#152727;text-decoration:underline" href="https://nicholaskouns-create.github.io/quantum-clock/phase-retention/">Protected Clock</a><a style="color:#152727;text-decoration:underline" href="https://nicholaskouns-create.github.io/Time/">Time</a><a style="color:#152727;text-decoration:underline" href="https://nicholaskouns-create.github.io/E47-Kartekeya/">Mathematical City</a><a style="color:#152727;text-decoration:underline" href="https://nicholaskouns-create.github.io/scientific-apps/">Scientific Apps</a><a style="color:#152727;text-decoration:underline" href="https://nicholaskouns-create.github.io/Identity/">Identity</a></div><small>Independent instruments · navigation only · evidence and runtimes remain distinct.</small></aside><!-- /AIMS-E47-RESEARCH-LINKS-20261124 -->
 <!-- INVARIANT-TRUTH-LOCAL-20261210 --><details style="margin:1.5rem auto;padding:1rem;max-width:72ch;border:1px solid currentColor;border-radius:8px"><summary>Invariant Truth · Matrix</summary><p>For P=diag(1,0), T=P+aQ, PTⁿ=P and Tⁿx→Px.</p><label>Iteration / test parameter <input type="range" min="0" max="100" value="10" style="max-width:100%"></label><p><output aria-live="polite"></output></p><p><a href="https://nicholaskouns-create.github.io/invariant-truth/">Complete twenty-domain proof and source files</a></p><script>(()=>{const root=document.currentScript.parentElement,input=root.querySelector("input"),out=root.querySelector("output");function run(){const n=+input.value;out.textContent=(()=>{return 'xₙ = (1, '+((15/17)**n).toExponential(5)+'); P xₙ = (1,0)'})()}input.addEventListener("input",run);run()})();</script></details>
 </body></html>

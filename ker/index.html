@@ -23,8 +23,8 @@
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif&display=swap" rel="stylesheet">
   <style>
     :root {
-      --ink: #08090c; --bone: #e7efe9; --mute: #8ea399; --line: #24312c;
-      --kernel: #3dffe0; --rust: #c45c26; --rust-dim: #3a2218; --paper: #101614;
+      --ink: #f6f4ed; --bone: #152727; --mute: #4c615b; --line: #e3e8df;
+      --kernel: #07605c; --rust: #8c471c; --rust-dim: #e3e8df; --paper: #eeeee5;
     }
     * { box-sizing: border-box; }
     body { margin: 0; background: var(--ink); color: var(--bone); font-family: "IBM Plex Mono", ui-monospace, monospace; }
@@ -34,7 +34,7 @@
     .city a.brand { color: var(--bone); text-decoration: none; letter-spacing: 0.16em; font-size: 11px; }
     .city nav { display: flex; gap: 14px; flex-wrap: wrap; }
     .city nav a { color: var(--mute); text-decoration: none; font-size: 12px; }
-    .ker { min-height: 100dvh; padding: 16px 16px 32px; background: radial-gradient(1200px 480px at 50% -10%, rgba(61,255,224,.06), transparent 60%), var(--ink); }
+    .ker { min-height: 100dvh; padding: 16px 16px 32px; background: radial-gradient(1200px 480px at 50% -10%, rgba(7,96,92,.06), transparent 60%), var(--ink); }
     .ker-top, .ker-readout, .ker-floors, .ker-tools, .ker-pad { display: flex; align-items: center; }
     .ker-top { justify-content: space-between; gap: 12px; flex-wrap: wrap; }
     h1 { margin: 0; font-family: "Instrument Serif", Georgia, serif; font-size: 40px; font-weight: 400; letter-spacing: -0.04em; line-height: 0.9; }
@@ -53,10 +53,10 @@
     .ker-floors div, .ker-tools { display: flex; gap: 6px; flex-wrap: wrap; }
     .ker-floors button { min-width: 44px; min-height: 36px; }
     .ker-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; aspect-ratio: 1; }
-    .ker-cell { position: relative; min-height: 44px; border: 1px solid var(--line); background: #0c100e; color: var(--bone); padding: 0; }
+    .ker-cell { position: relative; min-height: 44px; border: 1px solid var(--line); background: #f6f4ed; color: var(--bone); padding: 0; }
     .ker-cell.here { outline: 2px solid var(--bone); outline-offset: -5px; }
-    .ker-cell.known-k { background: #164840; border-color: var(--kernel); }
-    .ker-cell.known-l { background: var(--rust-dim); border-color: #6a3818; }
+    .ker-cell.known-k { background: #c3ccc0; border-color: var(--kernel); }
+    .ker-cell.known-l { background: var(--rust-dim); border-color: #c3ccc0; }
     .ker-cell.ray { box-shadow: inset 0 0 0 1px var(--rust); }
     .ker-cell.ghost { box-shadow: inset 0 0 0 2px var(--bone); }
     .ker-cell.shut { opacity: 0.22; }
@@ -72,7 +72,7 @@
     .ker-row small { display: block; color: var(--mute); font-size: 9px; letter-spacing: 0.12em; }
     .ker-bins { display: grid; grid-template-columns: repeat(5, 1fr); gap: 3px; align-items: end; height: 36px; }
     .ker-bins button { height: 36px; padding: 0; border: 0; background: transparent; display: flex; align-items: flex-end; }
-    .ker-bins i { position: relative; display: block; width: 100%; background: rgba(231,239,233,.35); }
+    .ker-bins i { position: relative; display: block; width: 100%; background: rgba(21,39,39,.35); }
     .ker-bins em { position: absolute; left: 0; right: 0; bottom: 0; background: var(--rust); }
     .ker-log { min-height: 2.6em; margin: 10px 0 0; color: var(--mute); font-size: 12px; line-height: 1.45; }
     .ker-tools { margin-top: 12px; }
@@ -98,6 +98,8 @@
 
 <!-- AIMS local share metadata -->
 <link rel="icon" type="image/svg+xml" href="../assets/share/favicon.svg">
+
+<link rel="stylesheet" href="../spectral-folio.css">
 </head>
 <body>
   <header class="city">
