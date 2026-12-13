@@ -168,10 +168,24 @@ for f in files:
     electroweak=title=='E47 Electroweak Identities'
     if electroweak:
         desc='Three electroweak identities from a 47-dimensional kernel and the Fermi constant.'
+    # Reviewed migration of the shared legacy Invariant Truth promotional image.
+    # The original raster remains intact; each public instrument receives its own card.
+    reviewed = {
+        'density/index.html': ('Density', 'Explore quantum topological tomography in the original embedded visualizer.'),
+        'e47-qec/index.html': ('E47 · Quantum Error Correction', 'A 47-dimensional spectral code with a constructed correctable error family and deterministic recovery.'),
+        'e47-transport-gradient/index.html': ('E47 · Transport–Gradient Dynamics', 'Invariant spectral transport and spatial-gradient dissipation on the 125-dimensional carrier.'),
+        'levinthal/index.html': ('Levinthal’s Paradox', 'Recursive spectral contraction preserves the kernel projection and approaches the nearest kernel point.'),
+        'qsvt-phi4/index.html': ('Φ₄ · Quantum Circuit Theater', 'Postselected quantum dilation of spectral contraction and its success probability.'),
+        'invariant-truth/index.html': ('Invariant Truth', 'A cross-domain theorem of invariant persistence across twenty mathematical structures.'),
+        'invariant-truth/extensions/index.html': ('Cube Intertwining & Syndrome Packing', 'Exact modular determinant certificate and optimal quantum syndrome packing.'),
+    }
+    reviewed_card = reviewed.get(rel.as_posix()) if image==base+'invariant-truth/og.png' else None
+    if reviewed_card:
+        title, desc = reviewed_card
     # Upgrade old generated families. Preserve bespoke and internal pages.
     internal=any(x in rel.as_posix().lower() for x in ('worker','latent-coq','fixture','/test','/vendor/','/upstream/'))
-    if not internal and (electroweak or (dark and known_generated and desc!=generic)):
-        name='sf-electroweak-v2.png' if electroweak else 'sf-v2-'+legacy
+    if not internal and (reviewed_card or electroweak or (dark and known_generated and desc!=generic)):
+        name='sf-electroweak-v2.png' if electroweak else ('sf-v3-'+legacy if reviewed_card else 'sf-v2-'+legacy)
         if not a.dry_run:
             assets.mkdir(parents=True,exist_ok=True);share_card(assets/name,title,desc)
         new=set_meta(old,'og:image',base+'assets/share/'+name)
@@ -181,13 +195,14 @@ for f in files:
             if meta_content(new,key):new=set_meta(new,key,title+' · Spectral Folio schematic')
         for key,val in [('og:image:width','1200'),('og:image:height','630'),('og:image:type','image/png')]:
             if not has(new,key):tags.append('<meta property="'+key+'" content="'+val+'">')
-        if meta_content(new,'og:description')==generic:new=set_meta(new,'og:description',desc)
+        if reviewed_card or meta_content(new,'og:description')==generic:new=set_meta(new,'og:description',desc)
+        if reviewed_card and meta_content(new,'twitter:description'):new=set_meta(new,'twitter:description',desc)
         if not meta_content(new,'twitter:image'):tags.append('<meta name="twitter:image" content="'+safe(base+'assets/share/'+name)+'">')
         if not meta_content(new,'og:image:alt'):tags.append('<meta property="og:image:alt" content="'+safe(title+' · Spectral Folio schematic')+'">')
         if new!=old:
             if not a.dry_run:path.write_bytes(new.encode('utf-8'))
             changed.append(f);old=new
-    if dark and not internal and not (electroweak or (known_generated and desc!=generic)):print('REVIEW dark bespoke or insufficient description:',f,image)
+    if dark and not internal and not (reviewed_card or electroweak or (known_generated and desc!=generic)):print('REVIEW dark bespoke or insufficient description:',f,image)
     if not re.search(r'<link\b[^>]*\brel\s*=\s*(["\'])(?:[^"\']*\b)?icon\b[^"\']*\1',old,re.I):
         tags.append('<link rel="icon" type="image/svg+xml" href="'+safe(os.path.relpath(icon,path.parent))+'">')
         if not a.dry_run:
