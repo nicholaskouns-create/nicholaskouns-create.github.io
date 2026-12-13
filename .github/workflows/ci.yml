@@ -17,6 +17,16 @@ jobs:
           node-version: '22'
       - run: node --test matrix-quantum-simulator/receipt.test.cjs
 
+  aetheris-kernelos:
+    name: AETHERIS KernelOS kernel, field, register and passport replay
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - run: node --test aetheris/core.test.cjs
+
   test:
     name: Pytest – E47 canonical invariants
     runs-on: ubuntu-latest

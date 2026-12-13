@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <meta name="theme-color" content="#f6f4ed" />
+  <title>AETHERIS · KernelOS</title>
+  <meta name="description" content="The 125 → 47 kernel computed live, a Yee-lattice double slit read by three qubits, and passports the Python runtime verifies." />
+  <link rel="icon" type="image/svg+xml" href="../assets/share/favicon.svg">
+  <link rel="stylesheet" href="../spectral-folio.css">
+  <style>
+    :root{
+      --paper:#f6f4ed;--card:#fbfaf6;--soft:#eef0e8;--ink:#152727;--muted:#455c56;--teal:#103b3c;--mint:#99f4cc;--apricot:#ffad68;
+      --rule:#b5c0b7;--link:#0a5a55;--ok:#0f6a5f;--bad:#9b2c1c;--warn:#8a4a12;
+      --serif:Georgia,"Times New Roman",serif;--sans:system-ui,-apple-system,"Segoe UI",sans-serif;
+      --mono:ui-monospace,"SFMono-Regular",Consolas,monospace;--math:ui-monospace,"SFMono-Regular","DejaVu Sans Mono",Consolas,monospace;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:120px;-webkit-text-size-adjust:100%}
+    body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 var(--sans)}
+    a{color:var(--link)}
+    button,select,input{font:inherit;color:inherit}
+    button{cursor:pointer}
+    .kicker{margin:0;color:var(--link);font:500 11px var(--mono);letter-spacing:.16em;text-transform:uppercase}
+    .mono{font-family:var(--mono)}
+    .math{font-family:var(--math)}
+    .nt{text-transform:none;letter-spacing:.02em;font-size:11px}
+    var{font-style:normal;text-transform:none;letter-spacing:0;font-family:var(--math)}
+    sup,sub{line-height:0;font-size:.72em}
+
+    /* header */
+    .top{position:sticky;top:0;z-index:20;background:var(--paper);border-bottom:1px solid var(--rule)}
+    .top-inner{max-width:1480px;margin:0 auto;padding:14px 20px 0;display:flex;align-items:flex-end;justify-content:space-between;gap:12px 16px;flex-wrap:wrap}
+    .brand h1{margin:4px 0 0;font:400 48px/0.98 var(--serif);letter-spacing:-.035em;color:var(--ink)}
+    .brand h1 em{font-style:italic;color:var(--muted);font-size:.6em;letter-spacing:-.01em;margin-left:.3em}
+    .meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding-bottom:6px}
+    .chip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--rule);border-radius:999px;padding:5px 10px;font:500 10.5px var(--mono);letter-spacing:.08em;color:var(--muted);text-transform:uppercase;white-space:nowrap}
+    .chip.kept{background:var(--teal);border-color:var(--teal);color:var(--mint)}
+    .pill{display:inline-flex;align-items:center;gap:7px;border-radius:999px;padding:6px 12px;font:600 10.5px var(--mono);letter-spacing:.1em;text-transform:uppercase;background:var(--mint);color:var(--teal)}
+    .pill .dot{width:7px;height:7px;border-radius:50%;background:currentColor}
+    .pill.init{background:#ffe3c8;color:#7a3f0d}
+    .pill.paused{background:var(--soft);color:var(--muted)}
+    .tabs{max-width:1480px;margin:8px auto 0;padding:0 14px;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+    .tabs::-webkit-scrollbar{display:none}
+    .tabs a{flex:0 0 auto;padding:10px 12px 11px;font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-decoration:none;border-bottom:2px solid transparent}
+    .tabs a:hover{color:var(--ink);text-decoration:none}
+    .tabs a.on{color:var(--teal);border-bottom-color:var(--teal)}
+
+    main{max-width:1480px;margin:0 auto;padding:22px 20px 40px}
+    .sf-imprint{width:min(1440px,calc(100% - 40px))}
+
+    /* runtime tiles */
+    .tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:0}
+    .tile{border:1px solid var(--rule);border-radius:5px;padding:12px 14px 11px;min-width:0;background:var(--card)}
+    .tile dt{display:flex;justify-content:space-between;gap:8px;color:var(--muted);font:500 10px var(--mono);letter-spacing:.12em;text-transform:uppercase}
+    .tile dd{margin:2px 0 0;padding-top:.24em;font:500 21px/1.15 var(--mono);color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-variant-numeric:tabular-nums}
+    .tile small{display:block;margin-top:4px;color:var(--muted);font:11px/1.4 var(--mono)}
+    .ok{color:var(--ok)} .bad{color:var(--bad)} .warn{color:var(--warn)}
+
+    /* layout */
+    .grid{display:grid;grid-template-columns:minmax(0,1.32fr) minmax(360px,1fr);gap:18px;margin-top:18px;align-items:start}
+    .col{display:flex;flex-direction:column;gap:18px;min-width:0}
+    .card{background:var(--card);border:1px solid var(--rule);border-radius:5px;padding:18px 18px 16px;min-width:0}
+    .card-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px 12px;margin-bottom:12px;flex-wrap:wrap}
+    .card h2{margin:4px 0 0;font:400 30px/1.06 var(--serif);letter-spacing:-.028em;color:var(--ink)}
+    .card h2 .sub{font:italic 400 17px var(--serif);color:var(--muted);letter-spacing:0;margin-left:8px}
+    .num{color:var(--muted);font:500 11px var(--mono);letter-spacing:.14em;margin-right:6px}
+    .ev{display:inline-flex;align-items:center;border-radius:4px;padding:3px 7px;font:600 10px var(--mono);letter-spacing:.06em;white-space:nowrap}
+    .ev.e0{border:1px solid #c98a4e;background:#fff3e6;color:#7a3f0d}
+    .ev.e1{border:1px solid var(--teal);background:var(--teal);color:var(--mint)}
+    .ev.e2{border:1px dashed #7d8f88;color:var(--muted)}
+    .ev.pass{border:1px solid #6fd2ad;background:var(--mint);color:var(--teal)}
+    .ev.fail{border:1px solid #d9a191;background:#f6d2c8;color:var(--bad)}
+    .evs{display:flex;gap:5px;flex-wrap:wrap;justify-content:flex-end}
+    .seg{display:inline-flex;border:1px solid var(--rule);border-radius:999px;padding:2px;gap:2px;flex:0 0 auto;background:var(--paper)}
+    .seg button{border:0;background:transparent;border-radius:999px;padding:6px 11px;font:500 10.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+    .seg button.on{background:var(--teal);color:var(--paper)}
+
+    /* field */
+    .stage{position:relative;aspect-ratio:1/1;width:100%;max-height:min(78vh,760px);margin:0 auto;border-radius:5px;overflow:hidden;background:var(--teal)}
+    .stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none}
+    .stage .hint{position:absolute;left:8px;bottom:8px;max-width:calc(100% - 16px);padding:3px 9px;border-radius:8px;background:rgba(16,59,60,.8);font:11px/1.45 var(--mono);color:rgba(246,244,237,.88);pointer-events:none}
+    .stage .tag{position:absolute;right:8px;top:8px;padding:3px 9px;border-radius:999px;background:rgba(16,59,60,.8);font:500 10px/1.45 var(--mono);letter-spacing:.12em;color:rgba(246,244,237,.88);text-transform:uppercase;pointer-events:none}
+    .controls{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:12px}
+    .btn{border:1px solid var(--rule);background:transparent;border-radius:999px;padding:9px 14px;font:600 11px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink)}
+    .btn:hover{border-color:var(--muted)}
+    .btn.primary{background:var(--teal);border-color:var(--teal);color:var(--paper)}
+    .btn.ghost{color:var(--muted)}
+    .btn.icon{width:36px;padding:9px 0;text-align:center}
+    .btn:disabled{opacity:.45;cursor:default}
+    .gain{display:inline-flex;align-items:center;gap:4px;margin-left:auto}
+    .gain span{font:10px var(--mono);letter-spacing:.1em;color:var(--muted);text-transform:uppercase;margin-right:4px}
+    .cbar{display:flex;align-items:center;gap:8px;margin-top:10px;font:10.5px var(--mono);color:var(--muted)}
+    .cbar i{flex:1;height:7px;border-radius:4px;background:linear-gradient(90deg,#d9fff0,#99f4cc 19%,#2f8070 37%,#103b3c 50%,#785c3e 63%,#ffad68 81%,#ffe4c4)}
+    .caption{margin:10px 0 0;color:var(--muted);font:12px/1.55 var(--mono)}
+    .split{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px;padding-top:14px;border-top:1px solid var(--rule)}
+    .metric .label{display:flex;justify-content:space-between;align-items:baseline;gap:8px;color:var(--muted);font:500 10px var(--mono);letter-spacing:.12em;text-transform:uppercase;flex-wrap:wrap}
+    .metric .value{margin-top:4px;font:500 18px var(--mono);font-variant-numeric:tabular-nums}
+    .metric .formula{color:var(--muted);font:11.5px var(--math);margin-top:2px}
+    .live{display:inline-flex;align-items:center;gap:5px;color:var(--ok);font:600 9.5px var(--mono);letter-spacing:.12em}
+    .live::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--ok);animation:blink 1.6s infinite}
+    @keyframes blink{50%{opacity:.25}}
+    .chart{display:block;width:100%;height:96px;margin-top:8px;background:var(--teal);border-radius:5px}
+    .chart.tall{height:150px}
+
+    /* kernel */
+    .lines{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:5px}
+    .lines li{font:12.5px/1.5 var(--math);color:var(--ink);display:flex;gap:10px;justify-content:space-between;border-bottom:1px dotted var(--rule);padding-bottom:5px}
+    .lines li span:last-child{color:var(--muted);text-align:right}
+    .lines li.kept{color:var(--link);font-weight:600}
+
+    /* deck */
+    fieldset{border:0;margin:0;padding:0}
+    legend{padding:0;margin:4px 0 10px;color:var(--ink);font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase}
+    legend b{color:var(--muted);font-weight:500;margin-right:8px}
+    .fields{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px}
+    .field{display:flex;flex-direction:column;gap:5px;min-width:0}
+    .field.wide{grid-column:1/-1}
+    .field label{display:flex;justify-content:space-between;gap:8px;color:var(--muted);font:500 10px var(--mono);letter-spacing:.1em;text-transform:uppercase}
+    .field label output{color:var(--ink);letter-spacing:.02em;text-transform:none;font-size:11.5px}
+    select{appearance:none;-webkit-appearance:none;background:var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23455c56' stroke-width='1.4'/%3E%3C/svg%3E") no-repeat right 11px center;border:1px solid var(--rule);border-radius:5px;padding:9px 30px 9px 10px;font:13px var(--sans);width:100%;color:var(--ink)}
+    input[type=range]{width:100%;accent-color:#10645c;margin:2px 0 0;height:22px}
+    .note{margin:12px 0 0;color:var(--muted);font-size:13px;line-height:1.55}
+    .deck-sep{height:1px;background:var(--rule);margin:16px 0 14px}
+
+    /* spectrum + state */
+    .readrow{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;font:12px var(--mono);color:var(--muted)}
+    .readrow b{color:var(--ink);font-weight:600}
+    .phase{display:inline-flex;margin-top:10px;font:600 10.5px var(--mono);letter-spacing:.12em;padding:6px 10px;border-radius:4px;background:var(--mint);color:var(--teal)}
+    .phase.ep{background:#ffe3c8;color:#7a3f0d}
+    .phase.broken{background:#f6d2c8;color:var(--bad)}
+    .bars{display:grid;gap:5px;margin-top:6px}
+    .bar{display:grid;grid-template-columns:44px 1fr 54px;align-items:center;gap:10px;font:12px var(--mono)}
+    .bar .lab{color:var(--muted)}
+    .bar .track{height:10px;border-radius:5px;background:#e2e6dc;overflow:hidden}
+    .bar .fill{display:block;height:100%;width:0;border-radius:5px;background:linear-gradient(90deg,#2f8070,var(--teal));transition:width .18s linear}
+    .bar .val{text-align:right;color:var(--ink);font-variant-numeric:tabular-nums}
+    .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px}
+    .stat{background:var(--soft);border-radius:5px;padding:9px 10px;min-width:0}
+    .stat .k{color:var(--muted);font:500 10.5px var(--mono);letter-spacing:.03em}
+    .stat .v{margin-top:0;padding-top:.24em;font:500 15px var(--mono);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-variant-numeric:tabular-nums}
+    .stat.wide{grid-column:1/-1}
+
+    /* passport */
+    .passport-status{display:flex;align-items:center;gap:9px;font:500 12.5px var(--mono);color:#7a3f0d}
+    .passport-status.ok{color:var(--ok)}
+    .passport-status.bad{color:var(--bad)}
+    .digest{margin-top:10px;padding:10px 12px;background:var(--soft);border:1px solid var(--rule);border-radius:5px;font:12px/1.5 var(--mono);color:var(--ink);word-break:break-all}
+    .digest .lbl{display:block;color:var(--muted);font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:3px;word-break:normal;overflow-wrap:normal}
+    .digest .lbl var{white-space:nowrap}
+    .receipts{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:5px;overflow:hidden}
+    .receipts li{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px;align-items:center;background:var(--card);padding:8px 10px;font:11.5px var(--mono)}
+    .receipts li .m{color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+    .receipts li .d{display:block;color:var(--muted);font-size:10.5px;margin-top:1px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+    .chain{margin:12px 0 0;display:flex;gap:6px;flex-wrap:wrap}
+    .chain span{font:10.5px var(--mono);color:var(--muted);border:1px solid var(--rule);border-radius:999px;padding:4px 9px}
+    .chain span.head{color:var(--teal);border-color:var(--teal)}
+    details{margin-top:12px;border-top:1px solid var(--rule);padding-top:10px}
+    summary{cursor:pointer;color:var(--muted);font:500 11px var(--mono);letter-spacing:.08em;text-transform:uppercase}
+    pre{margin:10px 0 0;padding:12px;background:#e9ece3;border:1px solid var(--rule);border-radius:5px;overflow:auto;font:11.5px/1.55 var(--mono);color:var(--teal)}
+    .toast{min-height:1.4em;margin-top:8px;font:11.5px var(--mono);color:var(--ok)}
+
+    footer{max-width:1480px;margin:0 auto;padding:22px 20px 70px;border-top:1px solid var(--rule);color:var(--muted);font:11px/1.7 var(--mono)}
+    footer .row{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center}
+    footer .row + .row{margin-top:8px}
+    footer a{color:var(--link);text-decoration:none;border-bottom:1px solid var(--rule)}
+    footer a:hover{border-bottom-color:var(--link)}
+    footer .boundary{margin-top:12px;max-width:880px;color:var(--muted);font:13px/1.6 var(--sans)}
+
+    @media (max-width:1060px){
+      .grid{display:flex;flex-direction:column;align-items:stretch}
+      .col{display:contents}
+      #field{order:1}#deck{order:2}#kernel{order:3}#spectrum{order:4}#quantum{order:5}#passports{order:6}
+      .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+    }
+    @media (max-width:560px){
+      .top-inner{padding:10px 14px 0}
+      .brand h1{font-size:31px}
+      .meta .chip.kept{display:none}
+      html{scroll-padding-top:118px}
+      main{padding:14px 12px 30px}
+      .sf-imprint{width:calc(100% - 24px)}
+      .card{padding:14px 12px 12px}
+      .card h2{font-size:25px}
+      .tile dd{font-size:18px}
+      .fields{grid-template-columns:1fr}
+      .split{grid-template-columns:1fr}
+      .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .gain{margin-left:0}
+      .meta .chip.opt{display:none}
+      .kicker .opt{display:none}
+      .tabs{padding:0 6px}
+      .tabs a{padding:10px 8px 11px;letter-spacing:.08em}
+      .lines li{flex-direction:column;gap:2px}
+      .lines li span:last-child{text-align:left;font-size:11.5px}
+    }
+    @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.live::before{animation:none}}
+  </style>
+
+<!-- AIMS local share metadata -->
+<meta property="og:title" content="AETHERIS · KernelOS">
+<meta property="og:description" content="The 125 → 47 kernel computed live, a Yee-lattice double slit read by three qubits, and passports the Python runtime verifies.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nicholaskouns-create.github.io/aetheris/">
+<meta property="og:image" content="https://nicholaskouns-create.github.io/assets/share/sf-e3b5ef2bdc98ba0af50a.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="AETHERIS · KernelOS · Spectral Folio schematic">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://nicholaskouns-create.github.io/assets/share/sf-e3b5ef2bdc98ba0af50a.png">
+<meta name="twitter:image:alt" content="AETHERIS · KernelOS · Spectral Folio schematic">
+</head>
+<body>
+<div class="sf-imprint"><span>Nicholas Kouns</span><a href="https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/spectral-folio/">App Collection ↗</a></div>
+<header class="top">
+  <div class="top-inner">
+    <div class="brand">
+      <p class="kicker">◇ The Mathematical City<span class="opt"> · Research instrument</span></p>
+      <h1>AETHERIS<em>KernelOS</em></h1>
+    </div>
+    <div class="meta">
+      <span class="chip opt" title="Web runtime version">runtime <b id="app-version" class="mono">0.2.0</b></span>
+      <span class="chip kept" title="dim V → dim ker K">125 → 47</span>
+      <span class="chip opt">local compute</span>
+      <span id="status" class="pill init"><span class="dot"></span><span id="status-text">Initializing</span></span>
+    </div>
+  </div>
+  <nav class="tabs" aria-label="Sections">
+    <a href="#field" data-sec="field">Field</a>
+    <a href="#deck" data-sec="deck">Deck</a>
+    <a href="#quantum" data-sec="quantum">Quantum</a>
+    <a href="#passports" data-sec="passports">Passports</a>
+    <a href="#runtime" data-sec="runtime">Runtime</a>
+  </nav>
+</header>
+
+<main>
+  <section id="runtime" aria-label="Runtime readouts">
+    <dl class="tiles">
+      <div class="tile"><dt>Kernel dimension <span id="t-ker-ok"></span></dt><dd id="t-ker">— / 125</dd><small>dim ker K · exact census</small></div>
+      <div class="tile"><dt><var>Ω<sub>c</sub></var></dt><dd id="t-omega">—</dd><small id="t-omega-sub">canonical carrier</small></div>
+      <div class="tile"><dt>Projection residual <span id="t-res-ok"></span></dt><dd id="t-res">—</dd><small>‖KP<sub>47</sub>x‖&nbsp;/&nbsp;(432‖x‖) · tol&nbsp;10<sup>−8</sup></small></div>
+      <div class="tile"><dt>Quantum purity</dt><dd id="t-purity">—</dd><small>Tr ρ² · three-qubit register</small></div>
+      <div class="tile"><dt><span>T<sub>1</sub> / T<sub>2</sub></span></dt><dd id="t-t1t2">—</dd><small id="t-tphi">open-system noise</small></div>
+      <div class="tile"><dt>Integration step</dt><dd id="t-dt">Δt = 0.45</dd><small id="t-step">step&nbsp;0 · t&nbsp;=&nbsp;0</small></div>
+      <div class="tile"><dt>CFL <span id="t-cfl-ok"></span></dt><dd id="t-cfl">—</dd><small>√2·cΔt/Δx&nbsp;&lt;&nbsp;1 · 2D Yee lattice</small></div>
+      <div class="tile"><dt>Contraction <span id="t-rho-ok"></span></dt><dd id="t-rho">—</dd><small>Γ*&nbsp;=&nbsp;I&nbsp;−&nbsp;K²/99144 · ρ*&nbsp;=&nbsp;15/17</small></div>
+    </dl>
+  </section>
+
+  <div class="grid">
+    <div class="col">
+      <section id="field" class="card" aria-labelledby="field-title">
+        <div class="card-head">
+          <div>
+            <p class="kicker">Field · waveforge.fdtd</p>
+            <h2 id="field-title">Electromagnetic field<span class="sub">E<sub>z</sub>, normalized</span></h2>
+          </div>
+          <div class="seg" role="tablist" aria-label="Field view">
+            <button class="on" data-view="field" aria-pressed="true">Field</button>
+            <button data-view="surface" aria-pressed="false">Surface</button>
+            <button data-view="bloch" aria-pressed="false">Bloch</button>
+          </div>
+        </div>
+        <div class="stage" id="stage">
+          <canvas id="field-canvas" role="img" aria-label="Live electric-field map, E z, of the double slit"></canvas>
+          <span class="tag" id="stage-tag">E2 · simulation</span>
+          <span class="hint" id="stage-hint">Tap the field to reposition the source.</span>
+        </div>
+        <div class="controls">
+          <button class="btn primary" id="play" aria-pressed="true">Pause</button>
+          <button class="btn" id="pulse">Pulse</button>
+          <button class="btn ghost" id="reset">Reset</button>
+          <div class="gain" aria-label="Display gain">
+            <span>gain</span>
+            <button class="btn icon" id="gain-down" aria-label="Lower display gain">−</button>
+            <button class="btn icon" id="gain-up" aria-label="Raise display gain">+</button>
+          </div>
+        </div>
+        <div class="cbar"><span>−</span><i></i><span>+</span><span id="scale-read" class="mono">±—</span></div>
+        <p class="caption" id="field-caption">2D Yee lattice · E<sub>z</sub> polarization (TM<sub>z</sub>: E<sub>z</sub>, H<sub>x</sub>, H<sub>y</sub>) · 96 × 96 + 12-cell PML · double slit · source (0.23, 0.50)</p>
+        <div class="split">
+          <div class="metric">
+            <div class="label"><span>Field energy</span><span class="live">LIVE</span></div>
+            <div class="value" id="energy">—</div>
+            <div class="formula">U = ½ Σ (εE<sub>z</sub>² + H<sub>x</sub>² + H<sub>y</sub>²) over the 96² interior</div>
+            <canvas class="chart" id="energy-chart" aria-label="Field energy history"></canvas>
+          </div>
+          <div class="metric">
+            <div class="label"><span>Screen <span class="nt">⟨E<sub>z</sub>²⟩ at x = 0.85</span></span><span id="corr" class="mono nt">r = —</span></div>
+            <div class="formula" id="screen-formula">simulation (teal) vs Huygens two-slit model (copper)</div>
+            <canvas class="chart tall" id="screen-chart" aria-label="Screen intensity against the Huygens model"></canvas>
+          </div>
+        </div>
+      </section>
+
+      <section id="kernel" class="card" aria-labelledby="kernel-title">
+        <div class="card-head">
+          <div>
+            <p class="kicker">Kernel · kartekeya.e47</p>
+            <h2 id="kernel-title">125 → 47<span class="sub">computed in this browser</span></h2>
+          </div>
+          <div class="evs"><span class="ev e0">E0 exact</span><span class="ev e1">E1 float64</span></div>
+        </div>
+        <canvas class="chart tall" id="sector-chart" aria-label="Casimir sectors and the kept 47"></canvas>
+        <ul class="lines" id="kernel-lines">
+          <li><span>C = J²<sub>total</sub> on V₂⊗V₂⊗V₂</span><span>spectrum {0, 2, 6, 12, 20, 30, 42}</span></li>
+          <li><span id="k-moments">μ = —, σ = —</span><span>first two moments, exact</span></li>
+          <li class="kept"><span id="k-kernel">K = (C − 6)(C − 30) · dim ker K = —</span><span>kept sectors</span></li>
+          <li><span id="k-proj">P<sub>47</sub> = C(C−2)(C−12)(C−20)(C−31)(C−42)/1814400</span><span id="k-proj-check">—</span></li>
+          <li><span>Γ* = I − K²/99144</span><span id="k-rate">ρ = —</span></li>
+        </ul>
+        <div class="metric" style="margin-top:14px">
+          <div class="label"><span>Kernel contraction · <span class="nt">log<sub>10</sub> ‖KΓ<sup>n</sup>x‖ / ‖Kx‖</span></span><span id="pass-read" class="mono nt">pass 0 / 432</span></div>
+          <canvas class="chart tall" id="contraction-chart" aria-label="Kernel contraction against the 15/17 slope"></canvas>
+          <div class="formula">mint: this run · dashed apricot: n·log₁₀(15/17) · flat tail: float64 floor, not a failure</div>
+        </div>
+      </section>
+    </div>
+
+    <div class="col">
+      <section id="deck" class="card" aria-labelledby="deck-title">
+        <div class="card-head">
+          <div>
+            <p class="kicker">Deck · experiment parameters</p>
+            <h2 id="deck-title">Field deck</h2>
+          </div>
+        </div>
+        <fieldset>
+          <legend><b>01</b>Field geometry</legend>
+          <div class="fields">
+            <div class="field"><label for="p-material">Material</label><select id="p-material"></select></div>
+            <div class="field"><label for="p-dimensions">Dimensions</label><select id="p-dimensions"><option value="64">64 × 64</option><option value="96" selected>96 × 96</option><option value="128">128 × 128</option></select></div>
+            <div class="field wide"><label for="p-geometry">Geometry</label><select id="p-geometry"></select></div>
+            <div class="field"><label for="p-f"><span>Source frequency <var>f</var></span> <output id="o-f">0.075</output></label><input id="p-f" type="range" min="0.045" max="0.11" step="0.0025" value="0.075"></div>
+            <div class="field"><label for="p-g"><span>Field coupling <var>g</var></span> <output id="o-g">0.40</output></label><input id="p-g" type="range" min="0" max="1" step="0.01" value="0.4"></div>
+            <div class="field"><label for="p-slitSep"><span>Slit separation <var>d</var></span> <output id="o-slitSep">24</output></label><input id="p-slitSep" type="range" min="10" max="44" step="2" value="24"></div>
+            <div class="field"><label for="p-slitWidth"><span>Slit width <var>a</var></span> <output id="o-slitWidth">7</output></label><input id="p-slitWidth" type="range" min="3" max="13" step="2" value="7"></div>
+          </div>
+        </fieldset>
+        <div class="deck-sep"></div>
+        <fieldset>
+          <legend><b>02</b>Quantum dynamics</legend>
+          <div class="fields">
+            <div class="field wide"><label for="p-init">Initial state</label><select id="p-init"></select></div>
+            <div class="field"><label for="p-gamma"><span>Gain / loss <var>γ</var></span> <output id="o-gamma">0.35</output></label><input id="p-gamma" type="range" min="0" max="2" step="0.01" value="0.35"></div>
+            <div class="field"><label for="p-J"><span>Exchange <var>J</var></span> <output id="o-J">0.004</output></label><input id="p-J" type="range" min="0" max="0.05" step="0.001" value="0.004"></div>
+            <div class="field"><label for="p-T1"><span>Relaxation <var>T<sub>1</sub></var></span> <output id="o-T1">100</output></label><input id="p-T1" type="range" min="20" max="400" step="5" value="100"></div>
+            <div class="field"><label for="p-T2"><span>Coherence <var>T<sub>2</sub></var></span> <output id="o-T2">80</output></label><input id="p-T2" type="range" min="10" max="800" step="5" value="80"></div>
+          </div>
+        </fieldset>
+        <p class="note">Units are normalized: c = Δx = 1, Δt = 0.45. T₂ ≤ 2T₁ is enforced (pure dephasing γ<sub>φ</sub> = 1/T₂ − 1/2T₁ ≥ 0). Section 01 and the initial state restart the run; γ, J, T₁, T₂ and g act live and are logged. Tap the field to reposition the source.</p>
+      </section>
+
+      <section id="spectrum" class="card" aria-labelledby="spec-title">
+        <div class="card-head">
+          <div>
+            <p class="kicker"><span class="num">03</span>spectrum.pt · L₀</p>
+            <h2 id="spec-title">Complex spectrum</h2>
+          </div>
+          <div class="seg" role="tablist" aria-label="Spectrum view">
+            <button class="on" data-spec="re" aria-pressed="true">Re</button>
+            <button data-spec="im" aria-pressed="false">Im</button>
+            <button data-spec="c" aria-pressed="false">L₀</button>
+          </div>
+        </div>
+        <div class="formula math" id="spec-formula" style="color:var(--fg);font-size:14px">λ<sub>±</sub>&nbsp;=&nbsp;±√(κ²&nbsp;−&nbsp;γ²) · H&nbsp;=&nbsp;[[iγ,&nbsp;κ],&nbsp;[κ,&nbsp;−iγ]], κ&nbsp;=&nbsp;1</div>
+        <canvas class="chart tall" id="spec-chart" style="height:190px" aria-label="Complex spectrum"></canvas>
+        <div><span class="phase" id="pt-phase">UNBROKEN PT · REAL PAIR</span></div>
+        <div class="readrow"><span>γ/κ = <b id="pt-ratio">0.350</b></span><span>λ<sub>±</sub> = <b id="pt-eig">±0.9367</b></span><span>L₀ gap <b id="l0-gap">—</b></span><span>relaxation <b id="l0-time">—</b></span></div>
+        <div class="metric" style="margin-top:12px">
+          <div class="label"><span>Dimer norm <span class="nt">‖ψ(t)‖², ψ(0) = (1, 0)</span></span><span class="mono nt" id="pt-norm-read">—</span></div>
+          <canvas class="chart" id="pt-chart" aria-label="Norm of the PT dimer state"></canvas>
+        </div>
+      </section>
+
+      <section id="quantum" class="card" aria-labelledby="q-title">
+        <div class="card-head">
+          <div>
+            <p class="kicker"><span class="num">04</span>register.lindblad</p>
+            <h2 id="q-title">Quantum state<span class="sub">three driven qubits</span></h2>
+          </div>
+          <div class="evs"><span class="ev e2">E2 simulation</span></div>
+        </div>
+        <div class="bars" id="pops"></div>
+        <div class="stats">
+          <div class="stat"><div class="k">entropy S(ρ<sub>0</sub>)</div><div class="v" id="q-entropy">— bits</div></div>
+          <div class="stat"><div class="k">concurrence C(ρ<sub>01</sub>)</div><div class="v" id="q-conc">—</div></div>
+          <div class="stat"><div class="k">purity Tr ρ²</div><div class="v" id="q-purity">—</div></div>
+          <div class="stat"><div class="k">λ<sub>min</sub>(ρ) ≥ 0</div><div class="v" id="q-mineig">—</div></div>
+          <div class="stat"><div class="k">|Tr ρ − 1|</div><div class="v" id="q-trace">—</div></div>
+          <div class="stat"><div class="k">ρ = ρ<sup>†</sup> error</div><div class="v" id="q-herm">—</div></div>
+          <div class="stat wide"><div class="k">drive g·|E<sub>z</sub>| at q0 · q1 · q2</div><div class="v" id="q-drive">—</div></div>
+        </div>
+        <p class="note">Qubits q0, q1, q2 sit on the screen at y = 0.34, 0.50, 0.66 and are driven by the local field, g·E<sub>z</sub>·σ<sub>x</sub>, resonant at ω = 2πf. The drive is semiclassical: the qubits read the field and do not act back on it. Amplitude damping (T₁) and pure dephasing (T<sub>φ</sub>) per qubit; exchange J along the chain. States are shown in the frame rotating at ω.</p>
+      </section>
+
+      <section id="passports" class="card" aria-labelledby="pp-title">
+        <div class="card-head">
+          <div>
+            <p class="kicker"><span class="num">05</span>citadel.passport</p>
+            <h2 id="pp-title">Citadel passport</h2>
+          </div>
+          <div class="evs"><span class="ev e1">E1 receipt</span></div>
+        </div>
+        <div class="passport-status" id="pp-status">Awaiting numerical witness</div>
+        <div class="digest"><span class="lbl">SHA-256 certificate digest · <var>aetheris.certificate/0.1</var></span><span id="pp-digest">—</span></div>
+        <ul class="receipts" id="pp-receipts"></ul>
+        <div class="chain" id="pp-chain"></div>
+        <div class="controls">
+          <button class="btn primary" id="seal">Seal passport</button>
+          <button class="btn" id="download" disabled>Download JSON</button>
+          <button class="btn ghost" id="copy" disabled>Copy digest</button>
+          <button class="btn ghost" id="verify" disabled>Verify</button>
+        </div>
+        <div class="toast" id="pp-toast" role="status"></div>
+        <details>
+          <summary>Verify with your Python AETHERIS runtime</summary>
+<pre id="pp-python">import json, sys
+sys.path.insert(0, "src")          # nicholaskouns-create.github.io checkout
+from aetheris import digest_data
+
+cert = json.load(open("aetheris-passport.json"))["certificate"]
+unsigned = {k: v for k, v in cert.items() if k != "certificate_digest"}
+assert digest_data(unsigned) == cert["certificate_digest"]
+print("certificate reproduces:", cert["certificate_digest"])</pre>
+        </details>
+        <p class="note">Checkpoints every 1,200 integration steps; each certificate names its parent, so the passports form a chain. Same parameters and events give the same certificate. A passport attests what these modules computed and checked in this browser. It is numerical evidence, not physical or hardware evidence.</p>
+      </section>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="row">
+    <span>AETHERIS / The Mathematical City</span>
+    <span id="f-status">initializing</span>
+    <span id="f-grid">grid 96²</span>
+    <span>ε* = 1/99144</span>
+    <span>numerical evidence · v<span id="f-version">0.2.0</span></span>
+  </div>
+  <div class="row">
+    <a href="https://github.com/nicholaskouns-create/nicholaskouns-create.github.io/blob/main/docs/aetheris_runtime.md">AETHERIS runtime contract</a>
+    <a href="https://github.com/nicholaskouns-create/nicholaskouns-create.github.io/tree/main/aetheris">Source and tests</a>
+    <a href="../website/interface.html?id=aetheris">Open in the City gateway</a>
+    <a href="https://github.com/nicholaskouns-create/E47-Kartekeya">E47-Kartekeya</a>
+    <a href="https://aetheris-kernelos.nicholaskouns.chatgpt.site/">Lineage: v0.1 prototype</a>
+  </div>
+  <p class="boundary">Evidence boundary. The 125 → 47 census is exact integer arithmetic (E0); the projector, residual and contraction rate are float64 machine checks (E1); the Yee-lattice field and the Lindblad register are numerical simulations of standard Maxwell and open-system quantum dynamics (E2). The qubits are driven semiclassically by the simulated field. Nothing on this page is experimental or hardware evidence.</p>
+</footer>
+
+<script src="core.js"></script>
+<script src="app.js"></script>
+<!-- KKP-GRID-DOOR-1 · doorway to Grid, the live U.S. power-grid monitor (Identity/tools/grid/install_door.py) -->
+<a id="kkp-grid-door" href="https://nicholaskouns-create.github.io/Identity/grid/" title="Grid · live U.S. power-grid monitor with a certified spectral auditor" aria-label="Open Grid, the live U.S. power-grid monitor" style="position:fixed;left:12px;bottom:12px;z-index:2147483000;display:inline-flex;align-items:center;gap:7px;padding:7px 11px;border-radius:999px;background:rgba(9,11,13,.86);border:1px solid rgba(110,223,212,.38);color:#6edfd4;font:600 10px/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.16em;text-decoration:none;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);box-shadow:0 6px 24px rgba(0,0,0,.35)">GRID</a>
+<script src="https://nicholaskouns-create.github.io/Identity/grid/door.js" defer></script>
+<!-- /KKP-GRID-DOOR-1 -->
+</body>
+</html>
