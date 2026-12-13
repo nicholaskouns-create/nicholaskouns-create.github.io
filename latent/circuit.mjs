@@ -44,27 +44,65 @@ export function createLearner(kind){
  }
  return {accept,snapshot};
 }
-const instances=new Map(),lastGridTick=new Map();let channel=null;
-function bus(){if(channel)return channel;if(typeof window==='undefined'||typeof BroadcastChannel!=='function')return null;
- channel=new BroadcastChannel('mathematical-city-spectral-publications-v2');
- channel.onmessage=e=>{if(valid(e.data))for(const l of instances.values())l.accept(e.data);};return channel;
+export const HISTORY_LIMIT=256;
+const HISTORY_PREFIX='CITY-Q78-HISTORY-v2:';
+export function createHistory(storage,limit=HISTORY_LIMIT){
+ const key=p=>HISTORY_PREFIX+p.kind+':'+p.id;
+ function read(){
+  const rows=[];
+  for(let i=0;i<storage.length;i++){const k=storage.key(i);if(!k?.startsWith(HISTORY_PREFIX))continue;
+   try{const p=JSON.parse(storage.getItem(k));if(valid(p)&&key(p)===k)rows.push(p)}catch{}
+  }
+  return rows.sort((a,b)=>a.at-b.at||a.id.localeCompare(b.id));
+ }
+ function append(p){
+  if(!valid(p))throw Error('Invalid stored publication');
+  if(storage.getItem(key(p))!==null)return false;
+  storage.setItem(key(p),JSON.stringify(p));
+  const rows=read().filter(r=>r.kind===p.kind);
+  for(const r of rows.slice(0,Math.max(0,rows.length-limit)))storage.removeItem(key(r));
+  return true;
+ }
+ return {read,append,has:p=>storage.getItem(key(p))===JSON.stringify(p)};
 }
-function get(kind){if(!instances.has(kind))instances.set(kind,createLearner(kind));return instances.get(kind);}
+export function replayHistory(kind,rows){const l=createLearner(kind);for(const p of rows)l.accept(p,p.kind===kind);return l;}
+const instances=new Map(),lastGridTick=new Map();let channel=null,history=null,historyState='session only';
+function journal(){if(history)return history;if(typeof window==='undefined')return null;
+ try{history=createHistory(window.localStorage);history.read();historyState='device-local rolling history';return history}catch{historyState='storage unavailable; session only';return null}
+}
+function refresh(){
+ const h=journal();if(!h)return false;
+ try{const rows=h.read();for(const k of instances.keys())instances.set(k,replayHistory(k,rows));return true}
+ catch{historyState='storage unavailable; session only';history=null;return false}
+}
+function bus(){if(channel)return channel;if(typeof window==='undefined')return null;
+ if(typeof BroadcastChannel==='function'){
+  channel=new BroadcastChannel('mathematical-city-spectral-publications-v2');
+  channel.onmessage=e=>{if(!valid(e.data))return;try{if(journal()?.has(e.data)&&refresh())return}catch{};for(const l of instances.values())l.accept(e.data);};
+ }
+ window.addEventListener('storage',e=>{if(e.key?.startsWith(HISTORY_PREFIX))refresh()});
+ return channel;
+}
+function get(kind){if(!instances.has(kind)){instances.set(kind,createLearner(kind));refresh()}return instances.get(kind);}
 export function publish(kind,record){
- const value=encode(kind,record);const key=kind==='GRID'?record?.folds?.at(-1)?.tick:kind==='RELAY'?record?.generated_utc:null;if(['GRID','RELAY'].includes(kind)){if(typeof key!=='string')throw Error('Missing publication identity');if(lastGridTick.get(kind)===key)return null;lastGridTick.set(kind,key);}
- const p={schema:SCHEMA,kind,id:crypto.randomUUID(),at:Date.now(),value};
- get(kind);for(const [k,l] of instances.entries())l.accept(p,k===kind);try{bus()?.postMessage(p)}catch{}
+ const value=encode(kind,record);const key=kind==='GRID'?record?.folds?.at(-1)?.tick:kind==='RELAY'?record?.generated_utc:null;if(['GRID','RELAY'].includes(kind)){if(typeof key!=='string')throw Error('Missing publication identity');if(lastGridTick.get(kind)===key)return null;}
+ const id=key===null?crypto.randomUUID():kind.toLowerCase()+'-'+key.replace(/[^a-zA-Z0-9-]/g,'');
+ const p={schema:SCHEMA,kind,id,at:Date.now(),value};get(kind);
+ let saved=false;try{const h=journal();if(h){if(!h.append(p)){refresh();return null}saved=refresh();}}catch{historyState='write failed; session only';}
+ if(key!==null)lastGridTick.set(kind,key);
+ if(!saved)for(const [k,l] of instances.entries())l.accept(p,k===kind);
+ try{bus()?.postMessage(p)}catch{}
  if(typeof window!=='undefined')window.dispatchEvent(new CustomEvent('city:spectral-publication',{detail:structuredClone(p)}));
  return p;
 }
-export function localReadout(kind){bus();return get(kind).snapshot();}
+export function localReadout(kind){bus();return {...get(kind).snapshot(),history_status:historyState,history_limit_per_kind:HISTORY_LIMIT};}
 export function proofLink(engine='lean'){if(!['lean','coq'].includes(engine))throw Error('Unknown prover');return '/latent/?proof=projector-preservation&engine='+engine;}
 export function generateShellClaim(engine,c){if(!['lean','coq'].includes(engine)||![0,2,6,12,20,30,42].includes(c))throw Error('Unsupported exact shell claim');const k=((c-6)*(c-30))**2,delta=Math.abs(99144-k);if(c===6||c===30)return engine==='lean'?`theorem shell_fixed : ${k} = 0 := by decide\n`:`Theorem shell_fixed : ${k} = 0. Proof. reflexivity. Qed.\n`;return engine==='lean'?`theorem shell_bound : 17 * ${delta} ≤ 15 * 99144 := by decide\n`:`Require Import ZArith Lia.\nOpen Scope Z_scope.\nTheorem shell_bound : 17 * ${delta} <= 15 * 99144. Proof. lia. Qed.\n`;}
 export function mountCircuit(root,kind){
  if(!root||root.querySelector('[data-spectral-kind="'+kind+'"]'))return;bus();get(kind);
  const section=document.createElement('details'),title=document.createElement('summary'),note=document.createElement('p'),out=document.createElement('pre'),link=document.createElement('a');
- section.dataset.spectralKind=kind;title.textContent='E₄₇ · '+kind+' complementary-memory learner';note.textContent='Same-origin open tabs exchange bounded normalized observables. Next-publication diagnostic; native model and evidence class unchanged. No authenticated transport or cross-device execution.';
+ section.dataset.spectralKind=kind;title.textContent='E₄₇ · '+kind+' complementary-memory learner';note.textContent='Same-origin open tabs exchange bounded normalized observables. Rolling device-local history restores each independent readout on return. Next-publication diagnostic; native model unchanged. No authenticated or cross-device transport.';
  link.href=proofLink();link.target='_blank';link.rel='noopener';link.textContent='LATENT · projector-preservation proof ↗';
- const render=()=>{const r=localReadout(kind);out.textContent=JSON.stringify({kind:r.kind,cases:r.cases,own_mse:r.own_mse,shared_mse:r.shared_mse,received:r.received},null,2);};
+ const render=()=>{const r=localReadout(kind);out.textContent=JSON.stringify({kind:r.kind,cases:r.cases,own_mse:r.own_mse,shared_mse:r.shared_mse,received:r.received,history:r.history_status},null,2);};
  const timer=setInterval(()=>{if(!section.isConnected){clearInterval(timer);return;}render()},1000);window.addEventListener('pagehide',()=>clearInterval(timer),{once:true});const save=document.createElement('button');save.type='button';save.textContent='Export local readout';save.onclick=()=>{const url=URL.createObjectURL(new Blob([JSON.stringify(localReadout(kind),null,2)],{type:'application/json'})),a=document.createElement('a');a.href=url;a.download='city-'+kind.toLowerCase()+'-readout.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};section.append(title,note,out,link,save);root.append(section);render();
 }

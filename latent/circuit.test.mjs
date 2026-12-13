@@ -39,3 +39,13 @@ assert.deepEqual(control.snapshot().own_weights_79,mixed.snapshot().own_weights_
 assert.equal(control.snapshot().own_mse,mixed.snapshot().own_mse);
 assert.equal(mixed.snapshot().received.TIME,100);
 console.log('13 encoder contracts, duplicate rejection and event-rate-independent own-memory control passed');
+
+const {createHistory,replayHistory}=await import('./circuit.mjs');
+const mem=new Map(),store={get length(){return mem.size},key:i=>[...mem.keys()][i]??null,getItem:k=>mem.get(k)??null,setItem:(k,v)=>mem.set(k,v),removeItem:k=>mem.delete(k)};
+const h=createHistory(store,4);
+for(let i=0;i<10;i++){const p={schema:SCHEMA,kind:i%2?'TIME':'GRID',id:'persist-'+i,at:i,value:Math.sin(i)};assert.equal(h.append(p),true);assert.equal(h.append(p),false);}
+assert.equal(h.read().length,8);
+const restored=createHistory(store,4);
+assert.deepEqual(replayHistory('GRID',restored.read()).snapshot(),replayHistory('GRID',h.read()).snapshot());
+assert.equal(replayHistory('GRID',restored.read()).snapshot().cases,3);
+console.log('Persistent unique-event journal, per-source retention, deduplication and deterministic learner restoration passed.');
