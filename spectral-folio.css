@@ -90,3 +90,14 @@
   @media(max-width:580px){body .doors{grid-template-columns:minmax(0,1fr)}}
 }
 @media screen {body .doors .kkp-grid-lab {background:#103b3c!important;color:#99f4cc!important}body .doors .kkp-grid-lead :is(.kkp-grid-lead-d,.kkp-grid-lead-t){color:#152727!important}}
+@media screen and (max-width:640px) {
+ body .hero .floor {width:74%}
+ body .panel .section:has(>table) {overflow-x:auto;max-width:100%}
+ body .panel .section>table {display:block;overflow-x:auto;max-width:100%}
+}
+
+@media screen {
+  body .doors~* a[href="/scientific-apps/"][style],body a[href="/scientific-apps/"][style] {color:#99f4cc!important}
+  body .material small,body .material b,body .footer-brand {color:#4c615b}
+  body button.secondary,body .action.secondary {color:#fff}
+}

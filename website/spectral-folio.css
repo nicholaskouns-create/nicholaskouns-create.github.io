@@ -90,3 +90,8 @@
   @media(max-width:580px){body .doors{grid-template-columns:minmax(0,1fr)}}
 }
 @media screen {body .doors .kkp-grid-lab {background:#103b3c!important;color:#99f4cc!important}body .doors .kkp-grid-lead :is(.kkp-grid-lead-d,.kkp-grid-lead-t){color:#152727!important}}
+
+@media screen {
+  body .play-page {background:#103b3c!important;color:#f6f4ed}
+  body .play-page :is(.play-note,.section-intro,.kicker,h2) {color:#f6f4ed!important}
+}
