@@ -101,3 +101,6 @@
   body .material small,body .material b,body .footer-brand {color:#4c615b}
   body button.secondary,body .action.secondary {color:#fff}
 }
+body button.secondary {background:#103b3c!important;color:#f6f4ed!important}
+body main div.path {color:#075f58}
+body div[style*="width:37.6%"][style*="background:#07605c"] {color:#fff}

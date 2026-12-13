@@ -95,3 +95,9 @@
   body .play-page {background:#103b3c!important;color:#f6f4ed}
   body .play-page :is(.play-note,.section-intro,.kicker,h2) {color:#f6f4ed!important}
 }
+/* The atlas uses light action surfaces on top of dark illustrations. */
+body .world-stage .district {background:#f6f4ed;color:#103b3c;border-color:#9fb7ab}
+body .world-stage .district.active {background:#99f4cc;color:#103b3c;border-color:#103b3c}
+body .play-page .play-card .play-copy .play-now,body .world-stage button.primary {background:#99f4cc;color:#103b3c!important}
+body .play-page .play-head span {color:#99f4cc}
+body .world-stage :is(.source-link,.world-copy p,.world-copy span) {color:#99f4cc!important}
