@@ -1,0 +1,63 @@
+// Independent, same-origin publication/readout circuit. No commands, keys, raw data,
+// or remote writes. Attribution is descriptive, not authentication.
+export const SCHEMA='CITY-SPECTRAL-PUBLICATION-1';
+export const KINDS=['GRID','TIME','RADAR','DENSITY','QGNN','ENTRAIN','EDGE','LATENT'];
+export const DECAY=[[32400,1],[12544,9],[11664,28],[19600,27],[186624,13]].flatMap(([v,n])=>Array(n).fill(1-v/99144));
+const N=KINDS.length, owners=DECAY.map((_,j)=>j%N), counts=KINDS.map((_,i)=>owners.filter(j=>j===i).length);
+const finite=x=>typeof x==='number'&&Number.isFinite(x);
+const bounded=x=>Math.max(-1,Math.min(1,x));
+const scalar=(v,scale=1)=>{if(!finite(v))throw Error('Missing finite source observable');return Math.tanh(v/scale)};
+export function encode(kind,r){
+ switch(kind){
+ case 'GRID': {if(r?.schema!=='CITY-LOCAL-PREDICTIVE-1')throw Error('GRID receipt');const f=r.folds?.at(-1);return scalar(f?.predictions?.candidate-f?.actual,1000);}
+ case 'TIME': if(r?.schema!=='city.quantum.clock-receipt.v1')throw Error('Clock receipt');return scalar(r.readouts?.logical_purity);
+ case 'RADAR': {if(r?.format!=='Grid Multimodal Radar v1')throw Error('Radar snapshot');const c=Object.values(r.counts??{});if(!c.length||c.some(v=>!finite(v)||v<0))throw Error('Radar count');return scalar(Math.log1p(c.reduce((a,b)=>a+b,0)),8);}
+ case 'DENSITY':return scalar(r?.holdout_rmse_p47-r?.holdout_rmse_raw);
+ case 'QGNN':return scalar(r?.expectation);
+ case 'ENTRAIN':return scalar(r?.mse);
+ case 'EDGE':return scalar(r?.finalResidual);
+ case 'LATENT':if(!['accepted','rejected','error','pass','fail'].includes(r?.outcome))throw Error('Compiler receipt');return r.outcome==='accepted'||r.outcome==='pass'?1:0;
+ default:throw Error('Unknown publisher');
+ }
+}
+export function valid(p){return !!p&&p.schema===SCHEMA&&KINDS.includes(p.kind)&&typeof p.id==='string'&&/^[a-zA-Z0-9-]{1,90}$/.test(p.id)&&finite(p.at)&&p.at>=0&&finite(p.value)&&Math.abs(p.value)<=1&&Object.keys(p).length===5;}
+export function step(z,p){if(!valid(p)||z.length!==78||!z.every(finite))throw Error('Publication contract');const k=KINDS.indexOf(p.kind);return z.map((v,j)=>DECAY[j]*v+(owners[j]===k?p.value/Math.sqrt(counts[k]):0));}
+const dot=(a,b)=>a.reduce((s,v,j)=>s+v*b[j],0);
+export function createLearner(kind){
+ if(!KINDS.includes(kind))throw Error('Unknown local learner');
+ const k=KINDS.indexOf(kind);let z=Array(78).fill(0),w=Array(79).fill(0),u=w.slice(),last=null,n=0,ownLoss=0,sharedLoss=0,seen=new Set();
+ const own=x=>x.map((v,j)=>j===0||owners[j-1]===k?v:0);
+ function snapshot(){return {kind,cases:n,own_mse:n?ownLoss/n:null,shared_mse:n?sharedLoss/n:null,weights_79:w.slice(),own_weights_79:u.slice(),memory_78:z.slice(),scope:'Prequential next local normalized observable; diagnostic only, no native model mutation.'}}
+ function accept(p){
+  if(!valid(p)||seen.has(p.id))return false;seen.add(p.id);if(seen.size>4096)seen.delete(seen.values().next().value);
+  if(p.kind===kind&&last){const a=bounded(dot(w,last)),b=bounded(dot(u,own(last))),e=p.value-a,f=p.value-b;
+   sharedLoss+=e*e;ownLoss+=f*f;n++;
+   const xx=last,yy=own(last);const ra=.1/(1+dot(xx,xx)),rb=.1/(1+dot(yy,yy));
+   w=w.map((v,j)=>bounded(v+ra*e*xx[j]));u=u.map((v,j)=>bounded(v+rb*f*yy[j]));
+  }
+  z=step(z,p);if(p.kind===kind)last=[1,...z];return true;
+ }
+ return {accept,snapshot};
+}
+const instances=new Map();let channel=null;
+function bus(){if(channel)return channel;if(typeof window==='undefined'||typeof BroadcastChannel!=='function')return null;
+ channel=new BroadcastChannel('mathematical-city-spectral-publications-v1');
+ channel.onmessage=e=>{if(valid(e.data))for(const l of instances.values())l.accept(e.data);};return channel;
+}
+function get(kind){if(!instances.has(kind))instances.set(kind,createLearner(kind));return instances.get(kind);}
+export function publish(kind,record){
+ const value=encode(kind,record),p={schema:SCHEMA,kind,id:crypto.randomUUID(),at:Date.now(),value};
+ get(kind);for(const l of instances.values())l.accept(p);try{bus()?.postMessage(p)}catch{}
+ if(typeof window!=='undefined')window.dispatchEvent(new CustomEvent('city:spectral-publication',{detail:structuredClone(p)}));
+ return p;
+}
+export function localReadout(kind){bus();return get(kind).snapshot();}
+export function proofLink(engine='lean'){if(!['lean','coq'].includes(engine))throw Error('Unknown prover');return '/latent/?proof=projector-preservation&engine='+engine;}
+export function mountCircuit(root,kind){
+ if(!root||root.dataset.spectralCircuit)return;root.dataset.spectralCircuit='1';bus();get(kind);
+ const section=document.createElement('details'),title=document.createElement('summary'),note=document.createElement('p'),out=document.createElement('pre'),link=document.createElement('a');
+ title.textContent='E₄₇ · independent complementary-memory learner';note.textContent='Same-origin open tabs exchange bounded normalized observables. Next-publication diagnostic; native model and evidence class unchanged. No authenticated transport or cross-device execution.';
+ link.href=proofLink();link.target='_blank';link.rel='noopener';link.textContent='LATENT · projector-preservation proof ↗';
+ const render=()=>{const r=localReadout(kind);out.textContent=JSON.stringify({kind:r.kind,cases:r.cases,own_mse:r.own_mse,shared_mse:r.shared_mse},null,2);};
+ const timer=setInterval(render,3000);window.addEventListener('pagehide',()=>clearInterval(timer),{once:true});section.append(title,note,out,link);root.append(section);render();
+}

@@ -41,3 +41,28 @@ jobs:
         with:
           name: latent-pages-browser-receipts-${{ matrix.target }}
           path: /tmp/latent-*.log
+
+  projector-circuit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.3.5
+      - run: node latent/circuit.test.mjs
+      - run: OPENBLAS_NUM_THREADS=1 python latent/validate-circuit.py > circuit-receipt.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: distributed-circuit-numerical-receipt
+          path: circuit-receipt.json
+      - run: sudo apt-get update -qq && sudo apt-get install -y coq
+      - run: coqc latent/ProjectorPreservation.v
+      - run: |
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o /tmp/elan-init.sh
+          sh /tmp/elan-init.sh -y --default-toolchain leanprover/lean4:v4.35.0 --no-modify-path
+          "$HOME/.elan/bin/lean" latent/ProjectorPreservation.lean
