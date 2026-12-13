@@ -1,6 +1,6 @@
 {
   "version": "CITY-FEATURED-INTERFACES-1.0",
-  "updated": "2026-10-21",
+  "updated": "2026-12-13",
   "featured": [
     "matrix-quantum-simulator",
     "swarm",
@@ -10,7 +10,8 @@
     "hover",
     "mav",
     "cube",
-    "sigillum"
+    "sigillum",
+    "aetheris"
   ],
   "entries": [
     {
@@ -185,6 +186,24 @@
       "primary": "https://www.meta.ai/share/a/b5fcbcf1-e01e-4cad-b7a7-e1196930bfd2/",
       "runtime": "https://www.meta.ai/share/a/b5fcbcf1-e01e-4cad-b7a7-e1196930bfd2/",
       "summary": "Meta-shared HTML visualization artifact retained as non-canonical interface lineage; the host labels shared content as user-generated and unverified."
+    },
+    {
+      "id": "aetheris",
+      "title": "AETHERIS \u00b7 KernelOS",
+      "role": "Quantum, field and spectral-coherence lab",
+      "kind": "instrument",
+      "primary": "https://github.com/nicholaskouns-create/nicholaskouns-create.github.io/blob/main/docs/aetheris_runtime.md",
+      "runtime": "https://nicholaskouns-create.github.io/aetheris/",
+      "source": "https://github.com/nicholaskouns-create/nicholaskouns-create.github.io/tree/main/aetheris",
+      "preview": "https://nicholaskouns-create.github.io/assets/share/sf-e3b5ef2bdc98ba0af50a.png",
+      "featured_label": "LIVE LAB",
+      "summary": "125 \u2192 47 computed in your browser, a Yee-lattice double slit read by three driven qubits, and Citadel passports the Python AETHERIS runtime verifies.",
+      "alternates": [
+        {
+          "label": "v0.1 prototype (ChatGPT-hosted)",
+          "url": "https://aetheris-kernelos.nicholaskouns.chatgpt.site/"
+        }
+      ]
     }
   ]
 }

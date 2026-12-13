@@ -16,6 +16,7 @@
 >
 > **[Explore PiP Manta](https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/pip-manta/embed.html)**
 > **[Swarm — collective contraction](https://nicholaskouns-create.github.io/website/interface.html?id=swarm)**
+> **[AETHERIS · KernelOS — live quantum, field and spectral-coherence lab](https://nicholaskouns-create.github.io/website/interface.html?id=aetheris)** · [direct](https://nicholaskouns-create.github.io/aetheris/) · [source and tests](aetheris/) — 125 → 47 computed in the browser; its passports verify with `src/aetheris`. E0 census / E1 float64 / E2 simulation; hardware not asserted.
 >
 
 This repository is the **vestibule** for The Mathematical City. The current executable research repository is [E47-Kartekeya](https://github.com/nicholaskouns-create/E47-Kartekeya); this repo provides the root GitHub Pages site, cross-repository navigation and retained historical research material.
