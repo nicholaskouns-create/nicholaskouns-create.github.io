@@ -39,7 +39,7 @@ window.addEventListener('message',async e=>{
   if(error||m.error?.length)break;
   const more=m.goNext(false);if(!more)break;
   progress('statement '+(count+1));
-  await wait(()=>error||m.error?.length||m.doc.sentences.slice(1).every(s=>s.flags?.is_comment||s.phase==='processed'||s.phase==='error'),90000,'statement '+(count+1));
+  await wait(()=>error||m.error?.length||m.doc.sentences.slice(1).every(s=>s.flags?.is_comment||s.phase==='processed'||s.phase==='error'),(/\bPrint\s+Assumptions\b/.test(m.doc.sentences.at(-1)?.text||'')?240000:90000),'statement '+(count+1));
   last=m.doc.sentences.at(-1);if(last?.phase==='error')break;
  }
  const rejected=!!(error||m.error?.length||last?.phase==='error');

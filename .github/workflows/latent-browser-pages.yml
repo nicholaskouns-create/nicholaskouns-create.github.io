@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        target: [baseline, invariance, coq-reals]
+        target: [baseline, invariance, coq-reals, projector]
     env:
       LATENT_TARGET: ${{ matrix.target }}
     runs-on: ubuntu-24.04
