@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Add only absent share/favicons to tracked, complete HTML pages. No network.
+"""Generate Spectral Folio cards and migrate dark legacy generated cards. No network.
 Run: python scripts/share_metadata.py --root . --base https://.../ [--dry-run]
-Generated assets stay within the published root. Existing metadata is untouched.
+Generated assets stay within the published root. Existing light bespoke previews are preserved.
 """
 import argparse, hashlib, html, math, os, re, subprocess, textwrap
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, unquote, urlsplit
 from PIL import Image, ImageDraw, ImageFont
 p=argparse.ArgumentParser()
 p.add_argument('--root',default='.')
@@ -47,6 +47,10 @@ def share_card(target,title,desc):
         ft=serif(size); lines=wrap(title,ft,677)
         if len(lines)<=3 and all(d.textlength(l,font=ft)<=677 for l in lines): break
     if len(lines)>3: lines=lines[:3]; lines[-1]=lines[-1].rstrip(' .')+'…'
+    for j,line in enumerate(lines):
+        if d.textlength(line,font=ft)>677:
+            while line and d.textlength(line+'…',font=ft)>677: line=line[:-1]
+            lines[j]=line.rstrip()+'…'
     y=145
     for line in lines:
         d.text((68,y),line,font=ft,fill=ink); y+=size+13
@@ -57,12 +61,20 @@ def share_card(target,title,desc):
             if j==2 and len(lines)>3:
                 while d.textlength(line+'…',font=df)>670:line=line[:-1]
                 line=line.rstrip(' .')+'…'
-            d.text((68,max(365,y+20)+j*34),line,font=df,fill=teal)
+            d.text((68,max(365,y+8)+j*34),line,font=df,fill=teal)
     d.text((68,546),'MATHEMATICAL CITY  /  SPECTRAL FOLIO',font=font(20),fill=teal)
     subject=title.lower()
     cx,cy=977,310
     # These are deliberately schematic decorative marks, never plotted measurements.
-    if any(k in subject for k in ('grid','power','forecast','demand','relay')):
+    if 'electroweak' in subject:
+        label='47 / 125'
+        # Dimension census only: not an eigenvector plot or a measured particle spectrum.
+        for j in range(125):
+            x=cx-132+(j%11)*26
+            y=cy-143+(j//11)*23
+            color=mint if (j*47)%125<47 else '#49716c'
+            d.ellipse((x-5,y-5,x+5,y+5),fill=color)
+    elif any(k in subject for k in ('grid','power','forecast','demand','relay')):
         label='NETWORK'
         pts=[(cx+120*math.cos(i*math.tau/8),cy+105*math.sin(i*math.tau/8)) for i in range(8)]
         for i,(x,y) in enumerate(pts):
@@ -134,20 +146,48 @@ for f in files:
     url=base+quote(rel.as_posix().removesuffix('index.html'),safe='/')
     tags=[]
     legacy=hashlib.sha256(rel.as_posix().encode()).hexdigest()[:20]+'.png'
-    # Upgrade only the old generated card family; leave bespoke previews and worker pages alone.
+    # Detect darkness from the actual raster rather than infer it from a filename.
+    # Only migrate known generated families automatically. Other dark artwork is
+    # reported for individual review, preserving archival plates and native data.
+    image=meta_content(old,'og:image')
+    local=None
+    if image.startswith(base):
+        try:
+            local=(root/unquote(urlsplit(image[len(base):]).path)).resolve()
+            if not local.is_relative_to(root): local=None
+        except (ValueError,OSError): pass
+    dark=False
+    if local and local.is_file():
+        try:
+            with Image.open(local) as im:
+                sample=im.convert('RGB').resize((48,25))
+                dark=sum(1 for r,g,b in sample.getdata() if .2126*r+.7152*g+.0722*b<110)>720
+        except (OSError,ValueError): pass
+    known_generated=bool(image.startswith(base+'assets/og/') or image==base+'assets/share/'+legacy)
+    # Alias pages use the canonical instrument's same card, not a second design.
+    electroweak=title=='E47 Electroweak Identities'
+    if electroweak:
+        desc='Three electroweak identities from a 47-dimensional kernel and the Fermi constant.'
+    # Upgrade old generated families. Preserve bespoke and internal pages.
     internal=any(x in rel.as_posix().lower() for x in ('worker','latent-coq','fixture','/test','/vendor/','/upstream/'))
-    if not internal and desc!=generic and meta_content(old,'og:image')==base+'assets/share/'+legacy:
-        name='sf-'+legacy
+    if not internal and (electroweak or (dark and known_generated and desc!=generic)):
+        name='sf-electroweak-v2.png' if electroweak else 'sf-v2-'+legacy
         if not a.dry_run:
             assets.mkdir(parents=True,exist_ok=True);share_card(assets/name,title,desc)
         new=set_meta(old,'og:image',base+'assets/share/'+name)
         if meta_content(new,'twitter:image'):new=set_meta(new,'twitter:image',base+'assets/share/'+name)
+        if meta_content(new,'og:image:type'):new=set_meta(new,'og:image:type','image/png')
+        for key in ('og:image:alt','twitter:image:alt'):
+            if meta_content(new,key):new=set_meta(new,key,title+' · Spectral Folio schematic')
+        for key,val in [('og:image:width','1200'),('og:image:height','630'),('og:image:type','image/png')]:
+            if not has(new,key):tags.append('<meta property="'+key+'" content="'+val+'">')
         if meta_content(new,'og:description')==generic:new=set_meta(new,'og:description',desc)
         if not meta_content(new,'twitter:image'):tags.append('<meta name="twitter:image" content="'+safe(base+'assets/share/'+name)+'">')
         if not meta_content(new,'og:image:alt'):tags.append('<meta property="og:image:alt" content="'+safe(title+' · Spectral Folio schematic')+'">')
         if new!=old:
             if not a.dry_run:path.write_bytes(new.encode('utf-8'))
             changed.append(f);old=new
+    if dark and not internal and not (electroweak or (known_generated and desc!=generic)):print('REVIEW dark bespoke or insufficient description:',f,image)
     if not re.search(r'<link\b[^>]*\brel\s*=\s*(["\'])(?:[^"\']*\b)?icon\b[^"\']*\1',old,re.I):
         tags.append('<link rel="icon" type="image/svg+xml" href="'+safe(os.path.relpath(icon,path.parent))+'">')
         if not a.dry_run:

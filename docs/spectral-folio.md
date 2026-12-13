@@ -1,0 +1,25 @@
+# Spectral Folio · presentation specification
+AIMS Research Institute · Mathematical City
+
+## Shared grammar
+| Token | Value |
+| --- | --- |
+| Paper (default public ground) | #f6f4ed |
+| Graphite (text) | #152727 |
+| Deep teal (structure) | #103b3c |
+| Mint (geometry on teal) | #99f4cc |
+| Apricot (selective emphasis) | #ffad68 |
+| Hairline | #b5c0b7 |
+| Serif headings | Georgia, Times New Roman, serif |
+| Body | system-ui, sans-serif |
+| Technical labels | ui-monospace, monospace |
+
+Use a light editorial shell, ample margins, restrained headings and hairline rules. Keep native scientific color scales, simulation canvases, equations, archive images and functionality intact. Dark legacy promotional cards are divergences, not the default public identity. Use high contrast text, keyboard focus, and locally scrollable equations and tables on narrow viewports.
+
+## Link-share cards
+1200 × 630 PNG, ivory editorial field approximately two thirds of the width; deep teal illustration field on the right. AIMS RESEARCH INSTITUTE masthead, one page-specific serif title, concise functional description, Mathematical City / Spectral Folio imprint. Distinctive subject-specific line geometry in mint and apricot. No decorative graphic is a measurement. Preserve genuine scientific figures and historic artwork; use actual labeled native figures only where legible and meaningful.
+
+All public aliases of an instrument should share its canonical card. Open Graph and Twitter image URLs should agree; use absolute public URLs, image/png, 1200/630 dimensions, meaningful alt text and a local favicon. Change asset filename when replacing a legacy card to reduce stale social caches.
+
+## Existing implementation
+The local stylesheet supplies shared typography and palette; each instrument owns its own layout and data colors. The existing scripts/share_metadata.py generator uses Pillow to generate raster cards without network/font dependencies, recognizes dark legacy generated previews, and reports dark bespoke previews for individual revision. It does not overwrite original artwork. Existing share-metadata workflow applies it to the repository's configured public root. Public availability and actual mobile rendering require separate inspection; source metadata alone is not verification. Worker/fixture pages and sealed evidence are not presentation targets.
