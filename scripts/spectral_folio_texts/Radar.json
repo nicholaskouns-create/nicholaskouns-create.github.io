@@ -1,0 +1,14 @@
+{
+ "doppler/index.html": [
+  null,
+  "NOAA MRMS reflectivity with USGS, NWS, SWPC, NIFC and generation-infrastructure overlays on one map."
+ ],
+ "optical-radar-atlas/index.html": [
+  null,
+  "Local metrology, shape dynamics, spectral analysis and model-based reconstruction, played on synthetic moving objects."
+ ],
+ "grid-stability-formalism/index.html": [
+  "E₄₇ — Power-System Stability and Spectral Convergence",
+  "Eight conditional deductions and two corollaries; lim Γⁿ = P₄₇ preserves 47 of 125 dimensions exactly and attenuates 78."
+ ]
+}

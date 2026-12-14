@@ -77,7 +77,7 @@
  ],
  "research/e47-quantum-energy/README.md": [
   null,
-  "E47 parameter-free variational quantum energy theorem, exact integer proof, eight-qubit statevector simulation, Lean and Coq sources."
+  "Scalar certificates prove the variational inequality and its uniqueness, conditional on the stated matrix identities."
  ],
  "research/e47-quantum-energy/theorem.md": [
   null,
