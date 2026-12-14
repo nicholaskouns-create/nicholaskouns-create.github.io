@@ -101,3 +101,7 @@ body .world-stage .district.active {background:#99f4cc;color:#103b3c;border-colo
 body .play-page .play-card .play-copy .play-now,body .world-stage button.primary {background:#99f4cc;color:#103b3c!important}
 body .play-page .play-head span {color:#99f4cc}
 body .world-stage :is(.source-link,.world-copy p,.world-copy span) {color:#99f4cc!important}
+
+@media screen {
+  body:has(>a[style*="position:fixed"][style*="right:12px"][style*="top:12px"]) .sf-imprint{padding-right:max(0px,calc(90px - (100vw - min(1180px,100vw - 36px))/2))}
+}

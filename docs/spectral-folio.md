@@ -23,3 +23,11 @@ All public aliases of an instrument should share its canonical card. Open Graph 
 
 ## Existing implementation
 The local stylesheet supplies shared typography and palette; each instrument owns its own layout and data colors. The existing scripts/share_metadata.py generator uses Pillow to generate raster cards without network/font dependencies, recognizes dark legacy generated previews, and reports dark bespoke previews for individual revision. It does not overwrite original artwork. Existing share-metadata workflow applies it to the repository's configured public root. Public availability and actual mobile rendering require separate inspection; source metadata alone is not verification. Worker/fixture pages and sealed evidence are not presentation targets.
+
+## Whole-surface application
+`scripts/spectral_folio_surface.py` carries the folio to every served page of a Pages site, this one and each project site, run once per site with its own `--root` and `--base`:
+
+- Card: every HTML page shares a Spectral Folio card. A replaced card is written under a new `sf-v4-*` name, and the original image stays in place, unmodified, so any page can return to it with one line. Markdown pages that Jekyll renders get their cards through per-path `image` defaults in `_config.yml`.
+- Imprint: the imprint opens every page. Pages shown inside frames carry a one-line guard that removes it when framed. Rendered Markdown pages take it from `_layouts/default.html`, which is the Primer layout with the imprint in place of the theme's site-title heading. A fixed top-right City badge such as ARCADE gets clearance beside the imprint's link.
+- Card text: the page's own title and description. Reviewed overrides, each drawn from the page's own text, live in `scripts/spectral_folio_texts/<site>.json`.
+- Glyphs: the serif face lacks some glyphs (ℓ, 𝟏, Fraktur). The renderer draws those from DejaVu Sans or DejaVu Math on the same baseline. Arabic and Hebrew titles are shaped right to left.

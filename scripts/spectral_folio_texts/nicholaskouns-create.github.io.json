@@ -1,0 +1,126 @@
+{
+ "e47-research-portal/index.html": [
+  "E47 · Research Observatory",
+  null
+ ],
+ "noesis/sentinel.html": [
+  "NOESIS · Integrity Sentinel",
+  "Calculate SHA-256 hashes of 7 public Mathematical City assets in your browser and compare them against a baseline you trust."
+ ],
+ "formal-proof-atlas/fcc-e47-spatial-lift/index.html": [
+  null,
+  "The Casimir kernel E₄₇ = ker (C − 6I)(C − 30I) on V₂ ⊗ V₂ ⊗ V₂, lifted over the ℤ₅³ Cayley lattice, whose Laplacian kernel is the constant mode."
+ ],
+ "latent/latent-coq.html": [
+  "LATENT · Coq Worker",
+  "The local jsCoq frame in which LATENT runs Coq proofs in the browser."
+ ],
+ "quinary-occupancy/index.html": [
+  null,
+  "Initial occupancy (953 + 42√6)/2625 ≈ 40.22%; after one phase-matched amplification, 100% analytically."
+ ],
+ "research/socorro.html": [
+  "Socorro Glyph · Exact Stochastic Leakage Theorem",
+  "Proven in the specified mathematical model: exact projector identities and exponential decay of unnormalized stochastic leakage."
+ ],
+ "unified/grid-stability-formalism/index.html": [
+  "E₄₇ — Power-System Stability and Spectral Convergence",
+  "Eight conditional deductions and two corollaries; lim Γⁿ = P₄₇ preserves 47 of 125 dimensions exactly and attenuates 78."
+ ],
+ "website/interfaces/e47-holographic-core/index.html": [
+  "KARTEKEYA / E47 Quantum Core — Live Instrument",
+  null
+ ],
+ "website/interfaces/e47-holographic-core/intertwiner.html": [
+  "KARTEKEYA — Intertwiner Lab · SU(2) × E47",
+  null
+ ],
+ "website/interfaces/e47-holographic-core/qsvt-lab.html": [
+  "KARTEKEYA / E47 — QSVT Spectral Filter Lab",
+  null
+ ],
+ "KKPR_G47_RESEARCH_LINK.md": [
+  null,
+  "A cross-repository pointer: corrected highest-weight seeds give a full-rank 125×47 integer basis, with exact Casimir block equations and rank 47 modulo 101."
+ ],
+ "docs/KKP_R_ALPHA_FROM_OMEGA_2026-11-22.md": [
+  null,
+  "Proven finite-dimensional identities: E₄₇ = ker (C − 6I)(C − 30I) has rank 25 + 22 = 47, so Ωc = 47/125 = 0.376."
+ ],
+ "e47-formalism/files/README.md": [
+  null,
+  "Proofs, data, diagrams and code for the E₄₇ formalism page."
+ ],
+ "e47-formalism/files/moment-ladder/The_Moment_Ladder.md": [
+  null,
+  "The E47 moment selector cuts two whole Casimir sectors on the cube, 125 → 47; every tensor order where it can try sits on a Pell ladder."
+ ],
+ "e47-formalism/files/paper/Kouns_Spectral_Discrimination.md": [
+  null,
+  "From the Lie algebra of V₂⊗V₂⊗V₂ and its Casimir spectrum (0, 2, 6, 12, 20, 30, 42) to the selector K = (C − 6I)(C − 30I)."
+ ],
+ "e47-spectral-kernel/README.md": [
+  null,
+  "From spin addition to a projector: coupling three spin-2 factors gives multiplicities (1, 3, 5, 4, 3, 2, 1) and the E₄₇ kernel."
+ ],
+ "invariant-truth/extensions/THEOREM.md": [
+  null,
+  "Exact modular determinant certificate and optimal quantum syndrome packing."
+ ],
+ "omega-ba/README.md": [
+  null,
+  "ΩBA labels an ordered three-map construction (align, bind, commit), derived under stated hypotheses with NumPy checks."
+ ],
+ "research/e47-qec/README.md": [
+  null,
+  "A 47-dimensional spectral code with a constructed correctable error family and deterministic recovery."
+ ],
+ "research/e47-quantum-energy/README.md": [
+  null,
+  "E47 parameter-free variational quantum energy theorem, exact integer proof, eight-qubit statevector simulation, Lean and Coq sources."
+ ],
+ "research/e47-quantum-energy/theorem.md": [
+  null,
+  "With μ = τ(C) = 18 and σ = 12, the selector K = (C − μI)² − σ²I = (C − 6I)(C − 30I) is parameter-free."
+ ],
+ "research/e47-invariant-transport-gradient-2026-11-20.md": [
+  null,
+  "Invariant spectral transport and spatial-gradient dissipation on the 125-dimensional carrier."
+ ],
+ "research/history/igu_invariant_grammar_pre_correction_formalism_2026-11-20.md": [
+  null,
+  "Ten earlier research plates preserved with their original propositions, a correction ledger and the bridge to E₄₇ / KKP-R."
+ ],
+ "elliptic-spectral/FORMALISM.md": [
+  null,
+  "Exact finite-field elliptic group, quinary spectral contraction, E47 Casimir projection and quantum statevector simulation."
+ ],
+ "quinary-lattice/FORMALISM.md": [
+  null,
+  "Exact degree-four finite-field Fourier transform, FIPS 204 NTT, E47 modular Casimir projector and quantum statevector laboratory."
+ ],
+ "quinary-lattice/shannon-secrecy/FORMALISM.md": [
+  null,
+  "Exact spectral non-interference, Shannon perfect secrecy under independent encoding, recoverable finite-field pad."
+ ],
+ "unified/grid-stability-formalism/FORMALISM.md": [
+  null,
+  "Eight conditional deductions and two corollaries; Γ = I − εK² preserves the rank-47 invariant exactly and contracts its complement geometrically."
+ ],
+ "latent/coq-runner-repair.md": [
+  null,
+  "jsCoq 0.17.1 now preloads coq-reals for real-valued sources; the browser archive and proof sources are unchanged."
+ ],
+ "latent/invariance-audit.md": [
+  null,
+  "Why the browser compilation copy omits the print-axioms commands, and where the separate native axiom audit lives."
+ ],
+ "melanie/jobs/WORKER-DEPLOYMENT.md": [
+  null,
+  "Deployment steps for Melanie's transactional Supabase worker: schema, secrets and a five-minute job workflow."
+ ],
+ "noesis/SECURITY.md": [
+  null,
+  "NOESIS's defensive components: a read-only SHA-256 integrity scan in the browser, a content-manifest generator and FlowShield policy analysis."
+ ]
+}
