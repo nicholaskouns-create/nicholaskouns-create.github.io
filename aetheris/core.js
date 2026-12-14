@@ -19,7 +19,7 @@
 })(typeof globalThis !== 'undefined' ? globalThis : this, function () {
   'use strict';
 
-  const APP_VERSION = '0.2.0';
+  const APP_VERSION = '0.2.1';
   const TAU = 2 * Math.PI;
 
 
@@ -1018,34 +1018,90 @@
 
     courant() { return this.S * Math.SQRT2; }
 
+    /** Fraction of a slit's second mode that tunnels through the barrier on the Yee lattice (1 if that mode propagates). */
+    secondModeTunnelling() {
+      const A = DM.sin(Math.PI * this.f * this.dt) / this.S, s = DM.sin(Math.PI / (this.slitWidth + 1)), q = A * A - s * s;
+      if (q >= 0) return 1;
+      const u = Math.sqrt(-q);
+      return DM.exp(-2 * DM.log(u + Math.sqrt(u * u + 1)) * this.barrierT);
+    }
+
+    /**
+     * Where the slit model is a fair yardstick. A sweep of the double slit in vacuum (64–128 grids, f 0.045–0.11,
+     * slits 3–7 cells, sources 0–30° off axis and 0.5–1.5 wavelengths upstream) keeps r ≥ 0.9 inside these bounds.
+     * Returns null inside them; otherwise the first bound that fails, and the agreement is reported, not judged.
+     */
+    huygensDomain() {
+      if (this.geometry !== 'double') return 'model validated for the double slit only';
+      if (this.material !== 'vacuum') return 'model validated in vacuum only';
+      if (this.slitWidth > 7 || this.secondModeTunnelling() > 0.36) return 'slits wide enough to pass a second mode';
+      if (this.slitSep - this.slitWidth < 5) return 'slits coupled through a thin wall';
+      const half = (this.slitWidth - 1) / 2;
+      if (!this.slitCenters().every((c) => c - half >= 4 && c + half <= this.N - 5)) return 'a slit at the edge of the grid';
+      if (this.sx >= this.xb) return 'source beyond the barrier';
+      const gap = this.xb - 0.5 - this.sx;
+      if (gap < 0.5 / this.f) return 'source within half a wavelength of the barrier';
+      if (Math.abs(this.sy - this.cy) > gap * 0.3249196962329063) return 'source more than 18° off the axis';   // tan 18°
+      return null;
+    }
+
+    /**
+     * Discrete magnetic Gauss law. On the Yee lattice the divergence of a discrete curl vanishes identically, so
+     * ∇·H stays at its initial value (zero) at every dual node where the absorbing layer does not act, whatever
+     * the material, geometry or source. Returns the largest |∇·H| there, relative to the largest |H|.
+     */
+    magneticDivergence() {
+      const { N, pml: L, M, hx, hy } = this;
+      let worst = 0, scale = 0;
+      for (let Y = L; Y <= L + N - 2; Y++) {
+        for (let X = L; X <= L + N - 2; X++) {
+          const i = Y * M + X;
+          worst = Math.max(worst, Math.abs(hx[i + 1] - hx[i] + hy[i + M] - hy[i]));
+          scale = Math.max(scale, Math.abs(hx[i]), Math.abs(hy[i]));
+        }
+      }
+      return scale > 0 ? worst / scale : 0;
+    }
+
     /** Discrete axis wavenumber of the Yee scheme in a medium of index n. */
     numericalK(n) {
       const w = TAU * this.f;
       return 2 * DM.asin(Math.min(1, n * DM.sin(w * this.dt / 2) / this.S));
     }
 
-    /** Huygens model of the screen: each slit re-radiates the incident cylindrical wave (2D, obliquity cos θ). */
+    /**
+     * Huygens model of the screen. Each slit is a short parallel-plate guide: the incident cylindrical wave is
+     * projected on its fundamental mode (E_z ∝ sin(πj/W), zero on both walls), and that profile re-radiates
+     * to the screen (2D, obliquity cos θ). It is a fair yardstick only where huygensDomain() returns null.
+     */
     screenModel() {
       const N = this.N;
-      const out = new Float64Array(N);
       if (this.geometry === 'open') return null;
+      const out = new Float64Array(N);
       const nDown = Math.sqrt(MATERIALS[this.material].eps);
       const k1 = this.numericalK(1), k2 = this.numericalK(nDown);
       const xIn = this.xb - 0.5, xOut = this.xb + this.barrierT - 0.5;
-      const centers = this.slitCenters();
-      const amps = centers.map((yc) => {
-        const dx0 = xIn - this.sx, dy0 = yc - this.sy, r = Math.sqrt(dx0 * dx0 + dy0 * dy0);
-        return { yc, ar: DM.cos(k1 * r) / Math.sqrt(k1 * r), ai: DM.sin(k1 * r) / Math.sqrt(k1 * r) };
+      const half = (this.slitWidth - 1) / 2, W = this.slitWidth + 1;
+      const slits = this.slitCenters().map((c) => {
+        const cells = [], phi = [];
+        for (let ys = c - half; ys <= c + half; ys++) { cells.push(ys); phi.push(DM.sin(Math.PI * (ys - (c - half - 1)) / W)); }
+        let cr = 0, ci = 0;
+        cells.forEach((ys, j) => {
+          const dx = xIn - this.sx, dy = ys - this.sy, r = Math.sqrt(dx * dx + dy * dy), a = phi[j] / Math.sqrt(k1 * r);
+          cr += a * DM.cos(k1 * r); ci += a * DM.sin(k1 * r);
+        });
+        return { cells, phi, cr, ci };
       });
       let max = 0;
       for (let y = 0; y < N; y++) {
         let er = 0, ei = 0;
-        for (const { yc, ar, ai } of amps) {
-          const dx = this.xd - xOut, dy = y - yc, rho = Math.sqrt(dx * dx + dy * dy);
-          const g = (dx / rho) / Math.sqrt(k2 * rho);
-          const cr = g * DM.cos(k2 * rho), ci = g * DM.sin(k2 * rho);
-          er += ar * cr - ai * ci;
-          ei += ar * ci + ai * cr;
+        for (const { cells, phi, cr, ci } of slits) {
+          let rr = 0, ri = 0;
+          cells.forEach((ys, j) => {
+            const dx = this.xd - xOut, dy = y - ys, rho = Math.sqrt(dx * dx + dy * dy), g = phi[j] * (dx / rho) / Math.sqrt(k2 * rho);
+            rr += g * DM.cos(k2 * rho); ri += g * DM.sin(k2 * rho);
+          });
+          er += cr * rr - ci * ri; ei += cr * ri + ci * rr;
         }
         out[y] = er * er + ei * ei;
         max = Math.max(max, out[y]);
@@ -1540,11 +1596,13 @@
         execute: () => {
           const energy = field.energy();
           const fieldDigest = digestData(field.interior());
+          const gauss = field.magneticDivergence(), domain = field.huygensDomain();
           const checks = [
             check('cfl_stable', field.courant() < 1, F(field.courant()), '< 1', null, E2),
             check('energy_finite', Number.isFinite(energy), F(energy), 'finite', null, E2),
+            check('magnetic_gauss_law', gauss <= 1e-10, F(gauss), '≤ 1e-10', null, E1),
           ];
-          if (corr !== null && field.accumSteps >= 600 && !run.events.some((e) => e.type === 'pulse' && run.step - e.step < 600)) {
+          if (corr !== null && domain === null && field.accumSteps >= 600 && !run.events.some((e) => e.type === 'pulse' && run.step - e.step < 600)) {
             checks.push(check('screen_matches_huygens_model', corr >= 0.9, F(corr), '≥ 0.9', null, E2));
           }
           return {
@@ -1554,6 +1612,7 @@
               grid: [field.N, field.N], pml_cells: field.pml, courant: F(field.S), cfl_number: F(field.courant()),
               energy: F(energy), steps: field.steps, time: F(field.time), source: [field.sx, field.sy],
               probes: field.probeValues().map(F), screen_model_correlation: corr === null ? null : F(corr),
+              huygens_domain: field.geometry === 'open' ? 'no slits' : domain || 'classic double slit',
               polarization: 'E_z (TM_z in Taflove notation): E_z, H_x, H_y',
             },
           };

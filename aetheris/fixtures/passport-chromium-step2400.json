@@ -1,9 +1,9 @@
 {
-  "app_version": "0.2.0",
+  "app_version": "0.2.1",
   "certificate": {
-    "certificate_digest": "1c8d277164af6cf2ddf6e50d9b3dd4de201137327affc0f41034e206c4361360",
-    "input_digest": "883882f0b7ce82f669c88988e3ce40e1e01d7aa8e4a470a5bee29343ae9914e3",
-    "output_digest": "3a4dcb5a2d062dc8aab6f53a73a97adf909cc2ae6d09d1631b1b90e713666520",
+    "certificate_digest": "cb1f39d551b128627cd4708d4f17ebcac226a287370d9dd0f07b99e5eb402a7f",
+    "input_digest": "5c41eeeb5a9b33176de924c081eb6b866eda931bdffdf548d70344237683b368",
+    "output_digest": "f08d43aaec5f2ea3d037e976bf789564aca896b6c310aa504eed3311c1e32a8e",
     "pipeline": ["kartekeya.e47", "e47.projector", "e47.contraction", "waveforge.fdtd", "register.lindblad", "spectrum.pt", "citadel.passport"],
     "receipts": [
       {
@@ -74,7 +74,7 @@
           }
         ],
         "evidence_class": "E0",
-        "input_digest": "883882f0b7ce82f669c88988e3ce40e1e01d7aa8e4a470a5bee29343ae9914e3",
+        "input_digest": "5c41eeeb5a9b33176de924c081eb6b866eda931bdffdf548d70344237683b368",
         "measurements": {
           "coherence_fraction": "47/125",
           "projector_closed_form": "C(C−2)(C−12)(C−20)(C−31)(C−42)/1814400",
@@ -82,9 +82,9 @@
           "sector_lambdas": [0, 2, 6, 12, 20, 30, 42]
         },
         "module": "kartekeya.e47",
-        "output_digest": "ad9c9af9aba6a6480b8b9baee138139241146d52ac65b13480cc8ba89b22b3a7",
+        "output_digest": "9ad089a52cbd9769543fc6ab371866bc5ab67c05ceef2041b78f16eb5a6ad6d0",
         "status": "PASS",
-        "version": "0.2.0"
+        "version": "0.2.1"
       },
       {
         "checks": [
@@ -130,7 +130,7 @@
           }
         ],
         "evidence_class": "E1",
-        "input_digest": "ad9c9af9aba6a6480b8b9baee138139241146d52ac65b13480cc8ba89b22b3a7",
+        "input_digest": "9ad089a52cbd9769543fc6ab371866bc5ab67c05ceef2041b78f16eb5a6ad6d0",
         "measurements": {
           "commutator_with_casimir": 1.2787080075292236e-14,
           "residual_normalization": 432,
@@ -138,9 +138,9 @@
           "symmetry": 3.876066134722578e-14
         },
         "module": "e47.projector",
-        "output_digest": "2913b99ba211c8c453c964abac78342827c25976b196cc44ee45dc35c83a1e7e",
+        "output_digest": "96e9def876fdb75723581c222f3f59b41ffaa18b0742578d0be8919b9f51630f",
         "status": "PASS",
-        "version": "0.2.0"
+        "version": "0.2.1"
       },
       {
         "checks": [
@@ -154,7 +154,7 @@
           }
         ],
         "evidence_class": "E1",
-        "input_digest": "2913b99ba211c8c453c964abac78342827c25976b196cc44ee45dc35c83a1e7e",
+        "input_digest": "96e9def876fdb75723581c222f3f59b41ffaa18b0742578d0be8919b9f51630f",
         "measurements": {
           "passes": 240,
           "relative_error_at_160": 1.6578689617441013e-09,
@@ -162,9 +162,9 @@
           "window": [40, 160]
         },
         "module": "e47.contraction",
-        "output_digest": "2e62fb28d0a2e848c8dae0b442cec0867e67adb139d75c48a195532e63ba6d38",
+        "output_digest": "6b5cfe1f018f56ac7d161b0c68434736376c834f8d6e35a68a77ccc1f50b8ca1",
         "status": "PASS",
-        "version": "0.2.0"
+        "version": "0.2.1"
       },
       {
         "checks": [
@@ -185,33 +185,42 @@
             "tolerance": null
           },
           {
+            "evidence_class": "E1",
+            "expected": "≤ 1e-10",
+            "name": "magnetic_gauss_law",
+            "observed": 1.7348498088008404e-14,
+            "passed": true,
+            "tolerance": null
+          },
+          {
             "evidence_class": "E2",
             "expected": "≥ 0.9",
             "name": "screen_matches_huygens_model",
-            "observed": 0.9945130633528092,
+            "observed": 0.9987334504120886,
             "passed": true,
             "tolerance": null
           }
         ],
         "evidence_class": "E2",
-        "input_digest": "2e62fb28d0a2e848c8dae0b442cec0867e67adb139d75c48a195532e63ba6d38",
+        "input_digest": "6b5cfe1f018f56ac7d161b0c68434736376c834f8d6e35a68a77ccc1f50b8ca1",
         "measurements": {
           "cfl_number": 0.6363961030678928,
           "courant": 0.45,
           "energy": 27.3888156597936,
           "grid": [96, 96],
+          "huygens_domain": "classic double slit",
           "pml_cells": 12,
           "polarization": "E_z (TM_z in Taflove notation): E_z, H_x, H_y",
           "probes": [-0.009374420662238498, 0.03122760914560906, -0.009374375733876814],
-          "screen_model_correlation": 0.9945130633528092,
+          "screen_model_correlation": 0.9987334504120886,
           "source": [22, 48],
           "steps": 2400,
           "time": 1080.0
         },
         "module": "waveforge.fdtd",
-        "output_digest": "a55777e706666cb69227039aa2eb9eb0a6fb96fcaae56c562c26014b9821d742",
+        "output_digest": "7cc1272fce46a753c6fae5b409be92782d0a7191a50a69f803ddcde4eec0aae7",
         "status": "PASS",
-        "version": "0.2.0"
+        "version": "0.2.1"
       },
       {
         "checks": [
@@ -249,7 +258,7 @@
           }
         ],
         "evidence_class": "E2",
-        "input_digest": "a55777e706666cb69227039aa2eb9eb0a6fb96fcaae56c562c26014b9821d742",
+        "input_digest": "7cc1272fce46a753c6fae5b409be92782d0a7191a50a69f803ddcde4eec0aae7",
         "measurements": {
           "bloch": [
             [-0.25986106036197365, 0.2742629842142035, 0.6929741212609564],
@@ -264,9 +273,9 @@
           "purity": 0.43895704562020466
         },
         "module": "register.lindblad",
-        "output_digest": "20ca4f78118a7a01e5dcf4164c22aa67d5b23864c9c49bcf9a50957b41f72001",
+        "output_digest": "d95c65444d94885972f9d7b14b53937ad4f0f3543b21fd373e71d160dddd36e1",
         "status": "PASS",
-        "version": "0.2.0"
+        "version": "0.2.1"
       },
       {
         "checks": [
@@ -280,7 +289,7 @@
           }
         ],
         "evidence_class": "E1",
-        "input_digest": "20ca4f78118a7a01e5dcf4164c22aa67d5b23864c9c49bcf9a50957b41f72001",
+        "input_digest": "d95c65444d94885972f9d7b14b53937ad4f0f3543b21fd373e71d160dddd36e1",
         "measurements": {
           "eigenvalues": [
             [0.5999999999999999, 0.0],
@@ -290,9 +299,9 @@
           "phase": "UNBROKEN PT · REAL PAIR"
         },
         "module": "spectrum.pt",
-        "output_digest": "068a7b04077c5b1a641435632174931472db4723983dff4e016df145f266724d",
+        "output_digest": "a3fa9bae9a20ec7707844cf82f751a83f42ab681e3bd6acf6b6e1067d6ff0060",
         "status": "PASS",
-        "version": "0.2.0"
+        "version": "0.2.1"
       },
       {
         "checks": [
@@ -300,29 +309,29 @@
             "evidence_class": "E1",
             "expected": "parent digest recomputes from its record",
             "name": "parent_certificate_reproduces",
-            "observed": "e46d25185a2da172f68f549a124ace9bea1cdbf4c7148aaf9f345768c358320a",
+            "observed": "fc95a5c6817385236a02186c01b9fb938d6ad4fc1d8655882a8e290186acbd29",
             "passed": true,
             "tolerance": null
           },
           {
             "evidence_class": "E1",
-            "expected": "e46d25185a2da172f68f549a124ace9bea1cdbf4c7148aaf9f345768c358320a",
+            "expected": "fc95a5c6817385236a02186c01b9fb938d6ad4fc1d8655882a8e290186acbd29",
             "name": "input_packet_links_parent",
-            "observed": "e46d25185a2da172f68f549a124ace9bea1cdbf4c7148aaf9f345768c358320a",
+            "observed": "fc95a5c6817385236a02186c01b9fb938d6ad4fc1d8655882a8e290186acbd29",
             "passed": true,
             "tolerance": null
           }
         ],
         "evidence_class": "E1",
-        "input_digest": "068a7b04077c5b1a641435632174931472db4723983dff4e016df145f266724d",
+        "input_digest": "a3fa9bae9a20ec7707844cf82f751a83f42ab681e3bd6acf6b6e1067d6ff0060",
         "measurements": {
           "checkpoint_interval": 1200,
-          "parent_certificate": "e46d25185a2da172f68f549a124ace9bea1cdbf4c7148aaf9f345768c358320a"
+          "parent_certificate": "fc95a5c6817385236a02186c01b9fb938d6ad4fc1d8655882a8e290186acbd29"
         },
         "module": "citadel.passport",
-        "output_digest": "3a4dcb5a2d062dc8aab6f53a73a97adf909cc2ae6d09d1631b1b90e713666520",
+        "output_digest": "f08d43aaec5f2ea3d037e976bf789564aca896b6c310aa504eed3311c1e32a8e",
         "status": "PASS",
-        "version": "0.2.0"
+        "version": "0.2.1"
       }
     ],
     "runtime_version": "0.1.0",
@@ -331,34 +340,34 @@
   },
   "chain": [
     {
-      "certificate_digest": "b0254b003ab6226dcf2b024ba1b1369792524863b4e25ae1879380cb50f65739",
+      "certificate_digest": "fcc0e39bb5ab3c81f741f6d8255f0036a288cb6f32779153bb6c5ecd1f020c95",
       "kind": "checkpoint",
       "status": "PASS",
       "step": 1200
     },
     {
-      "certificate_digest": "e46d25185a2da172f68f549a124ace9bea1cdbf4c7148aaf9f345768c358320a",
+      "certificate_digest": "fc95a5c6817385236a02186c01b9fb938d6ad4fc1d8655882a8e290186acbd29",
       "kind": "checkpoint",
       "status": "PASS",
       "step": 2400
     },
     {
-      "certificate_digest": "1c8d277164af6cf2ddf6e50d9b3dd4de201137327affc0f41034e206c4361360",
+      "certificate_digest": "cb1f39d551b128627cd4708d4f17ebcac226a287370d9dd0f07b99e5eb402a7f",
       "kind": "sealed",
       "status": "PASS",
       "step": 2400
     }
   ],
   "input_packet": {
-    "digest": "883882f0b7ce82f669c88988e3ce40e1e01d7aa8e4a470a5bee29343ae9914e3",
+    "digest": "5c41eeeb5a9b33176de924c081eb6b866eda931bdffdf548d70344237683b368",
     "kind": "aetheris.kernelos.run",
     "metadata": {
       "app": "AETHERIS / KernelOS",
-      "app_version": "0.2.0",
+      "app_version": "0.2.1",
       "contract": "docs/aetheris_runtime.md",
       "surface": "nicholaskouns-create.github.io"
     },
-    "parent_digest": "e46d25185a2da172f68f549a124ace9bea1cdbf4c7148aaf9f345768c358320a",
+    "parent_digest": "fc95a5c6817385236a02186c01b9fb938d6ad4fc1d8655882a8e290186acbd29",
     "payload": {
       "events": [
         {
@@ -409,7 +418,7 @@
   },
   "kind": "citadel.passport",
   "page": "https://nicholaskouns-create.github.io/aetheris/",
-  "sealed_utc": "2026-12-13T06:54:19.696Z",
+  "sealed_utc": "2026-12-14T04:12:21.149Z",
   "step": 2400,
   "title": "AETHERIS / KernelOS · Citadel passport",
   "verify": "digest_data({k: v for k, v in certificate.items() if k != \"certificate_digest\"}) == certificate[\"certificate_digest\"]; digest_data({k: input_packet[k] for k in (\"schema\", \"kind\", \"payload\", \"metadata\", \"parent_digest\", \"producer\")}) == certificate[\"input_digest\"]  (src/aetheris/model.py)"

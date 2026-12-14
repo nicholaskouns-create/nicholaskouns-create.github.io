@@ -75,3 +75,20 @@ def test_passport_chain_links_parent_certificates():
     chain = doc["chain"]
     assert chain[-1]["certificate_digest"] == doc["certificate"]["certificate_digest"]
     assert doc["input_packet"]["parent_digest"] == chain[-2]["certificate_digest"]
+
+
+PHONE = ROOT / "aetheris" / "fixtures" / "passport-phone-step4800-v0.2.0.json"
+
+
+def test_a_failed_phone_passport_still_verifies_in_python():
+    """Sealed in a phone browser under v0.2.0 with status FAIL: integrity does not depend on the verdict."""
+    doc = json.loads(PHONE.read_text(encoding="utf-8"))
+    cert, packet = doc["certificate"], doc["input_packet"]
+    assert cert["status"] == "FAIL"
+    assert digest_data({k: v for k, v in cert.items() if k != "certificate_digest"}) == cert["certificate_digest"]
+    assert digest_data({k: packet[k] for k in PACKET_KEYS}) == cert["input_digest"]
+    receipts = cert["receipts"]
+    assert receipts[0]["input_digest"] == cert["input_digest"]
+    assert all(a["output_digest"] == b["input_digest"] for a, b in zip(receipts, receipts[1:]))
+    assert receipts[-1]["output_digest"] == cert["output_digest"]
+    assert packet["parent_digest"] == doc["chain"][-2]["certificate_digest"]

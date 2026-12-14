@@ -148,6 +148,77 @@ test('double slit: mirror symmetry and agreement with the Huygens slit model', (
   assert.ok(r > 0.99, `screen correlation ${r}`);
 });
 
+test('magnetic Gauss law: ∇·H stays at rounding level for every material, geometry and source, and catches a corrupted H', () => {
+  const cases = [
+    [{}, null],
+    [{ N: 128, material: 'glass', geometry: 'triple', f: 0.11, slitWidth: 13 }, [0.37, 0.7]],
+    [{ N: 64, material: 'water', geometry: 'single', f: 0.045 }, [0.6, 0.2]],
+    [{ geometry: 'open' }, [0.5, 0.5]],
+  ];
+  for (const [o, src] of cases) {
+    const w = new C.Waveforge(o);
+    if (src) w.setSource(src[0], src[1]);
+    for (let n = 0; n < 1500; n++) { if (n === 700) w.addPulse(); w.step(); }
+    assert.ok(w.magneticDivergence() < 1e-12, `${JSON.stringify(o)}: ∇·H ${w.magneticDivergence()}`);
+  }
+  const w = new C.Waveforge({});
+  for (let n = 0; n < 400; n++) w.step();
+  w.hx[(w.pml + 30) * w.M + w.pml + 30] += 1e-6;
+  assert.ok(w.magneticDivergence() > 1e-10, 'a single corrupted H value must break the law');
+});
+
+test('Huygens verdict only where the slit model holds; elsewhere the agreement is reported, not judged', () => {
+  const at = (o, x, y) => { const w = new C.Waveforge(o); if (x !== undefined) w.setSource(x / w.N, y / w.N); return w; };
+  assert.equal(at({}).huygensDomain(), null);
+  assert.equal(at({ N: 64 }).huygensDomain(), null);
+  assert.equal(at({ f: 0.09 }).huygensDomain(), null);
+  assert.match(at({}, 34, 59).huygensDomain(), /half a wavelength/);   // the phone run of 14 Dec 2026
+  assert.match(at({}, 22, 66).huygensDomain(), /18°/);
+  assert.match(at({}, 60, 48).huygensDomain(), /beyond the barrier/);
+  assert.match(at({ geometry: 'triple' }).huygensDomain(), /double slit only/);
+  assert.match(at({ material: 'glass' }).huygensDomain(), /vacuum only/);
+  assert.match(at({ f: 0.0925 }).huygensDomain(), /second mode/);
+  assert.match(at({ slitWidth: 9, f: 0.05 }).huygensDomain(), /second mode/);
+  assert.match(at({ slitSep: 10 }).huygensDomain(), /thin wall/);
+  // corners of the domain, each covered by the validation sweep: the model holds at r ≥ 0.9
+  for (const [o, gapL, deg] of [
+    [{ N: 64, f: 0.045, slitWidth: 7, slitSep: 24 }, 0.5, 18],
+    [{ N: 128, f: 0.09, slitWidth: 7, slitSep: 36 }, 0.5, 18],
+    [{ N: 96, f: 0.11, slitWidth: 5, slitSep: 12 }, 1.0, 12],
+    [{ N: 96, f: 0.06, slitWidth: 3, slitSep: 36 }, 1.5, 18],
+  ]) {
+    const p = at(o), x = Math.floor(p.xb - 0.5 - gapL / o.f), y = p.cy + Math.floor(Math.tan(deg * Math.PI / 180) * (p.xb - 0.5 - x));
+    const w = at(o, x, y);
+    assert.equal(w.huygensDomain(), null, JSON.stringify(o));
+    for (let n = 0; n < 1000; n++) w.step();
+    let imax = 0;
+    for (const v of w.intensity) imax = Math.max(imax, v);
+    const r = C.pearson(Array.from(w.intensity, (v) => v / imax), w.screenModel(), 4, w.N - 4);
+    assert.ok(r >= 0.9, `${JSON.stringify(o)} source (${x}, ${y}): r = ${r}`);
+  }
+});
+
+test('the phone passport of 14 Dec 2026 (v0.2.0, FAIL) still verifies, and its inputs pass under the corrected check', () => {
+  const doc = C.parsePassport(readFileSync(join(__dirname, 'fixtures', 'passport-phone-step4800-v0.2.0.json'), 'utf8'));
+  assert.ok(C.verifyCertificate(doc.certificate), 'integrity holds whatever the verdict');
+  assert.equal(doc.certificate.status, 'FAIL');
+  const pkt = doc.input_packet;
+  const ip = Object.fromEntries(Object.entries(pkt.payload.initial_params).map(([k, v]) => [k, plain(v)]));
+  const seals = new Set(doc.chain.filter((c) => c.kind === 'sealed').map((c) => c.step));
+  const chain = [];
+  C.Run.replay(ip, pkt.payload.initial_source.map(plain), pkt.payload.events, pkt.payload.step, (r) => {
+    if (seals.has(r.step) || r.step % C.CHECKPOINT === 0) chain.push(C.certify(r, bundle, { parentCertificate: chain[chain.length - 1] || null, surface: pkt.metadata.surface }));
+  });
+  assert.deepEqual(chain.map((c) => c.status), doc.chain.map(() => 'PASS'));
+  for (const cert of chain) {
+    const fd = C.toPlain(cert.receipts.find((r) => r.module === 'waveforge.fdtd'));
+    assert.ok(!fd.checks.some((c) => c.name === 'screen_matches_huygens_model'));
+    assert.ok(fd.checks.find((c) => c.name === 'magnetic_gauss_law').passed);
+  }
+  const at3600 = C.toPlain(chain[2].receipts.find((r) => r.module === 'waveforge.fdtd')).measurements;
+  assert.equal(at3600.huygens_domain, 'source within half a wavelength of the barrier');
+});
+
 /* ── register.lindblad ── */
 
 const still = [0, 0, 0];

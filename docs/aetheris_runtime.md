@@ -88,7 +88,7 @@ AETHERIS certificates attest to what the executed modules actually checked. A ma
 
 ## Browser runtime · AETHERIS / KernelOS
 
-The live surface at https://nicholaskouns-create.github.io/aetheris/ (source: `aetheris/`) is a JavaScript port of this contract: the same `aetheris.state/0.1` packets and `aetheris.certificate/0.1` certificates with `runtime_version` 0.1.0, and canonical JSON byte-compatible with `digest_data`. A passport sealed in the browser verifies here; `tests/test_aetheris_web_passport.py` checks one sealed by Chromium.
+The live surface at https://nicholaskouns-create.github.io/aetheris/ (source: `aetheris/`) is a JavaScript port of this contract: the same `aetheris.state/0.1` packets and `aetheris.certificate/0.1` certificates with `runtime_version` 0.1.0, and canonical JSON byte-compatible with `digest_data`. A passport sealed in the browser verifies here; `tests/test_aetheris_web_passport.py` checks one sealed by Chromium and a failed one sealed on a phone.
 
 Its pipeline realizes four of the proposed names above and adds three:
 
@@ -96,10 +96,11 @@ Its pipeline realizes four of the proposed names above and adds three:
 kartekeya.e47          E0  exact 125 -> 47 census, moments, selector, contraction constants
 e47.projector          E1  float64 P47: rank, idempotence, |K P47 x| / (432 |x|)
 e47.contraction        E1  Gamma* = I - K^2/99144, measured rate against 15/17     (new)
-waveforge.fdtd         E2  Yee-lattice double slit with PML, screen vs Huygens model
+waveforge.fdtd         E2  Yee-lattice slits with PML; discrete div H = 0 (E1) everywhere;
+                           screen vs guided-mode Huygens model, judged only where it holds
 register.lindblad      E2  three field-driven qubits with T1/T2 noise              (new)
 spectrum.pt            E1  PT dimer closed form against RK4                        (new)
 citadel.passport       E1  certificate chain: each input packet names its parent
 ```
 
-Every certified quantity is computed with deterministic elementary functions built from IEEE basic operations, so invariant 2 also holds between JavaScript builds whose own `Math.sin` and `Math.cos` disagree: a passport sealed in Chromium replays bit-identically in Node (`aetheris/core.test.cjs`). Safari and Firefox have not been run yet.
+Every certified quantity is computed with deterministic elementary functions built from IEEE basic operations, so invariant 2 also holds between JavaScript builds whose own `Math.sin` and `Math.cos` disagree: a passport sealed in Chromium replays bit-identically in Node (`aetheris/core.test.cjs`), and so does one sealed in a phone's browser, whose engine the file does not record.
