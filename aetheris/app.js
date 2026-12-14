@@ -683,7 +683,9 @@
     const geo = Core.GEOMETRIES[f.geometry].label.toLowerCase();
     const mat = Core.MATERIALS[f.material].label.split(' · ')[0].toLowerCase();
     $('field-caption').innerHTML = `2D Yee lattice · E<sub>z</sub> polarization (TM<sub>z</sub>: E<sub>z</sub>, H<sub>x</sub>, H<sub>y</sub>) · ${f.N} × ${f.N} + ${f.pml}-cell PML · ${geo}${f.geometry === 'open' ? '' : `, d&nbsp;=&nbsp;${f.slitSep}, a&nbsp;=&nbsp;${f.slitWidth}`} · ${mat} downstream · source (${(f.sx / f.N).toFixed(2)},&nbsp;${(f.sy / f.N).toFixed(2)})`;
-    $('screen-formula').textContent = f.geometry === 'open' ? 'open field: no slit model to compare' : 'simulation (teal) vs Huygens slit model (copper, dashed)';
+    const domain = f.huygensDomain();
+    $('screen-formula').textContent = f.geometry === 'open' ? 'open field: no slit model to compare'
+      : `simulation (mint) vs Huygens slit model (apricot, dashed)${domain ? ` · ${domain}: shown, not judged` : ''}`;
     $('energy').nextElementSibling.innerHTML = `U = ½ Σ (εE<sub>z</sub>² + H<sub>x</sub>² + H<sub>y</sub>²) over the ${f.N}² interior`;
   }
 
@@ -716,7 +718,11 @@
       'kartekeya.e47': (r) => `dim ker K = ${r.checks.find((c) => c.name === 'kernel_dimension').observed} · μ, σ² = 18, 144`,
       'e47.projector': (r) => `tr P = ${Core.toPlain(r.checks[1].observed).toFixed(10)}`,
       'e47.contraction': (r) => `ρ = ${Core.toPlain(r.checks[0].observed).toFixed(6)} vs 15/17`,
-      'waveforge.fdtd': (r) => { const m = Core.toPlain(r.measurements); return `CFL ${m.cfl_number.toFixed(3)} · U ${fmt.sciText(m.energy, 2)}${m.screen_model_correlation === null ? '' : ` · r ${m.screen_model_correlation.toFixed(3)}`}`; },
+      'waveforge.fdtd': (r) => {
+        const m = Core.toPlain(r.measurements), checks = Core.toPlain(r.checks);
+        const gauss = checks.find((c) => c.name === 'magnetic_gauss_law'), judged = checks.some((c) => c.name === 'screen_matches_huygens_model');
+        return `CFL ${m.cfl_number.toFixed(3)}${gauss ? ` · ∇·H ${fmt.sci(gauss.observed, 1)}` : ''}${m.screen_model_correlation === null ? '' : ` · r ${m.screen_model_correlation.toFixed(3)}${judged ? '' : ', not judged'}`}`;
+      },
       'register.lindblad': (r) => { const m = Core.toPlain(r.measurements); return `Tr ρ² ${m.purity.toFixed(4)} · C₀₁ ${m.concurrence_q0_q1.toFixed(3)}`; },
       'spectrum.pt': (r) => Core.toPlain(r.measurements).phase.toLowerCase().replace(/\bpt\b/, 'PT'),
       'citadel.passport': (r) => (r.measurements.parent_certificate ? `parent ${fmt.short(r.measurements.parent_certificate)}` : 'genesis · no parent'),

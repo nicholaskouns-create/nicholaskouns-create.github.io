@@ -151,7 +151,7 @@
     .receipts{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:5px;overflow:hidden}
     .receipts li{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px;align-items:center;background:var(--card);padding:8px 10px;font:11.5px var(--mono)}
     .receipts li .m{color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-    .receipts li .d{display:block;color:var(--muted);font-size:10.5px;margin-top:1px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+    .receipts li .d{display:block;color:var(--muted);font-size:10.5px;line-height:1.45;margin-top:1px;overflow-wrap:anywhere}
     .chain{margin:12px 0 0;display:flex;gap:6px;flex-wrap:wrap}
     .chain span{font:10.5px var(--mono);color:var(--muted);border:1px solid var(--rule);border-radius:999px;padding:4px 9px}
     .chain span.head{color:var(--teal);border-color:var(--teal)}
@@ -220,7 +220,7 @@
       <h1>AETHERIS<em>KernelOS</em></h1>
     </div>
     <div class="meta">
-      <span class="chip opt" title="Web runtime version">runtime <b id="app-version" class="mono">0.2.0</b></span>
+      <span class="chip opt" title="Web runtime version">runtime <b id="app-version" class="mono">0.2.1</b></span>
       <span class="chip kept" title="dim V → dim ker K">125 → 47</span>
       <span class="chip opt">local compute</span>
       <span id="status" class="pill init"><span class="dot"></span><span id="status-text">Initializing</span></span>
@@ -289,7 +289,7 @@
           </div>
           <div class="metric">
             <div class="label"><span>Screen <span class="nt">⟨E<sub>z</sub>²⟩ at x = 0.85</span></span><span id="corr" class="mono nt">r = —</span></div>
-            <div class="formula" id="screen-formula">simulation (teal) vs Huygens two-slit model (copper)</div>
+            <div class="formula" id="screen-formula">simulation (mint) vs Huygens slit model (apricot, dashed)</div>
             <canvas class="chart tall" id="screen-chart" aria-label="Screen intensity against the Huygens model"></canvas>
           </div>
         </div>
@@ -438,7 +438,7 @@ print("certificate reproduces:", cert["certificate_digest"])</pre>
     <span id="f-status">initializing</span>
     <span id="f-grid">grid 96²</span>
     <span>ε* = 1/99144</span>
-    <span>numerical evidence · v<span id="f-version">0.2.0</span></span>
+    <span>numerical evidence · v<span id="f-version">0.2.1</span></span>
   </div>
   <div class="row">
     <a href="https://github.com/nicholaskouns-create/nicholaskouns-create.github.io/blob/main/docs/aetheris_runtime.md">AETHERIS runtime contract</a>

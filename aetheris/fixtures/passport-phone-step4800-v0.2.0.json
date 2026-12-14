@@ -1,0 +1,347 @@
+{
+  "app_version": "0.2.0",
+  "certificate": {
+    "certificate_digest": "236e513ffd148c4041e71c102de0f612b5e3b452516d90807d8478ab52810dd3",
+    "input_digest": "7f38b50ae775ffb1e409661d775390657f13590c07e2760ca356606db40fcc94",
+    "output_digest": "aa4d4a2d1f9ac0c0170952c35b9c809b2044bea6c8202e1e7db9aa83b2e740f8",
+    "pipeline": ["kartekeya.e47", "e47.projector", "e47.contraction", "waveforge.fdtd", "register.lindblad", "spectrum.pt", "citadel.passport"],
+    "receipts": [
+      {
+        "checks": [
+          {
+            "evidence_class": "E0",
+            "expected": 125,
+            "name": "carrier_dimension",
+            "observed": 125,
+            "passed": true,
+            "tolerance": null
+          },
+          {
+            "evidence_class": "E0",
+            "expected": [1, 9, 25, 28, 27, 22, 13],
+            "name": "sector_dimensions",
+            "observed": [1, 9, 25, 28, 27, 22, 13],
+            "passed": true,
+            "tolerance": null
+          },
+          {
+            "evidence_class": "E0",
+            "expected": "18",
+            "name": "casimir_mean",
+            "observed": "18",
+            "passed": true,
+            "tolerance": null
+          },
+          {
+            "evidence_class": "E0",
+            "expected": "144",
+            "name": "casimir_variance",
+            "observed": "144",
+            "passed": true,
+            "tolerance": null
+          },
+          {
+            "evidence_class": "E0",
+            "expected": [6, 30],
+            "name": "selector_roots_in_spectrum",
+            "observed": [6, 30],
+            "passed": true,
+            "tolerance": null
+          },
+          {
+            "evidence_class": "E0",
+            "expected": 47,
+            "name": "kernel_dimension",
+            "observed": 47,
+            "passed": true,
+            "tolerance": null
+          },
+          {
+            "evidence_class": "E0",
+            "expected": [11664, 186624],
+            "name": "k2_gap_and_max",
+            "observed": [11664, 186624],
+            "passed": true,
+            "tolerance": null
+          },
+          {
+            "evidence_class": "E0",
+            "expected": ["1/99144", "15/17"],
+            "name": "optimal_contraction",
+            "observed": ["1/99144", "15/17"],
+            "passed": true,
+            "tolerance": null
+          }
+        ],
+        "evidence_class": "E0",
+        "input_digest": "7f38b50ae775ffb1e409661d775390657f13590c07e2760ca356606db40fcc94",
+        "measurements": {
+          "coherence_fraction": "47/125",
+          "projector_closed_form": "C(C−2)(C−12)(C−20)(C−31)(C−42)/1814400",
+          "sector_dimensions": [1, 9, 25, 28, 27, 22, 13],
+          "sector_lambdas": [0, 2, 6, 12, 20, 30, 42]
+        },
+        "module": "kartekeya.e47",
+        "output_digest": "944b0f90f38da0b20239939ed1910aeef2f25ce46f8ccd4b71f28e533d90a40f",
+        "status": "PASS",
+        "version": "0.2.0"
+      },
+      {
+        "checks": [
+          {
+            "evidence_class": "E1",
+            "expected": 47,
+            "name": "e47_rank",
+            "observed": 47,
+            "passed": true,
+            "tolerance": null
+          },
+          {
+            "evidence_class": "E1",
+            "expected": 47.0,
+            "name": "projector_trace",
+            "observed": 46.9999999999999,
+            "passed": true,
+            "tolerance": 1e-08
+          },
+          {
+            "evidence_class": "E1",
+            "expected": 0.0,
+            "name": "projector_idempotence",
+            "observed": 1.3821035707898457e-13,
+            "passed": true,
+            "tolerance": 1e-08
+          },
+          {
+            "evidence_class": "E1",
+            "expected": 0.0,
+            "name": "projection_residual",
+            "observed": 4.725326574616528e-15,
+            "passed": true,
+            "tolerance": 1e-08
+          },
+          {
+            "evidence_class": "E1",
+            "expected": 0.0,
+            "name": "projected_state_invariant",
+            "observed": 8.617759872868707e-15,
+            "passed": true,
+            "tolerance": 1e-08
+          }
+        ],
+        "evidence_class": "E1",
+        "input_digest": "944b0f90f38da0b20239939ed1910aeef2f25ce46f8ccd4b71f28e533d90a40f",
+        "measurements": {
+          "commutator_with_casimir": 1.2787080075292236e-14,
+          "residual_normalization": 432,
+          "seed": 47,
+          "symmetry": 3.876066134722578e-14
+        },
+        "module": "e47.projector",
+        "output_digest": "1c28790a7022220c8147b8712a9af7ee7c4f32ab14e25e8591173ea983165cd3",
+        "status": "PASS",
+        "version": "0.2.0"
+      },
+      {
+        "checks": [
+          {
+            "evidence_class": "E1",
+            "expected": 0.8823529411764706,
+            "name": "measured_rate_matches_15_17",
+            "observed": 0.882317179608574,
+            "passed": true,
+            "tolerance": 0.001
+          }
+        ],
+        "evidence_class": "E1",
+        "input_digest": "1c28790a7022220c8147b8712a9af7ee7c4f32ab14e25e8591173ea983165cd3",
+        "measurements": {
+          "passes": 240,
+          "relative_error_at_160": 1.6578689617441013e-09,
+          "seed": 47,
+          "window": [40, 160]
+        },
+        "module": "e47.contraction",
+        "output_digest": "341308a2b23ebeaa47c5d9424be8c4d2eecd2fb01ac2841daee93e99edc2e539",
+        "status": "PASS",
+        "version": "0.2.0"
+      },
+      {
+        "checks": [
+          {
+            "evidence_class": "E2",
+            "expected": "< 1",
+            "name": "cfl_stable",
+            "observed": 0.6363961030678928,
+            "passed": true,
+            "tolerance": null
+          },
+          {
+            "evidence_class": "E2",
+            "expected": "finite",
+            "name": "energy_finite",
+            "observed": 27.178155716080163,
+            "passed": true,
+            "tolerance": null
+          },
+          {
+            "evidence_class": "E2",
+            "expected": "≥ 0.9",
+            "name": "screen_matches_huygens_model",
+            "observed": 0.6721895124822015,
+            "passed": false,
+            "tolerance": null
+          }
+        ],
+        "evidence_class": "E2",
+        "input_digest": "341308a2b23ebeaa47c5d9424be8c4d2eecd2fb01ac2841daee93e99edc2e539",
+        "measurements": {
+          "cfl_number": 0.6363961030678928,
+          "courant": 0.45,
+          "energy": 27.178155716080163,
+          "grid": [96, 96],
+          "pml_cells": 12,
+          "polarization": "E_z (TM_z in Taflove notation): E_z, H_x, H_y",
+          "probes": [-0.008019267468438993, 0.03272452303022885, -0.012753814999178346],
+          "screen_model_correlation": 0.6721895124822015,
+          "source": [34, 59],
+          "steps": 4800,
+          "time": 2160.0
+        },
+        "module": "waveforge.fdtd",
+        "output_digest": "aa4d4a2d1f9ac0c0170952c35b9c809b2044bea6c8202e1e7db9aa83b2e740f8",
+        "status": "FAIL",
+        "version": "0.2.0"
+      }
+    ],
+    "runtime_version": "0.1.0",
+    "schema": "aetheris.certificate/0.1",
+    "status": "FAIL"
+  },
+  "chain": [
+    {
+      "certificate_digest": "f9b42e9ffdbfa4549ad7608048b9fa27708b4a9de36d67d4e74f0f61bf76eb3f",
+      "kind": "checkpoint",
+      "status": "PASS",
+      "step": 1200
+    },
+    {
+      "certificate_digest": "c2f94d90b2bc5fbef2cbdc390bd05790b761008faf7e70e6340730f62f54fe4a",
+      "kind": "checkpoint",
+      "status": "PASS",
+      "step": 2400
+    },
+    {
+      "certificate_digest": "0d5bbd732669bb1d4fdb95ba9b56408088c25776144df0c2cfc717ad924e6c5d",
+      "kind": "checkpoint",
+      "status": "FAIL",
+      "step": 3600
+    },
+    {
+      "certificate_digest": "72b57f09243a261210c2911ceaeb5866d75657f71a9207b76a6041f24c1f5d19",
+      "kind": "sealed",
+      "status": "FAIL",
+      "step": 4734
+    },
+    {
+      "certificate_digest": "236e513ffd148c4041e71c102de0f612b5e3b452516d90807d8478ab52810dd3",
+      "kind": "checkpoint",
+      "status": "FAIL",
+      "step": 4800
+    }
+  ],
+  "input_packet": {
+    "digest": "7f38b50ae775ffb1e409661d775390657f13590c07e2760ca356606db40fcc94",
+    "kind": "aetheris.kernelos.run",
+    "metadata": {
+      "app": "AETHERIS / KernelOS",
+      "app_version": "0.2.0",
+      "contract": "docs/aetheris_runtime.md",
+      "surface": "nicholaskouns-create.github.io"
+    },
+    "parent_digest": "72b57f09243a261210c2911ceaeb5866d75657f71a9207b76a6041f24c1f5d19",
+    "payload": {
+      "events": [
+        {
+          "step": 663,
+          "type": "source",
+          "x": 18,
+          "y": 65
+        },
+        {
+          "step": 864,
+          "type": "source",
+          "x": 75,
+          "y": 46
+        },
+        {
+          "step": 1005,
+          "type": "source",
+          "x": 82,
+          "y": 26
+        },
+        {
+          "step": 1539,
+          "type": "source",
+          "x": 53,
+          "y": 73
+        },
+        {
+          "step": 1746,
+          "type": "source",
+          "x": 18,
+          "y": 74
+        },
+        {
+          "step": 1989,
+          "type": "source",
+          "x": 34,
+          "y": 59
+        },
+        {
+          "step": 2985,
+          "type": "pulse"
+        }
+      ],
+      "initial_params": {
+        "J": 0.004,
+        "T1": 100.0,
+        "T2": 80.0,
+        "dimensions": 96,
+        "f": 0.075,
+        "g": 0.4,
+        "gamma": 0.35,
+        "geometry": "double",
+        "init": "w",
+        "material": "vacuum",
+        "slitSep": 24,
+        "slitWidth": 7
+      },
+      "initial_source": [0.23, 0.5],
+      "params": {
+        "J": 0.004,
+        "T1": 100.0,
+        "T2": 80.0,
+        "dimensions": 96,
+        "f": 0.075,
+        "g": 0.4,
+        "gamma": 0.35,
+        "geometry": "double",
+        "init": "w",
+        "material": "vacuum",
+        "slitSep": 24,
+        "slitWidth": 7
+      },
+      "step": 4800,
+      "units": "normalized: c = Δx = 1"
+    },
+    "producer": "aetheris.kernelos",
+    "schema": "aetheris.state/0.1"
+  },
+  "kind": "citadel.passport",
+  "page": "https://nicholaskouns-create.github.io/aetheris/",
+  "sealed_utc": "2026-12-14T03:36:14.925Z",
+  "step": 4800,
+  "title": "AETHERIS / KernelOS · Citadel passport",
+  "verify": "digest_data({k: v for k, v in certificate.items() if k != \"certificate_digest\"}) == certificate[\"certificate_digest\"]; digest_data({k: input_packet[k] for k in (\"schema\", \"kind\", \"payload\", \"metadata\", \"parent_digest\", \"producer\")}) == certificate[\"input_digest\"]  (src/aetheris/model.py)"
+}
