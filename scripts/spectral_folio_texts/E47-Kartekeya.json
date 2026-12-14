@@ -1,0 +1,26 @@
+{
+ "interfaces/city-edge/predictive-oracle/memory/sensor.html": [
+  null,
+  "The first 600 motion observations calibrate a frozen model that predicts 1, 3, 6 and 12 samples ahead, before the targets arrive."
+ ],
+ "interfaces/grid-stability/bridge.html": [
+  null,
+  "Under a dissipative nonlinear lift, Vₖ₊₁ ≤ (225/289)Vₖ and eₙ ≤ (15/17)ⁿe₀; physical premises must hold at every step."
+ ],
+ "interfaces/reciprocal-contraction/unified/index.html": [
+  null,
+  "ℋ = V₂⊗V₂⊗V₂, K = (C − 6I)(C − 30I), B = K², and the contraction T(a) = P + aQ onto ker B."
+ ],
+ "interfaces/city-world/failures/index.html": [
+  "Failure Observatory",
+  "Chronological, source-preserving records of mathematical, implementation, environment, security and evidence-boundary failures."
+ ],
+ "interfaces/qvm/occupancy/index.html": [
+  null,
+  "Initial occupancy (953 + 42√6)/2625 ≈ 40.22%; after one phase-matched amplification, 100% analytically."
+ ],
+ "interfaces/grid-stability-formalism/index.html": [
+  "E₄₇ — Power-System Stability and Spectral Convergence",
+  "Eight conditional deductions and two corollaries; lim Γⁿ = P₄₇ preserves 47 of 125 dimensions exactly and attenuates 78."
+ ]
+}

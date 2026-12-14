@@ -1,0 +1,46 @@
+{
+ "leri/index.html": [
+  null,
+  "Primary research record for LERI, an operator-theoretic model of computational identity."
+ ],
+ "leri/universal-invariant/index.html": [
+  null,
+  "F ∘ Γ = F exactly when F = f ∘ P for a unique continuous f: a full analytic proof, with 125 → 47 → 5 spectral descent."
+ ],
+ "leri/apotheosis/index.html": [
+  null,
+  "The Spectral Apotheosis and Universal Recursive Identity Theorem, with its exact spectral realization on V₂ ⊗ V₂ ⊗ V₂."
+ ],
+ "leri/apotheosis/clock-lab/index.html": [
+  null,
+  "Nested intrinsic clocks under the principal embedding 125 → 47 → 5, with moving-frame continuity, computed in the browser."
+ ],
+ "proof/e47-operator-bridge/index.html": [
+  null,
+  "Two routes that replace large-matrix brute force with exact polynomial certificates, representation-theoretic structure and cyclic group algebra."
+ ],
+ "proof/lean-coq/index.html": [
+  null,
+  "What Lean and Coq mean, what E47 has achieved, and why it matters."
+ ],
+ "proof/lean-coq/verity-poster.html": [
+  null,
+  "What Lean and Coq mean, what E47 has achieved, and why it matters."
+ ],
+ "proof/dynamic-continuity/latent-coq.html": [
+  "LATENT · Coq Worker",
+  "The local jsCoq frame in which LATENT runs Coq proofs in the browser."
+ ],
+ "proof/fcc-e47-spatial-lift/index.html": [
+  null,
+  "The Casimir kernel E₄₇ = ker (C − 6I)(C − 30I) on V₂ ⊗ V₂ ⊗ V₂, lifted over the ℤ₅³ Cayley lattice, whose Laplacian kernel is the constant mode."
+ ],
+ "research/e47-transport-gradient/index.html": [
+  null,
+  "Invariant spectral transport and spatial-gradient dissipation on the 125-dimensional carrier."
+ ],
+ "murmuration/invariant-truth/index.html": [
+  "Murmuration · Invariant Truth",
+  "Graph diffusion · conserved mean · local computation"
+ ]
+}
