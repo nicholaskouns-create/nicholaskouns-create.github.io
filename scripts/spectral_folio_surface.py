@@ -187,14 +187,15 @@ def md_lede(body):
         letters = sum(c.isalpha() for c in t) / max(1, len(t))
         if (len(t) < 40 or 'http' in t or letters < .6 or (t.count('·') >= 2 and len(t) < 160) or
                 re.match(r'(author|date|live|canonical|status|formalism|version|updated|source|repository|'
-                         r'license|deployment record)\b', t, re.I)):
+                         r'license|deployment record|research author|published|record|operation|original package|'
+                         r'attribution)\b', t, re.I)):
             continue
         m = re.match(r'(.{40,220}?[.!?])(\s|$)', t)
         return (m.group(1) if m else t[:220].rsplit(' ', 1)[0] + '…').strip()
     return ''
 
 
-def jekyll_markdown(root, base, asset_url, assets, texts, dry_run):
+def jekyll_markdown(root, base, asset_url, assets, texts, dry_run, exclude=()):
     """Cards for the Markdown pages Jekyll renders: per-path image defaults in _config.yml."""
     import yaml
     cfg_path = root / '_config.yml'
@@ -205,7 +206,7 @@ def jekyll_markdown(root, base, asset_url, assets, texts, dry_run):
     old = {d['scope']['path']: d.get('values', {}) for d in cfg.get('defaults', []) if d.get('scope', {}).get('path')}
     files = subprocess.check_output(['git', '-C', str(root), 'ls-files', '-z', '--', '*.md', '*.markdown']).decode().split('\0')
     files = [f for f in files if f and not any(x.startswith(('_', '.')) for x in f.split('/'))
-             and not f.startswith(('node_modules/', 'vendor/'))]
+             and not f.startswith(('node_modules/', 'vendor/') + tuple(exclude))]
     # Site-relative: Jekyll's absolute_url adds the project site's baseurl itself.
     local_path = '/' + asset_url[len(base):] if asset_url.startswith(base) else urlsplit(asset_url).path
     entries, made = [], []
@@ -265,6 +266,7 @@ def main():
     ap.add_argument('--texts', help='JSON overrides {"path": ["title", "description"]}')
     ap.add_argument('--css', nargs='*', default=[], help="site stylesheets that must carry the imprint's rules")
     ap.add_argument('--markdown', action='store_true', help='also card the Markdown pages Jekyll renders')
+    ap.add_argument('--md-exclude', nargs='*', default=[], help='path prefixes of third-party Markdown that gets no card')
     ap.add_argument('--dry-run', action='store_true')
     a = ap.parse_args()
     root = Path(a.root).resolve()
@@ -387,7 +389,7 @@ def main():
     for rel in report['fragments']:
         print('FRAGMENT', rel)
     if a.markdown:
-        made = jekyll_markdown(root, base, asset_url, assets, texts, a.dry_run)
+        made = jekyll_markdown(root, base, asset_url, assets, texts, a.dry_run, a.md_exclude)
         print('markdown cards: %d' % len(made))
         for rel, name, t, d in made:
             print('MD', rel, '→', name, '|', t, '|', d[:90])
