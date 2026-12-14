@@ -199,7 +199,7 @@ function drawResidual() {
 
 function updateResidualStatus() {
   const h = window.E47Residual.getHistory();
-  const n = h.length - 1;
+  const n = Math.max(0, h.length - 1);   // an empty history is n = 0 (not loaded), never −1
   const bound = Math.pow(15/17, n);
   document.querySelector("#residualStatus").textContent = n ? `n = ${n} · residual = ${h[n].toExponential(3)} · bound = ${bound.toExponential(3)}` : "residual not loaded";
   const mets = document.querySelector("#residualMetrics");
