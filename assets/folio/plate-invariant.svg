@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250"><title>Invariant Truth: the complement contracts by 15/17 while the projection is preserved</title>
+<path fill="#152727" d="M0 0H400V250H0Z"/>
+<text x="16" y="24" font-family="monospace" font-size="12" fill="#99f4cc">PTⁿ = P</text>
+<g fill="none" transform="translate(200 128)">
+<ellipse rx="132" ry="92.00" stroke="#f6f4ed" stroke-width="1.2" stroke-opacity="0.95"/>
+<ellipse rx="132" ry="81.18" stroke="#99f4cc" stroke-width="0.6" stroke-opacity="0.7"/>
+<ellipse rx="132" ry="71.63" stroke="#99f4cc" stroke-width="0.6" stroke-opacity="0.7"/>
+<ellipse rx="132" ry="63.20" stroke="#99f4cc" stroke-width="0.6" stroke-opacity="0.7"/>
+<ellipse rx="132" ry="55.76" stroke="#99f4cc" stroke-width="0.6" stroke-opacity="0.7"/>
+<ellipse rx="132" ry="49.20" stroke="#99f4cc" stroke-width="0.6" stroke-opacity="0.7"/>
+<ellipse rx="132" ry="43.42" stroke="#f6f4ed" stroke-width="1.2" stroke-opacity="0.95"/>
+<ellipse rx="132" ry="38.31" stroke="#99f4cc" stroke-width="0.6" stroke-opacity="0.7"/>
+<ellipse rx="132" ry="33.80" stroke="#99f4cc" stroke-width="0.6" stroke-opacity="0.7"/>
+<ellipse rx="132" ry="29.82" stroke="#99f4cc" stroke-width="0.6" stroke-opacity="0.7"/>
+<ellipse rx="132" ry="26.32" stroke="#99f4cc" stroke-width="0.6" stroke-opacity="0.7"/>
+<ellipse rx="132" ry="23.22" stroke="#99f4cc" stroke-width="0.6" stroke-opacity="0.7"/>
+<ellipse rx="132" ry="20.49" stroke="#f6f4ed" stroke-width="1.2" stroke-opacity="0.95"/>
+<ellipse rx="132" ry="18.08" stroke="#99f4cc" stroke-width="0.6" stroke-opacity="0.7"/>
+<ellipse rx="132" ry="15.95" stroke="#99f4cc" stroke-width="0.6" stroke-opacity="0.7"/>
+<ellipse rx="132" ry="14.07" stroke="#99f4cc" stroke-width="0.6" stroke-opacity="0.7"/>
+<ellipse rx="132" ry="12.42" stroke="#99f4cc" stroke-width="0.6" stroke-opacity="0.7"/>
+<ellipse rx="132" ry="10.96" stroke="#99f4cc" stroke-width="0.6" stroke-opacity="0.7"/>
+<ellipse rx="132" ry="9.67" stroke="#f6f4ed" stroke-width="1.2" stroke-opacity="0.95"/>
+<ellipse rx="132" ry="8.53" stroke="#99f4cc" stroke-width="0.6" stroke-opacity="0.7"/>
+<ellipse rx="132" ry="7.53" stroke="#99f4cc" stroke-width="0.6" stroke-opacity="0.7"/>
+<ellipse rx="132" ry="6.64" stroke="#99f4cc" stroke-width="0.6" stroke-opacity="0.7"/>
+<ellipse rx="132" ry="5.86" stroke="#99f4cc" stroke-width="0.6" stroke-opacity="0.7"/>
+<ellipse rx="132" ry="5.17" stroke="#99f4cc" stroke-width="0.6" stroke-opacity="0.7"/>
+<ellipse rx="132" ry="4.56" stroke="#f6f4ed" stroke-width="1.2" stroke-opacity="0.95"/>
+<ellipse rx="132" ry="4.03" stroke="#99f4cc" stroke-width="0.6" stroke-opacity="0.7"/>
+<ellipse rx="132" ry="3.55" stroke="#99f4cc" stroke-width="0.6" stroke-opacity="0.7"/>
+<ellipse rx="132" ry="3.13" stroke="#99f4cc" stroke-width="0.6" stroke-opacity="0.7"/>
+<ellipse rx="132" ry="2.77" stroke="#99f4cc" stroke-width="0.6" stroke-opacity="0.7"/>
+<ellipse rx="132" ry="2.44" stroke="#99f4cc" stroke-width="0.6" stroke-opacity="0.7"/>
+<ellipse rx="132" ry="2.15" stroke="#f6f4ed" stroke-width="1.2" stroke-opacity="0.95"/>
+<ellipse rx="132" ry="1.90" stroke="#99f4cc" stroke-width="0.6" stroke-opacity="0.7"/>
+<ellipse rx="132" ry="1.68" stroke="#99f4cc" stroke-width="0.6" stroke-opacity="0.7"/>
+<ellipse rx="132" ry="1.48" stroke="#99f4cc" stroke-width="0.6" stroke-opacity="0.7"/>
+<ellipse rx="132" ry="1.31" stroke="#99f4cc" stroke-width="0.6" stroke-opacity="0.7"/>
+<path d="M-132 0H132" stroke="#ffad68" stroke-width="2"/>
+</g>
+<g fill="#ffad68" transform="translate(200 128)"><circle cx="79.2" cy="-73.60" r="2.2"/><circle cx="79.2" cy="-57.30" r="1.6"/><circle cx="79.2" cy="-44.61" r="1.6"/><circle cx="79.2" cy="-34.73" r="1.6"/><circle cx="79.2" cy="-27.04" r="1.6"/><circle cx="79.2" cy="-21.05" r="1.6"/><circle cx="79.2" cy="-16.39" r="1.6"/><circle cx="79.2" cy="-12.76" r="1.6"/><circle cx="79.2" cy="-9.93" r="1.6"/><circle cx="79.2" cy="-6.02" r="1.6"/><circle cx="79.2" cy="-2.84" r="1.6"/><circle cx="79.2" cy="0" r="3.2" fill="#152727" stroke="#ffad68" stroke-width="1.6"/></g>
+</svg>

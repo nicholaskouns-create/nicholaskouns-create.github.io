@@ -11,7 +11,8 @@
     "mav",
     "cube",
     "sigillum",
-    "aetheris"
+    "aetheris",
+    "invariant-truth"
   ],
   "entries": [
     {
@@ -204,6 +205,18 @@
           "url": "https://aetheris-kernelos.nicholaskouns.chatgpt.site/"
         }
       ]
+    },
+    {
+      "id": "invariant-truth",
+      "title": "The Invariant Truth",
+      "role": "Cross-domain theorem of invariant persistence",
+      "kind": "core",
+      "primary": "https://github.com/nicholaskouns-create/nicholaskouns-create.github.io/blob/main/invariant-truth/THEOREM.md",
+      "runtime": "https://nicholaskouns-create.github.io/invariant-truth/",
+      "source": "https://github.com/nicholaskouns-create/nicholaskouns-create.github.io/tree/main/invariant-truth",
+      "preview": "https://nicholaskouns-create.github.io/assets/share/sf-v3-9c9ff33a63781e01b528.png",
+      "featured_label": "THEOREM",
+      "summary": "PT\u207f = P; T\u207fx \u2192 Px; fT = f \u21d2 f = f\u0304\u2218P, proved across twenty mathematical structures, with an interactive 15/17 contraction, Python checks, and Lean and Coq sources."
     }
   ]
 }
