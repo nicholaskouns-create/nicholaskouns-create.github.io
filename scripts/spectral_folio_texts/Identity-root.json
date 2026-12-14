@@ -1,0 +1,158 @@
+{
+ "leri/index.html": [
+  null,
+  "Primary research record for LERI, an operator-theoretic model of computational identity."
+ ],
+ "leri/universal-invariant/index.html": [
+  null,
+  "F ∘ Γ = F exactly when F = f ∘ P for a unique continuous f: a full analytic proof, with 125 → 47 → 5 spectral descent."
+ ],
+ "leri/apotheosis/index.html": [
+  null,
+  "The Spectral Apotheosis and Universal Recursive Identity Theorem, with its exact spectral realization on V₂ ⊗ V₂ ⊗ V₂."
+ ],
+ "leri/apotheosis/clock-lab/index.html": [
+  null,
+  "Nested intrinsic clocks under the principal embedding 125 → 47 → 5, with moving-frame continuity, computed in the browser."
+ ],
+ "research/quinary-occupancy/index.html": [
+  null,
+  "Initial occupancy (953 + 42√6)/2625 ≈ 40.22%; after one phase-matched amplification, 100% analytically."
+ ],
+ "site/leri/index.html": [
+  null,
+  "Primary research record for LERI, an operator-theoretic model of computational identity."
+ ],
+ "site/leri/universal-invariant/index.html": [
+  null,
+  "F ∘ Γ = F exactly when F = f ∘ P for a unique continuous f: a full analytic proof, with 125 → 47 → 5 spectral descent."
+ ],
+ "site/leri/apotheosis/index.html": [
+  null,
+  "The Spectral Apotheosis and Universal Recursive Identity Theorem, with its exact spectral realization on V₂ ⊗ V₂ ⊗ V₂."
+ ],
+ "site/leri/apotheosis/clock-lab/index.html": [
+  null,
+  "Nested intrinsic clocks under the principal embedding 125 → 47 → 5, with moving-frame continuity, computed in the browser."
+ ],
+ "site/proof/e47-operator-bridge/index.html": [
+  null,
+  "Two routes that replace large-matrix brute force with exact polynomial certificates, representation-theoretic structure and cyclic group algebra."
+ ],
+ "site/proof/lean-coq/index.html": [
+  null,
+  "What Lean and Coq mean, what E47 has achieved, and why it matters."
+ ],
+ "site/proof/lean-coq/verity-poster.html": [
+  null,
+  "What Lean and Coq mean, what E47 has achieved, and why it matters."
+ ],
+ "site/proof/dynamic-continuity/latent-coq.html": [
+  "LATENT · Coq Worker",
+  "The local jsCoq frame in which LATENT runs Coq proofs in the browser."
+ ],
+ "site/proof/fcc-e47-spatial-lift/index.html": [
+  null,
+  "The Casimir kernel E₄₇ = ker (C − 6I)(C − 30I) on V₂ ⊗ V₂ ⊗ V₂, lifted over the ℤ₅³ Cayley lattice, whose Laplacian kernel is the constant mode."
+ ],
+ "site/research/e47-transport-gradient/index.html": [
+  null,
+  "Invariant spectral transport and spatial-gradient dissipation on the 125-dimensional carrier."
+ ],
+ "site/murmuration/invariant-truth/index.html": [
+  "Murmuration · Invariant Truth",
+  "Graph diffusion · conserved mean · local computation"
+ ],
+ "grid/stability-formalism/index.html": [
+  "E₄₇ — Power-System Stability and Spectral Convergence",
+  null
+ ],
+ "grid/forecast/saudi/hemodynamics/index.html": [
+  "Grid Hemodynamics",
+  null
+ ],
+ "grid/forecast/saudi/hemodynamics/ar.html": [
+  "ديناميكيات تردد الشبكة الكهربائية",
+  "سعة التخزين لا تعني سرعة الاستجابة"
+ ],
+ "docs/KKP_R_ALPHA_FROM_OMEGA_2026-11-22.md": [
+  null,
+  "Proven finite-dimensional identities: E₄₇ = ker (C − 6I)(C − 30I) has rank 25 + 22 = 47, so Ωc = 47/125 = 0.376."
+ ],
+ "e47-spectral-kernel/README.md": [
+  null,
+  "From spin addition to a projector: coupling three spin-2 factors gives multiplicities (1, 3, 5, 4, 3, 2, 1) and the E₄₇ kernel."
+ ],
+ "omega-ba/README.md": [
+  null,
+  "ΩBA labels an ordered three-map construction (align, bind, commit), derived under stated hypotheses with NumPy checks."
+ ],
+ "research/e47-qec/README.md": [
+  null,
+  "A 47-dimensional spectral code with a constructed correctable error family and deterministic recovery."
+ ],
+ "research/e47-quantum-energy/README.md": [
+  null,
+  "Scalar certificates prove the variational inequality and its uniqueness, conditional on the stated matrix identities."
+ ],
+ "research/e47-quantum-energy/theorem.md": [
+  null,
+  "With μ = τ(C) = 18 and σ = 12, the selector K = (C − μI)² − σ²I = (C − 6I)(C − 30I) is parameter-free."
+ ],
+ "research/e47-invariant-transport-gradient-2026-11-20.md": [
+  null,
+  "Invariant spectral transport and spatial-gradient dissipation on the 125-dimensional carrier."
+ ],
+ "research/history/igu_invariant_grammar_pre_correction_formalism_2026-11-20.md": [
+  null,
+  "Ten earlier research plates preserved with their original propositions, a correction ledger and the bridge to E₄₇ / KKP-R."
+ ],
+ "research/e47/validation/E47_HAMILTONIAN_OPEN_SYSTEM_20261109.md": [
+  null,
+  "Finite-dimensional exact mathematics and an executed NumPy/SciPy model of H = gK²; 14/14 recorded checks pass."
+ ],
+ "grid/stability-formalism/FORMALISM.md": [
+  null,
+  "Eight conditional deductions and two corollaries; Γ = I − εK² preserves the rank-47 invariant exactly and contracts its complement geometrically."
+ ],
+ "leri/apotheosis/tail-of-truth/extensions/THEOREM.md": [
+  null,
+  "Exact modular determinant certificate and optimal quantum syndrome packing."
+ ],
+ "leri/universal-invariant/invariant-truth/extensions/THEOREM.md": [
+  null,
+  "Exact modular determinant certificate and optimal quantum syndrome packing."
+ ],
+ "research/e47_gr/half_occupancy_theorem_2026-11-26.md": [
+  null,
+  "Write p = ‖P₄₇Ψ‖² / ‖Ψ‖² for the kernel occupancy."
+ ],
+ "research/e47_image/README.md": [
+  null,
+  ""
+ ],
+ "leri/universal-invariant/evidence.md": [
+  null,
+  ""
+ ],
+ "kkpr-g47/README.md": [
+  null,
+  ""
+ ],
+ "research/elliptic-spectral/FORMALISM.md": [
+  null,
+  "Exact finite-field elliptic group, quinary spectral contraction, E47 Casimir projection and quantum statevector simulation."
+ ],
+ "research/quinary-lattice/FORMALISM.md": [
+  null,
+  "Exact degree-four finite-field Fourier transform, FIPS 204 NTT, E47 modular Casimir projector and quantum statevector laboratory."
+ ],
+ "research/quinary-lattice/shannon-secrecy/FORMALISM.md": [
+  null,
+  "Exact spectral non-interference, Shannon perfect secrecy under independent encoding, recoverable finite-field pad."
+ ],
+ "E47_PHI4_QSP_LCU.md": [
+  null,
+  "Exact finite algebra and a locally executed 125D/250D/500D NumPy simulation, 14/14 checks, shared from E47-Kartekeya."
+ ]
+}
