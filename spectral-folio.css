@@ -104,3 +104,7 @@
 body button.secondary {background:#103b3c!important;color:#f6f4ed!important}
 body main div.path {color:#075f58}
 body div[style*="width:37.6%"][style*="background:#07605c"] {color:#fff}
+
+@media screen {
+  body:has(>a[style*="position:fixed"][style*="right:12px"][style*="top:12px"]) .sf-imprint{padding-right:max(0px,calc(90px - (100vw - min(1180px,100vw - 36px))/2))}
+}
