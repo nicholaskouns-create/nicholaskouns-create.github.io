@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Matrix Rain · Mathematical City</title>
+<meta name="description" content="Full-screen digital rain. Classic green or Spectral Folio, recursive glyphs, adjustable speed and brightness. Installable offline web app.">
+<meta name="theme-color" content="#000000">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Matrix Rain">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="icon-180.png">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="canonical" href="https://nicholaskouns-create.github.io/matrix-rain/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Matrix Rain · Mathematical City">
+<meta property="og:description" content="An ambient, installable digital-rain display. Classic green and recursive spectral glyphs.">
+<meta property="og:url" content="https://nicholaskouns-create.github.io/matrix-rain/">
+<meta property="og:image" content="https://nicholaskouns-create.github.io/matrix-rain/share-v1.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Matrix Rain · Spectral Folio illustration of cascading digital glyphs">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Matrix Rain · Mathematical City">
+<meta name="twitter:description" content="Installable ambient digital rain for iPhone.">
+<meta name="twitter:image" content="https://nicholaskouns-create.github.io/matrix-rain/share-v1.png">
+<style>
+:root{color-scheme:dark;--paper:#f6f4ed;--ink:#152727;--teal:#103b3c;--line:#b5c0b7}
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#000;font:15px/1.5 system-ui,-apple-system,sans-serif}
+#rain{position:fixed;inset:0;width:100%;height:100%;height:100dvh;display:block;touch-action:manipulation}
+#settings{position:fixed;right:calc(12px + env(safe-area-inset-right));bottom:calc(12px + env(safe-area-inset-bottom));min-width:48px;min-height:48px;border:1px solid #99f4cc55;border-radius:50%;background:#102a23cc;color:#99f4cc;font-size:23px;opacity:.75;transition:opacity .25s;z-index:2}
+#settings.quiet{opacity:.22}#settings:focus-visible{opacity:1;outline:2px solid #99f4cc}
+#panel{color-scheme:light;position:fixed;z-index:3;left:50%;bottom:calc(12px + env(safe-area-inset-bottom));transform:translateX(-50%);width:min(440px,calc(100% - 24px - env(safe-area-inset-left) - env(safe-area-inset-right)));max-height:calc(100dvh - 30px - env(safe-area-inset-top) - env(safe-area-inset-bottom));overflow:auto;overscroll-behavior:contain;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 10px 60px #0009}
+[hidden]{display:none!important}.mast{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#47605b}h1{font:normal 30px/1.15 Georgia,serif;margin:6px 0 4px}p{margin:8px 0}hr{border:0;border-top:1px solid var(--line);margin:14px 0}.line{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:9px 0}.line label{font-weight:550}select,button,input{font:inherit;accent-color:#07605c}select,.action{min-height:44px;border:1px solid var(--line);border-radius:8px;background:#eeeee5;color:var(--ink);padding:8px 11px}.action{cursor:pointer}.primary{background:var(--teal);color:white;border-color:var(--teal)}input[type=range]{width:46%;min-height:36px}input[type=checkbox]{width:21px;height:21px}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid #07605c;outline-offset:3px}a{color:#07605c;text-underline-offset:3px}.small{font-size:12px;color:#47605b}.actions{display:flex;gap:8px;flex-wrap:wrap}.actions button{flex:1}.row{display:flex;justify-content:space-between;align-items:start;gap:10px}.row .action{min-width:44px;font-size:20px;padding:0}.labelvalue{font-variant-numeric:tabular-nums;font-size:12px;color:#47605b}
+</style></head><body>
+<canvas id="rain" aria-label="Animated falling digital characters; tap to open display settings"></canvas>
+<button id="settings" type="button" aria-label="Open Matrix Rain settings" aria-expanded="false" aria-controls="panel">⚙</button>
+<section id="panel" hidden aria-label="Matrix Rain settings">
+<div class="row"><div><div class="mast">Mathematical City · Spectral Folio</div><h1>Matrix Rain</h1><p class="small">Ambient display · works offline after caching</p></div><button class="action" id="close" type="button" aria-label="Close settings">×</button></div>
+<hr>
+<div class="line"><label for="theme">Color palette</label><select id="theme"><option value="classic">Matrix green</option><option value="spectral">Spectral Folio</option></select></div>
+<div class="line"><label for="glyphs">Character stream</label><select id="glyphs"><option value="classic">Classic</option><option value="recursive">Recursive · Σ Γ Λ Ψ Ω α</option><option value="mixed">Mixed</option></select></div>
+<div class="line"><label for="speed">Speed <span class="labelvalue" id="speedValue"></span></label><input id="speed" type="range" min="1" max="10" step="1"></div>
+<div class="line"><label for="brightness">Brightness <span class="labelvalue" id="brightnessValue"></span></label><input id="brightness" type="range" min="15" max="100" step="5"></div>
+<div class="line"><label for="size">Character size <span class="labelvalue" id="sizeValue"></span></label><input id="size" type="range" min="10" max="28" step="1"></div>
+<div class="line"><label for="keepAwake">Keep screen awake</label><input id="keepAwake" type="checkbox"></div>
+<p id="wakeStatus" class="small" role="status">Tap Start or the screen to request wake lock.</p>
+<div class="actions"><button id="pause" class="action" type="button">Pause</button><button id="reset" class="action" type="button">Reset</button><button id="start" class="action primary" type="button">Start rain</button></div>
+<hr>
+<p id="installHelp" class="small">iPhone: Safari → Share → Add to Home Screen → Open as Web App → Add. Then launch Matrix Rain from your Home Screen.</p>
+<p id="offline" class="small" role="status">Preparing offline cache…</p>
+<p class="small">Tap anywhere to reopen settings. This display runs while unlocked, not on the lock screen. If wake lock is unavailable, use Settings → Display &amp; Brightness → Auto-Lock → Never, then restore your usual setting afterward.</p>
+<p class="small"><a href="../">Mathematical City</a> · <a href="https://github.com/nicholaskouns-create/nicholaskouns-create.github.io/tree/main/matrix-rain">Source</a></p>
+</section>
+<script src="rain.js" defer></script></body></html>
