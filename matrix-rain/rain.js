@@ -50,7 +50,7 @@
       }
       ctx.globalAlpha=1;
     }
-    if(dataRain&&window.MatrixRainData){const d=window.MatrixRainData;$('labHud').textContent='E47 · spectral weights\nProtected '+(100*d.protected).toFixed(4)+'% · Γ cycles '+d.cycles+'\nColumn glyph J=0…6 · brightness ∝ √weight';}
+    if(dataRain&&window.MatrixRainData){const d=window.MatrixRainData;$('labHud').textContent='E47 · spectral weights\nProtected '+(100*d.protected).toFixed(4)+'% · Γ cycles '+d.cycles+' · '+(d.live?'LIVE':'snapshot')+'\nSuccess '+(100*d.success).toFixed(5)+'%\nColumn glyph J=0…6 · brightness ∝ √weight';}
     frameId=requestAnimationFrame(tick);
   }
   function schedule(){if(!frameId&&!paused&&!document.hidden&&!labOpen){last=0;frameId=requestAnimationFrame(tick)}}
@@ -85,10 +85,11 @@
   function wake(){interacted=true;requestWake()}
   function setPaused(v){
     paused=v;updateControls();
-    if(paused){stopFrames();releaseWake();status('Paused · screen wake lock released.')}
+    if(paused){if(dataRain)window.dispatchEvent(new Event('matrix-rain-stop-live'));stopFrames();releaseWake();status('Paused · screen wake lock released.')}
     else{schedule();wake()}
   }
   function showPanel(open){
+    if(open&&dataRain)window.dispatchEvent(new Event('matrix-rain-stop-live'));
     $('panel').hidden=!open;$('settings').hidden=open;$('settings').setAttribute('aria-expanded',String(open));
     if(open)$('close').focus();else{$('settings').focus();quiet()}
   }
@@ -109,7 +110,7 @@
   window.addEventListener('pagehide',()=>{stopFrames();releaseWake()});
   document.addEventListener('keydown',e=>{if(e.key==='Escape')showPanel(false);if(e.code==='Space'&&document.activeElement===document.body){e.preventDefault();setPaused(!paused)}});
   if(window.matchMedia('(display-mode: standalone)').matches||navigator.standalone===true)$('installHelp').textContent='Installed web app · open from your Home Screen.';
-  $('ambient').addEventListener('click',()=>{dataRain=false;$('labHud').hidden=true;setPaused(false);showPanel(false)});
+  $('ambient').addEventListener('click',()=>{dataRain=false;window.dispatchEvent(new Event('matrix-rain-stop-live'));$('labHud').hidden=true;setPaused(false);showPanel(false)});
   window.addEventListener('matrix-lab-open',()=>{labOpen=true;wasPaused=paused;stopFrames();releaseWake()});
   window.addEventListener('matrix-lab-close',e=>{labOpen=false;if(e.detail.rain){dataRain=true;$('labHud').hidden=false;paused=false;showPanel(false)}else{paused=wasPaused;showPanel(true)}updateControls();schedule();wake()});
   updateControls();resize();schedule();quiet();

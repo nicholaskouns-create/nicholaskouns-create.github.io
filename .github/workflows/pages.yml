@@ -86,7 +86,7 @@ jobs:
             case "$route" in
               "/") marker="The Mathematical City · Nicholas Kouns";;
               "/website/") marker="<title>The Mathematical City</title>";;
-              "/matrix-rain/") marker="<title>Matrix Rain · Mathematical City</title>";;
+              "/matrix-rain/") marker='content="e47-lab-v3"';;
               "/e47-identity/") marker="<title>E47 Identity | Mathematical City</title>";;
               "/website/electroweak/"|"/E47-Electroweak-Identities/") marker="<title>E47 Electroweak Identities</title>";;
             esac

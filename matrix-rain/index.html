@@ -4,6 +4,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Matrix Rain · Mathematical City</title>
 <meta name="description" content="Full-screen digital rain. Classic green or Spectral Folio, recursive glyphs, adjustable speed and brightness. Installable offline web app.">
+<meta name="matrix-engine-version" content="e47-lab-v3">
 <meta name="theme-color" content="#000000">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -66,8 +67,8 @@
 <canvas id="labPlot" width="720" height="220" aria-label="Computed joint probabilities or spectral quantities"></canvas>
 <p id="plotCaption" class="small"></p>
 <div id="labMode"></div><pre id="labOutput" aria-live="polite"></pre>
-<div class="actions"><button class="action primary" id="labRain">Display state-driven rain</button><button class="action" id="labReset">Reset state</button></div>
-<p class="small">128 complex amplitudes · 125 spin-2 carrier states · three overflow states. All calculations run locally. Projector and contraction are conditional operations; the interface reports the success probability. The five physics modes are specified mathematical models, not hardware measurements or proof of full physical equivalence.</p>
+<div class="actions"><button class="action primary" id="labRain">Display state-driven rain</button><button class="action" id="labLive">Run live Γ⋆ rain</button><button class="action" id="labReset">Reset state</button></div>
+<p class="small">128 complex amplitudes · 125 spin-2 carrier states · three overflow states. All calculations run locally. Live Γ⋆ rain advances the conditional state once per second, reports cumulative success, and stops when reopened, hidden, paused or converged. Projector and contraction are conditional operations; the interface reports the success probability. The five physics modes are specified mathematical models, not hardware measurements or proof of full physical equivalence.</p>
 <p class="small"><a href="https://nicholaskouns-create.github.io/Identity/leri/universal-invariant/">Universal invariant</a> · <a href="https://github.com/nicholaskouns-create/Identity/actions/runs/44995508705">Coq certificate</a> · <a href="https://github.com/nicholaskouns-create/E47-Kartekeya/actions/runs/46739663494">Qiskit receipt</a> · <a href="engine-receipt.json">Engine receipt</a></p>
 </section>
 <script src="engine.js" defer></script><script src="rain.js" defer></script><script src="lab.js" defer></script></body></html>

@@ -9,3 +9,5 @@ Local test: node --test matrix-rain/test.cjs
 
 ## E47 laboratory
 The original ambient display remains. Open the laboratory from settings. Full 7-qubit joint statevector, exact-model spin-2 Casimir calculated numerically, conditional projector / Γ / Φ4, dephasing block norms, thermal model, unitary penalty evolution, projective geometry, site currents and specified Berry loop. State-driven rain uses actual sector weights. See engine-receipt.json for checks executed during authoring. Gauge mode is a specified illustrative U(1) loop, not a general derived non-Abelian connection. No external data or hardware execution. Engine uses floating-point complex amplitudes, not exact rational arithmetic.
+
+Live Γ⋆ rain is optional: once per second it advances the normalized conditional state and multiplies the cumulative success weight. It stops when the panel is opened, the app is hidden or paused, the state converges, or the total cycle limit is reached. Snapshot rain never changes the state. Memory diagnostics assume no coherences between overflow and physical carrier.
