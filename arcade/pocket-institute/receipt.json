@@ -1,0 +1,102 @@
+{
+  "schema": "pocket-institute-v1",
+  "scope": "Seeded synthetic experiments in the E47 spectral eigenbasis; no LLM or hardware benchmarks.",
+  "checks": [
+    {
+      "name": "spectral wash: invariant and contraction",
+      "pass": true,
+      "metrics": {
+        "before": {
+          "error": 3.5577845289030257,
+          "protectedError": 0,
+          "leakage": 3.5577845289030257
+        },
+        "after": {
+          "error": 0.21260590121532988,
+          "protectedError": 0,
+          "leakage": 0.21260590121532988
+        },
+        "protectedCorruption": 1.0444519988815681
+      }
+    },
+    {
+      "name": "memory: projected update retains old coordinates",
+      "pass": true,
+      "metrics": {
+        "ordinary": {
+          "old": 0.855417403146046,
+          "new": 0.08463237333041816
+        },
+        "protected": {
+          "old": 0.03059043982384991,
+          "new": 0.31054196736781914
+        }
+      }
+    },
+    {
+      "name": "evolution: nonincreasing elite objective",
+      "pass": true,
+      "metrics": {
+        "stages": [
+          19600,
+          11664,
+          32400,
+          12544,
+          186624
+        ],
+        "residual": 0,
+        "first": 6,
+        "peak": 8443.720583090379
+      }
+    },
+    {
+      "name": "attention: finite trained weights, held-out scores",
+      "pass": true,
+      "metrics": {
+        "ordinary": {
+          "accuracy": 0.71875,
+          "loss": 0.5536609053852487
+        },
+        "spectral": {
+          "accuracy": 0.75,
+          "loss": 0.5061419192121864
+        }
+      }
+    },
+    {
+      "name": "integer finite differences: held-out square",
+      "pass": true,
+      "metrics": {
+        "degree": 2,
+        "predicted": "36",
+        "next": "49"
+      }
+    },
+    {
+      "name": "forward/backward inference: normalized and scored",
+      "pass": true,
+      "metrics": [
+        {
+          "accuracy": 0.6171875,
+          "brier": 0.286823500652544
+        },
+        {
+          "accuracy": 0.63671875,
+          "brier": 0.24309255815089445
+        },
+        {
+          "accuracy": 0.7578125,
+          "brier": 0.1573150936392108
+        }
+      ]
+    },
+    {
+      "name": "carrier dimensions",
+      "pass": true,
+      "metrics": {
+        "rank": 47,
+        "complement": 78
+      }
+    }
+  ]
+}

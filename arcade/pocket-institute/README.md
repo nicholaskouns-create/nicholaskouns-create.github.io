@@ -1,0 +1,4 @@
+# The Pocket Institute · City Arcade
+Six local seeded experiments; no external datasets or model APIs. The E47 carrier is represented in a spectral eigenbasis, not the physical tensor basis. The washing machine and oracle explicitly assume a complementary noise channel; protected corruption is not removed. Memory is masked linear SGD, not sleep in a deployed LLM. Glass-brain is a trained single-head attention retrieval model, not a full transformer. The evolutionary search uses a candidate alphabet including the known spectrum. The little mathematician makes a finite-difference conjecture and checks one held-out term. All results are educational synthetic experiments, not claims of frontier AI performance.
+
+Run node --test arcade/pocket-institute/test.cjs from repository root. Open index.html through the Arcade. Each run exports its parameters and numeric results. receipt.json records the executed engine checks. 

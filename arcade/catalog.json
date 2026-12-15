@@ -2,6 +2,12 @@
   "schema": "CITY-ARCADE-1",
   "experiences": [
     {
+      "name": "The Pocket Institute",
+      "group": "Science play",
+      "description": "Six playful browser-native AI experiments: reconstruction, memory, evolution, attention, mathematics and retrospective inference.",
+      "url": "https://nicholaskouns-create.github.io/arcade/pocket-institute/"
+    },
+    {
       "name": "KER",
       "group": "Games",
       "description": "Eight angles and a 125-cell; discover the rank-47 kernel.",

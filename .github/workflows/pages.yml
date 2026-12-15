@@ -8,6 +8,7 @@ on:
       - "e47-identity/**"
       - "matrix-quantum-simulator/**"
       - "matrix-rain/**"
+      - "arcade/**"
       - "website/**"
       - "unified/**"
       - "electroweak/**"
@@ -24,6 +25,7 @@ on:
       - "e47-identity/**"
       - "matrix-quantum-simulator/**"
       - "matrix-rain/**"
+      - "arcade/**"
       - "website/**"
       - "README.md"
       - "certificates/**"
@@ -48,7 +50,7 @@ jobs:
         with:
           node-version: "22"
       - name: Check assets, certificate copies and rendering
-        run: node --test scripts/check_website.cjs matrix-rain/test.cjs
+        run: node --test scripts/check_website.cjs matrix-rain/test.cjs arcade/pocket-institute/test.cjs
 
   publish:
     name: Verify live user-site atlas
@@ -82,10 +84,12 @@ jobs:
         run: |
           set -euo pipefail
           base="https://${GITHUB_REPOSITORY_OWNER}.github.io"
-          for route in "/" "/website/" "/e47-identity/" "/website/electroweak/" "/E47-Electroweak-Identities/" "/matrix-rain/"; do
+          for route in "/" "/website/" "/e47-identity/" "/website/electroweak/" "/E47-Electroweak-Identities/" "/matrix-rain/" "/arcade/" "/arcade/pocket-institute/"; do
             case "$route" in
               "/") marker="The Mathematical City · Nicholas Kouns";;
               "/website/") marker="<title>The Mathematical City</title>";;
+              "/arcade/") marker='data-title="The Pocket Institute"';;
+              "/arcade/pocket-institute/") marker='content="pocket-v1"';;
               "/matrix-rain/") marker='content="e47-lab-v3"';;
               "/e47-identity/") marker="<title>E47 Identity | Mathematical City</title>";;
               "/website/electroweak/"|"/E47-Electroweak-Identities/") marker="<title>E47 Electroweak Identities</title>";;
