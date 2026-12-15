@@ -14,6 +14,7 @@
   }
   let cfg = {...defaults};
   try { const saved=localStorage.getItem(key); if(saved)cfg=normalize(JSON.parse(saved)); } catch {}
+  let dataRain=false,labOpen=false,wasPaused=false;
   let paused = matchMedia('(prefers-reduced-motion: reduce)').matches;
   let w=0,h=0,drops=[],last=0,frameId=0,awake=null,wakePending=false,wakeEpoch=0,interacted=false,quietTimer;
   function save(){try{localStorage.setItem(key,JSON.stringify(cfg));}catch{}}
@@ -28,7 +29,7 @@
   }
   function tick(t) {
     frameId=0;
-    if(paused||document.hidden)return;
+    if(paused||document.hidden||labOpen)return;
     const interval=98-7*cfg.speed;
     if(t-last>=interval) {
       last=t;
@@ -41,16 +42,18 @@
       for(let i=0;i<drops.length;i++){
         const y=drops[i]*cfg.size;
         const head=Math.random();
+        const data=dataRain&&window.MatrixRainData;
         ctx.fillStyle=spectral?(head>.96?'#ffad68':'#99f4cc'):(head>.97?'#dcffdc':'#00ff41');
-        ctx.fillText(chars[Math.floor(Math.random()*chars.length)],i*cfg.size,y);
+        if(data){const j=i%7,p=data.weights[j]||0;ctx.globalAlpha=(cfg.brightness/100)*Math.min(1,.12+Math.sqrt(p));ctx.fillStyle=j===2||j===5?'#ffad68':'#99f4cc';ctx.fillText(String(j),i*cfg.size,y)}else ctx.fillText(chars[Math.floor(Math.random()*chars.length)],i*cfg.size,y);
         drops[i]+=1;
         if(y>h+cfg.size&&(Math.random()>.94||y>h*1.8))drops[i]=-Math.random()*h/cfg.size*.45;
       }
       ctx.globalAlpha=1;
     }
+    if(dataRain&&window.MatrixRainData){const d=window.MatrixRainData;$('labHud').textContent='E47 · spectral weights\nProtected '+(100*d.protected).toFixed(4)+'% · Γ cycles '+d.cycles+'\nColumn glyph J=0…6 · brightness ∝ √weight';}
     frameId=requestAnimationFrame(tick);
   }
-  function schedule(){if(!frameId&&!paused&&!document.hidden){last=0;frameId=requestAnimationFrame(tick)}}
+  function schedule(){if(!frameId&&!paused&&!document.hidden&&!labOpen){last=0;frameId=requestAnimationFrame(tick)}}
   function stopFrames(){if(frameId)cancelAnimationFrame(frameId);frameId=0}
   function updateControls(){
     for(const k of ['theme','glyphs','speed','brightness','size'])$(k).value=String(cfg[k]);
@@ -67,13 +70,13 @@
     if(current&&!current.released){try{await current.release()}catch{}}
   }
   async function requestWake(){
-    if(!cfg.keepAwake||paused||document.hidden||!interacted)return;
+    if(!cfg.keepAwake||paused||document.hidden||labOpen||!interacted)return;
     if(!('wakeLock' in navigator)){status('Wake lock unavailable on this browser; use Auto-Lock Never if desired.');return}
     if(awake&&!awake.released||wakePending)return;
     const epoch=wakeEpoch;wakePending=true;
     try{
       const sentinel=await navigator.wakeLock.request('screen');
-      if(epoch!==wakeEpoch||!cfg.keepAwake||paused||document.hidden){await sentinel.release();return}
+      if(epoch!==wakeEpoch||!cfg.keepAwake||paused||document.hidden||labOpen){await sentinel.release();return}
       awake=sentinel;status('Screen wake lock active.');
       sentinel.addEventListener('release',()=>{if(awake===sentinel){awake=null;status('Wake lock released by system. Tap Start to retry.')}});
     }catch{status('Wake lock denied or unavailable. Check Auto-Lock and Low Power Mode.')}
@@ -106,6 +109,9 @@
   window.addEventListener('pagehide',()=>{stopFrames();releaseWake()});
   document.addEventListener('keydown',e=>{if(e.key==='Escape')showPanel(false);if(e.code==='Space'&&document.activeElement===document.body){e.preventDefault();setPaused(!paused)}});
   if(window.matchMedia('(display-mode: standalone)').matches||navigator.standalone===true)$('installHelp').textContent='Installed web app · open from your Home Screen.';
+  $('ambient').addEventListener('click',()=>{dataRain=false;$('labHud').hidden=true;setPaused(false);showPanel(false)});
+  window.addEventListener('matrix-lab-open',()=>{labOpen=true;wasPaused=paused;stopFrames();releaseWake()});
+  window.addEventListener('matrix-lab-close',e=>{labOpen=false;if(e.detail.rain){dataRain=true;$('labHud').hidden=false;paused=false;showPanel(false)}else{paused=wasPaused;showPanel(true)}updateControls();schedule();wake()});
   updateControls();resize();schedule();quiet();
   if(paused)showPanel(true);
   if('serviceWorker' in navigator){

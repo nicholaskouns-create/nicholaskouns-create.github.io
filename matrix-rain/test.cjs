@@ -3,8 +3,8 @@ const read=p=>fs.readFileSync(path.join(__dirname,p),'utf8');
 test('all install assets exist and scripts parse',()=>{
  const manifest=JSON.parse(read('manifest.webmanifest'));
  assert.equal(manifest.display,'standalone');assert.equal(manifest.scope,'./');
- for(const file of ['index.html','rain.js','sw.js','icon-180.png','icon-192.png','icon-512.png','share-v1.png']) assert.ok(fs.existsSync(path.join(__dirname,file)),file);
- for(const name of ['rain.js','sw.js']) new vm.Script(read(name));
+ for(const file of ['index.html','rain.js','engine.js','lab.js','engine-receipt.json','sw.js','icon-180.png','icon-192.png','icon-512.png','share-v1.png']) assert.ok(fs.existsSync(path.join(__dirname,file)),file);
+ for(const name of ['rain.js','sw.js','engine.js','lab.js']) new vm.Script(read(name));
  const html=read('index.html');assert.match(html,/apple-touch-icon/);assert.match(html,/viewport-fit=cover/);
  for(const [file,w,h] of [['icon-180.png',180,180],['icon-192.png',192,192],['icon-512.png',512,512],['share-v1.png',1200,630]]){
   const png=fs.readFileSync(path.join(__dirname,file));assert.equal(png.readUInt32BE(0),0x89504e47);assert.equal(png.readUInt32BE(16),w);assert.equal(png.readUInt32BE(20),h);
@@ -25,3 +25,5 @@ test('animation boots, draws, resizes and pauses',()=>{
  elements.size.value='24';listeners['size:input']();assert.equal(elements.sizeValue.textContent,'24 px');
  listeners['document:visibilitychange']();assert.ok(frames.size<=1);
 });
+
+test('joint-state entanglement and E47 operator identities',()=>{const E=require('./engine.js')();const p=E.probabilities(E.run(E.preset('bell')));assert.ok(Math.abs(p[0]-.5)<1e-12&&Math.abs(p[3]-.5)<1e-12);assert.ok(Math.abs(E.bloch(E.run(E.preset('bell')),0).purity-.5)<1e-12);const traces=Array(7).fill(0);for(let i=0;i<125;i++)for(let j=0;j<7;j++)traces[j]+=E.sector(E.basis(i),j)[2*i];for(let j=0;j<7;j++)assert.ok(Math.abs(traces[j]-E.dims[j])<1e-9);const f=E.filter(E.mix(.376),20);assert.ok(Math.abs(f.success-(.376+.624*(15/17)**40))<1e-10);for(let x=0;x<8;x++){const v=E.run(E.preset('qft'),E.basis(x));for(let y=0;y<8;y++){const a=2*Math.PI*x*y/8;assert.ok(Math.hypot(v[2*y]-Math.cos(a)/Math.sqrt(8),v[2*y+1]-Math.sin(a)/Math.sqrt(8))<1e-12)}}});

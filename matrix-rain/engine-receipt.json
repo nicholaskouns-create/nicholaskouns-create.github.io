@@ -1,0 +1,28 @@
+{
+  "schema": "matrix-e47-engine-v1",
+  "checks": [
+    "Bell entanglement and mixed reduced state",
+    "GHZ correlations",
+    "QFT all eight input columns",
+    "Concrete Casimir sector traces and projector idempotence",
+    "Postselected spectral filter",
+    "Unitary penalty evolution",
+    "Dephasing populations preserved",
+    "Conditional joint measurement"
+  ],
+  "sectorTraces": [
+    0.9999999999999518,
+    9.000000000000002,
+    24.999999999999808,
+    28.00000000000008,
+    26.99999999999989,
+    22.000000000000004,
+    12.999999999999995
+  ],
+  "maxProjectorIdempotenceColumnNorm": 5.207019821679325e-14,
+  "maxCasimirHermiticityEntry": 0,
+  "maxQftEntryError": 1.415262216750919e-15,
+  "filterSuccess": 0.3801771310123843,
+  "expectedFilterSuccess": 0.38017713101238204,
+  "scope": "Classical JS statevector and numerical spectral calculations; no physical quantum execution"
+}
