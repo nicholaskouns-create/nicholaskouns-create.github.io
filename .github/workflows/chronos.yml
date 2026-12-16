@@ -23,6 +23,13 @@ jobs:
           node-version: '22'
       - run: node chronos/test.mjs
       - run: node chronos/automate.mjs
+      - name: Render missing Spectral Folio assets
+        if: github.event_name != 'schedule'
+        run: |
+          if [ ! -f chronos/sf-chronos-v1.png ]; then
+            python -m pip install Pillow
+            python chronos/render_card.py
+          fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
