@@ -1,0 +1,12 @@
+import Core from "../aetheris/core.js";
+import {NodeClock} from "../quantum-clock/engine/sim.js";
+import * as M from "./core.mjs";
+import {writeFileSync,mkdirSync} from "node:fs";
+const at=new Date(),slot=Math.floor(at.getTime()/21600000),tick=slot%220+1,epoch=Math.floor(slot/220);
+const snapshot=M.snapshot(Core,epoch,tick);
+const repeated=M.snapshot(Core,epoch,tick);
+if(snapshot.digest!==repeated.digest)throw Error("Wave mismatch");
+const clock=M.clockWitness(new NodeClock({eta:0,clock:"matched",omega:Math.PI/4,velocity:[0,0,0]}),tick);
+const g=M.geometry(Core,snapshot.fold,["R","U","F","M","S","E"]);
+const report={schema:"chronos-lab-receipt-v1",observedAt:at.toISOString(),logicalEpoch:epoch,logicalTick:tick,evidence:"E1/E2 numerical simulation",transcript:snapshot.transcript,digest:snapshot.digest,clock,geometry:{rank:g.rank,projectorResidual:g.projectorResidual,intertwiningResidual:g.intertwiningResidual,recoveryResidual:g.recoveryResidual},passed:clock.phaseError<1e-8&&g.rank===47&&g.projectorResidual<1e-9&&g.intertwiningResidual<1e-9&&g.recoveryResidual===0};
+mkdirSync("chronos-output",{recursive:true});writeFileSync("chronos-output/receipt.json",JSON.stringify(report,null,2)+"\n");console.log(JSON.stringify(report,null,2));if(!report.passed)process.exitCode=1;
