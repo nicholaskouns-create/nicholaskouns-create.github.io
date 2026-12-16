@@ -1,0 +1,31 @@
+name: CHRONOS · temporal laboratory receipts
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */6 * * *'
+  push:
+    paths:
+      - 'chronos/**'
+      - '.github/workflows/chronos.yml'
+permissions:
+  contents: read
+concurrency:
+  group: chronos-laboratory
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node chronos/test.mjs
+      - run: node chronos/automate.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: chronos-receipt-${{ github.run_id }}
+          path: chronos-output/
+          if-no-files-found: warn
