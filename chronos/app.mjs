@@ -19,3 +19,5 @@ bind("seal",async()=>{if(!current)throw Error("Capture first");const result=awai
 bind("open",async()=>{$("plain").value="";const result=await M.open(C,$("secret").value,JSON.parse($("packet").value));$("plain").value=result.message;capture(result.snap.transcript.epoch,result.snap.transcript.tick);render(result.moves);put("cryptstatus","Wave replay, AES-GCM authentication and inverse cube recovery succeeded.");},"cryptstatus");
 bind("savepacket",()=>download("chronos-encrypted.json",JSON.parse($("packet").value)),"cryptstatus");
 requestAnimationFrame(()=>{try{capture();}catch(e){put("labstatus","Initialization failed: "+e.message);}});
+
+if('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(e=>console.warn('Offline installation:',e.message));
