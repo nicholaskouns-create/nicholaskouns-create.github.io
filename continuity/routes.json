@@ -1,0 +1,186 @@
+{
+  "schema": "sf-continuity-routes-v1",
+  "date": "2026-12-17",
+  "nodes": {
+    "city": [
+      "Mathematical City",
+      "https://nicholaskouns-create.github.io/"
+    ],
+    "identity": [
+      "Identity",
+      "https://nicholaskouns-create.github.io/Identity/"
+    ],
+    "kar": [
+      "Kartekeya",
+      "https://nicholaskouns-create.github.io/E47-Kartekeya/"
+    ],
+    "foundry": [
+      "Foundry",
+      "https://nicholaskouns-create.github.io/E47-Foundry-Lifetime-Intersection/e47-geometry/"
+    ],
+    "ew": [
+      "Electroweak",
+      "https://nicholaskouns-create.github.io/E47-Electroweak-Identities/standard-model/"
+    ],
+    "bi": [
+      "Lumina-RI",
+      "https://nicholaskouns-create.github.io/bi-a7-semimetal-proofs/research/eliashberg/lumina-ri/"
+    ],
+    "tower": [
+      "Tower",
+      "https://nicholaskouns-create.github.io/tower/"
+    ],
+    "time": [
+      "Time",
+      "https://nicholaskouns-create.github.io/Time/"
+    ],
+    "gen": [
+      "Genesis",
+      "https://nicholaskouns-create.github.io/Genesis/e47-geometry/"
+    ],
+    "radar": [
+      "Radar",
+      "https://nicholaskouns-create.github.io/Radar/doppler/"
+    ],
+    "sensor": [
+      "Spectral Sensorium",
+      "https://nicholaskouns-create.github.io/spectral-sensorium/"
+    ],
+    "auth": [
+      "Auth Kernel",
+      "https://nicholaskouns-create.github.io/auth-kernel/"
+    ],
+    "skills": [
+      "KKP-R Skills",
+      "https://github.com/nicholaskouns-create/kkp-r-skills#continue-the-inquiry"
+    ],
+    "kil": [
+      "Kiliani",
+      "https://nicholaskouns-create.github.io/Kiliani/"
+    ],
+    "baru": [
+      "BĀRÛ",
+      "https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/baru/"
+    ],
+    "ars": [
+      "Ars Sacra",
+      "https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/ars-sacra/"
+    ],
+    "reader": [
+      "Manuscript Reader",
+      "https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/ars-sacra/manuscripts.html"
+    ],
+    "nicaea": [
+      "NICAEA",
+      "https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/ars-sacra/nicaea.html"
+    ],
+    "pent": [
+      "PENTĒKOSTĒ",
+      "https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/ars-sacra/pentekoste.html"
+    ],
+    "vat": [
+      "Vatican Archive",
+      "https://nicholaskouns-create.github.io/Kiliani/vatican.html"
+    ],
+    "engr": [
+      "Kilian engravers",
+      "https://nicholaskouns-create.github.io/Kiliani/engravers.html"
+    ],
+    "qt": [
+      "Quantum Theology",
+      "https://nicholaskouns-create.github.io/Kiliani/quantum-theology.html"
+    ],
+    "circuit": [
+      "Quantum circuit",
+      "https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/qsvt-phi4-circuit/"
+    ],
+    "atlas": [
+      "Formalism Atlas",
+      "https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/formalism-atlas/"
+    ],
+    "collection": [
+      "App Collection",
+      "https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/spectral-folio/"
+    ],
+    "routes": [
+      "Continuity Atlas",
+      "https://nicholaskouns-create.github.io/continuity/"
+    ]
+  },
+  "routes": [
+    [
+      "Mathematics to the Vatican",
+      "Semantic transport, textual witnesses and visual representation.",
+      [
+        "identity",
+        "ars",
+        "reader",
+        "vat",
+        "engr",
+        "identity"
+      ]
+    ],
+    [
+      "Antiquity to computation",
+      "Morphology, predicates, semantic identity and executable operators.",
+      [
+        "baru",
+        "ars",
+        "nicaea",
+        "reader",
+        "ars",
+        "identity",
+        "skills",
+        "baru"
+      ]
+    ],
+    [
+      "Sacred time to physical time",
+      "Calendrical recurrence, quantum phase and spectral structure.",
+      [
+        "pent",
+        "time",
+        "circuit",
+        "tower",
+        "pent"
+      ]
+    ],
+    [
+      "Anatomy to biological observation",
+      "Anatomical representations, biology and independent sensor observations.",
+      [
+        "baru",
+        "engr",
+        "gen",
+        "sensor",
+        "baru"
+      ]
+    ],
+    [
+      "Algebra to physical research",
+      "Independent research in representation theory, electroweak physics and condensed matter.",
+      [
+        "identity",
+        "foundry",
+        "ew",
+        "bi",
+        "identity"
+      ]
+    ],
+    [
+      "Observation to cryptographic continuity",
+      "Observed features, temporal records and authorization.",
+      [
+        "sensor",
+        "radar",
+        "time",
+        "auth",
+        "identity",
+        "ars",
+        "baru",
+        "sensor"
+      ]
+    ]
+  ],
+  "scope": "Intended contextual routes; actual source and deployment status checked separately."
+}
