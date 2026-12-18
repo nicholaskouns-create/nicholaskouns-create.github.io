@@ -79,3 +79,17 @@ audit/                        precision audit of both Matrix implementations
 E47 framework and kernel: Nicholas Shane Kouns. Clock construction, engine and
 instrument: Claude (Anthropic), 19 October 2026. All rights reserved, as the rest of this
 repository; no new license is granted. See [LICENSE](../LICENSE). Quantum clock construction with phase-based elapsed-time readout, validated in mathematics and numerical quantum simulation. Laboratory hardware realization and calibration to physical seconds remain open.
+
+## Concordia housekeeping · 2026-12-18
+
+Linked to the existing five-cycle proof clock (220 logical ticks per completed attempt; not physical seconds). This is a retrospective checklist, not a clock-engine receipt or a new clock run.
+
+- [x] Python finite joint kernel and contraction — 220 iterations, rank 94 of 500.
+- [ ] Lean scalar proof — source prepared, compiler certification pending.
+- [ ] Coq scalar proof — source prepared, compiler certification pending.
+- [x] Quantum-state simulation — 101 samples, maximum collision probability 3.7659226571809463e-29.
+- [ ] Lie algebra stage — commutator derived, independent stage execution pending.
+- [x] Existing web and documentation integration — five commits across two repositories.
+- [ ] Full original source and receipt deposition; live rendering verification.
+
+[Concordia formalism](https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/coherence-runtime/#concordia). Two completed numerical stages correspond to 440 logical ticks by convention; no native clock receipt has been generated. No change to the clock engine or existing certificates.
