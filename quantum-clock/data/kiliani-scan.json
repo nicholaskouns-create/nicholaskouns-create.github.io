@@ -7,6 +7,13 @@
       "query": "\"Bonifatius\" AND \"Kilian\"",
       "total": 0
     },
+    "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+%28%22Franz+Emmerich%22+AND+Kilian%29&fl%5B%5D=identifier&rows=20&page=1&output=json&sort%5B%5D=identifier+asc": {
+      "candidates": [],
+      "day": "2026-12-19",
+      "page": 1,
+      "query": "\"Franz Emmerich\" AND Kilian",
+      "total": 0
+    },
     "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+%28%22Georg+Christoph+Kilian%22%29&fl%5B%5D=identifier&rows=20&page=1&output=json&sort%5B%5D=identifier+asc": {
       "candidates": [
         "00077217bsb",
@@ -35,12 +42,42 @@
       "query": "\"Heckenauer\" AND Augsburg",
       "total": 3
     },
+    "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+%28%22Heggenauer%22+AND+Augsburg%29&fl%5B%5D=identifier&rows=20&page=1&output=json&sort%5B%5D=identifier+asc": {
+      "candidates": [],
+      "day": "2026-12-19",
+      "page": 1,
+      "query": "\"Heggenauer\" AND Augsburg",
+      "total": 0
+    },
     "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+%28%22Johann+Kilian%22+AND+Wappen%29&fl%5B%5D=identifier&rows=20&page=1&output=json&sort%5B%5D=identifier+asc": {
       "candidates": [],
       "day": "2026-12-19",
       "page": 1,
       "query": "\"Johann Kilian\" AND Wappen",
       "total": 0
+    },
+    "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+%28%22Kilian%22+AND+%22H%C3%A4mmerle%22%29&fl%5B%5D=identifier&rows=20&page=1&output=json&sort%5B%5D=identifier+asc": {
+      "candidates": [],
+      "day": "2026-12-19",
+      "page": 1,
+      "query": "\"Kilian\" AND \"Hämmerle\"",
+      "total": 0
+    },
+    "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+%28%22Kilian%22+AND+%22Wappenbrief%22%29&fl%5B%5D=identifier&rows=20&page=1&output=json&sort%5B%5D=identifier+asc": {
+      "candidates": [],
+      "day": "2026-12-19",
+      "page": 1,
+      "query": "\"Kilian\" AND \"Wappenbrief\"",
+      "total": 0
+    },
+    "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+%28%22Killian%22+AND+%22Orange+County%22%29&fl%5B%5D=identifier&rows=20&page=1&output=json&sort%5B%5D=identifier+asc": {
+      "candidates": [
+        "gov.uscourts.flmd.451728"
+      ],
+      "day": "2026-12-19",
+      "page": 1,
+      "query": "\"Killian\" AND \"Orange County\"",
+      "total": 1
     },
     "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+%28%22Passio+Kiliani%22%29&fl%5B%5D=identifier&rows=20&page=1&output=json&sort%5B%5D=identifier+asc": {
       "candidates": [],
@@ -71,6 +108,27 @@
       "page": 1,
       "query": "\"Pennsylvania German Pioneers\"",
       "total": 8
+    },
+    "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+%28%22Vat.lat.8565%22%29&fl%5B%5D=identifier&rows=20&page=1&output=json&sort%5B%5D=identifier+asc": {
+      "candidates": [],
+      "day": "2026-12-19",
+      "page": 1,
+      "query": "\"Vat.lat.8565\"",
+      "total": 0
+    },
+    "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+%28%22Vita+Burchardi%22%29&fl%5B%5D=identifier&rows=20&page=1&output=json&sort%5B%5D=identifier+asc": {
+      "candidates": [],
+      "day": "2026-12-19",
+      "page": 1,
+      "query": "\"Vita Burchardi\"",
+      "total": 0
+    },
+    "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+%28%22Werngau%22+AND+W%C3%BCrzburg%29&fl%5B%5D=identifier&rows=20&page=1&output=json&sort%5B%5D=identifier+asc": {
+      "candidates": [],
+      "day": "2026-12-19",
+      "page": 1,
+      "query": "\"Werngau\" AND Würzburg",
+      "total": 0
     }
   },
   "checks": [
@@ -284,6 +342,64 @@
       "track": 8
     }
   ],
+  "details": {
+    "00077217bsb": {
+      "date": "1760",
+      "day": "2026-12-19",
+      "ocr_listed": true,
+      "title": "Americanische Urquelle derer innerlichen Kriege des bedrängten Teutschlands: nach denen wahrhaftesten Umständen und mit der genauesten Unpartheylichkeit nebst allen zur Erläuterung einschlagenden Nachrichten des Verhältnüsses der Englisch- und Französischen Ha",
+      "url": "https://archive.org/details/00077217bsb"
+    },
+    "11254368bsb": {
+      "date": "1719",
+      "day": "2026-12-19",
+      "ocr_listed": true,
+      "title": "Symbola Diversorum principum ... Oder Wahlsprüche verschiedener Fürsten der Heil. Röm. Kirchen, und des Heil. Röm. Reichs, ...: Anjetzo zuerst aus dem Lateinischen ins Teutsche übersetzt ...",
+      "url": "https://archive.org/details/11254368bsb"
+    },
+    "11429440bsb": {
+      "date": "1760",
+      "day": "2026-12-19",
+      "ocr_listed": true,
+      "title": "Americanische Urquelle derer innerlichen Kriege des bedrängten Teutschlands: nach denen wahrhaftesten Umständen und mit der genauesten Unpartheylichkeit nebst allen zur Erläuterung einschlagenden Nachrichten des Verhältnüsses der Englisch- und Französischen Ha",
+      "url": "https://archive.org/details/11429440bsb"
+    },
+    "eigentlicheabbil00heck": {
+      "date": "1689",
+      "day": "2026-12-19",
+      "ocr_listed": true,
+      "title": "Eigentliche Abbildungen Beeder Römm. Kayserl. wie auch der Röm. Königl. Majestäten und dann sämtlicher Herren Chur-Fuersten dess H. Röm Reichs ... Statt Augsburg im Jahr 1689 und 1690. Theils in eiger hoher person, Theils durch Dero Gevoll. mächtigte hochanseh",
+      "url": "https://archive.org/details/eigentlicheabbil00heck"
+    },
+    "gov.uscourts.flmd.451728": {
+      "date": "",
+      "day": "2026-12-19",
+      "ocr_listed": false,
+      "title": "Killian v. Secretary, Department of Corrections (Orange County)",
+      "url": "https://archive.org/details/gov.uscourts.flmd.451728"
+    },
+    "impcaescarolivsa00kili": {
+      "date": "1755",
+      "day": "2026-12-19",
+      "ocr_listed": true,
+      "title": "Imp. Caes. Caroli V. S.A. decreto et auspicijs inclytae Reip. Augustanae Vincelic. ab anno P.C.N. MDXLVIII praefecti IIviri [duumviri], a Luca Kiliano ciue Augustano chalcographicis formis expressi MDCXXIV",
+      "url": "https://archive.org/details/impcaescarolivsa00kili"
+    },
+    "pennsylvaniagerm0000unse_t6m3": {
+      "date": "2000",
+      "day": "2026-12-19",
+      "ocr_listed": true,
+      "title": "Pennsylvania German roots across the ocean ",
+      "url": "https://archive.org/details/pennsylvaniagerm0000unse_t6m3"
+    },
+    "pennsylvaniagerm0001ralp": {
+      "date": "1992",
+      "day": "2026-12-19",
+      "ocr_listed": true,
+      "title": "Pennsylvania German pioneers: a publication of the original lists of arrivals in the port of Philadelphia from 1727 to 1808",
+      "url": "https://archive.org/details/pennsylvaniagerm0001ralp"
+    }
+  },
   "inputs": [
     "docs/data/variants.json",
     "docs/assets/vatican/high-resolution-index.csv",
@@ -299,7 +415,7 @@
     "cycle": 0,
     "parent_tick": 1,
     "phase_tick": 1,
-    "utc": "2026-12-19T15:01:00.478945+00:00"
+    "utc": "2026-12-19T15:02:53.639159+00:00"
   },
   "revision": "d119ba8a7dfe7484d40a9e27a98c6b738d92ff87",
   "schema": "kiliani.scan.v1"
