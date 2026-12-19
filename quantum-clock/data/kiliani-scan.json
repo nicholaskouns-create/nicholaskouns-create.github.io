@@ -7,6 +7,20 @@
       "query": "\"Bonifatius\" AND \"Kilian\"",
       "total": 0
     },
+    "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+%28%22Die+Urkunden+Arnolfs%22%29&fl%5B%5D=identifier&rows=20&page=1&output=json&sort%5B%5D=identifier+asc": {
+      "candidates": [],
+      "day": "2026-12-19",
+      "page": 1,
+      "query": "\"Die Urkunden Arnolfs\"",
+      "total": 0
+    },
+    "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+%28%22Dragon%22+AND+%22Philadelphia%22+AND+%221749%22%29&fl%5B%5D=identifier&rows=20&page=1&output=json&sort%5B%5D=identifier+asc": {
+      "candidates": [],
+      "day": "2026-12-19",
+      "page": 1,
+      "query": "\"Dragon\" AND \"Philadelphia\" AND \"1749\"",
+      "total": 0
+    },
     "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+%28%22Franz+Emmerich%22+AND+Kilian%29&fl%5B%5D=identifier&rows=20&page=1&output=json&sort%5B%5D=identifier+asc": {
       "candidates": [],
       "day": "2026-12-19",
@@ -56,11 +70,25 @@
       "query": "\"Johann Kilian\" AND Wappen",
       "total": 0
     },
+    "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+%28%22Kilian%22+AND+%22Augsburger+Kupferstecher%22%29&fl%5B%5D=identifier&rows=20&page=1&output=json&sort%5B%5D=identifier+asc": {
+      "candidates": [],
+      "day": "2026-12-19",
+      "page": 1,
+      "query": "\"Kilian\" AND \"Augsburger Kupferstecher\"",
+      "total": 0
+    },
     "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+%28%22Kilian%22+AND+%22H%C3%A4mmerle%22%29&fl%5B%5D=identifier&rows=20&page=1&output=json&sort%5B%5D=identifier+asc": {
       "candidates": [],
       "day": "2026-12-19",
       "page": 1,
       "query": "\"Kilian\" AND \"Hämmerle\"",
+      "total": 0
+    },
+    "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+%28%22Kilian%22+AND+%22Reichsadelsakten%22%29&fl%5B%5D=identifier&rows=20&page=1&output=json&sort%5B%5D=identifier+asc": {
+      "candidates": [],
+      "day": "2026-12-19",
+      "page": 1,
+      "query": "\"Kilian\" AND \"Reichsadelsakten\"",
       "total": 0
     },
     "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+%28%22Kilian%22+AND+%22Wappenbrief%22%29&fl%5B%5D=identifier&rows=20&page=1&output=json&sort%5B%5D=identifier+asc": {
@@ -93,6 +121,19 @@
       "query": "\"Passio maior\" AND Kilian",
       "total": 0
     },
+    "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+%28%22Passiones+vitaeque+sanctorum%22%29&fl%5B%5D=identifier&rows=20&page=1&output=json&sort%5B%5D=identifier+asc": {
+      "candidates": [
+        "passionesvitaequesanctorum1",
+        "passionesvitaequesanctorum2",
+        "passionesvitaequesanctorum3",
+        "passionesvitaequesanctorum4",
+        "passionesvitaequesanctorum5"
+      ],
+      "day": "2026-12-19",
+      "page": 1,
+      "query": "\"Passiones vitaeque sanctorum\"",
+      "total": 5
+    },
     "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+%28%22Pennsylvania+German+Pioneers%22%29&fl%5B%5D=identifier&rows=20&page=1&output=json&sort%5B%5D=identifier+asc": {
       "candidates": [
         "pennsylvaniagerm0000unse_t6m3",
@@ -109,6 +150,20 @@
       "query": "\"Pennsylvania German Pioneers\"",
       "total": 8
     },
+    "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+%28%22Pflegschaftsb%C3%BCcher%22+AND+Augsburg%29&fl%5B%5D=identifier&rows=20&page=1&output=json&sort%5B%5D=identifier+asc": {
+      "candidates": [],
+      "day": "2026-12-19",
+      "page": 1,
+      "query": "\"Pflegschaftsbücher\" AND Augsburg",
+      "total": 0
+    },
+    "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+%28%22Sanctorum+certamina%22+AND+Kiliani%29&fl%5B%5D=identifier&rows=20&page=1&output=json&sort%5B%5D=identifier+asc": {
+      "candidates": [],
+      "day": "2026-12-19",
+      "page": 1,
+      "query": "\"Sanctorum certamina\" AND Kiliani",
+      "total": 0
+    },
     "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+%28%22Vat.lat.8565%22%29&fl%5B%5D=identifier&rows=20&page=1&output=json&sort%5B%5D=identifier+asc": {
       "candidates": [],
       "day": "2026-12-19",
@@ -122,6 +177,17 @@
       "page": 1,
       "query": "\"Vita Burchardi\"",
       "total": 0
+    },
+    "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+%28%22W%C3%BCrzburg%22+AND+%22Burchard%22%29&fl%5B%5D=identifier&rows=20&page=1&output=json&sort%5B%5D=identifier+asc": {
+      "candidates": [
+        "HistoryOfSaintNorbert",
+        "IA41543527_0160",
+        "orthodoxy-in-the-german-lands-by-matthew-hartley-2023"
+      ],
+      "day": "2026-12-19",
+      "page": 1,
+      "query": "\"Würzburg\" AND \"Burchard\"",
+      "total": 3
     },
     "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+%28%22Werngau%22+AND+W%C3%BCrzburg%29&fl%5B%5D=identifier&rows=20&page=1&output=json&sort%5B%5D=identifier+asc": {
       "candidates": [],
@@ -364,6 +430,17 @@
       "title": "Americanische Urquelle derer innerlichen Kriege des bedrängten Teutschlands: nach denen wahrhaftesten Umständen und mit der genauesten Unpartheylichkeit nebst allen zur Erläuterung einschlagenden Nachrichten des Verhältnüsses der Englisch- und Französischen Ha",
       "url": "https://archive.org/details/11429440bsb"
     },
+    "HistoryOfSaintNorbert": {
+      "day": "2026-12-19",
+      "unavailable": true
+    },
+    "IA41543527_0160": {
+      "date": "1937",
+      "day": "2026-12-19",
+      "ocr_listed": true,
+      "title": "Indikanreaktion beim gesunden und kranken Säugling.",
+      "url": "https://archive.org/details/IA41543527_0160"
+    },
     "eigentlicheabbil00heck": {
       "date": "1689",
       "day": "2026-12-19",
@@ -384,6 +461,39 @@
       "ocr_listed": true,
       "title": "Imp. Caes. Caroli V. S.A. decreto et auspicijs inclytae Reip. Augustanae Vincelic. ab anno P.C.N. MDXLVIII praefecti IIviri [duumviri], a Luca Kiliano ciue Augustano chalcographicis formis expressi MDCXXIV",
       "url": "https://archive.org/details/impcaescarolivsa00kili"
+    },
+    "orthodoxy-in-the-german-lands-by-matthew-hartley-2023": {
+      "date": "",
+      "day": "2026-12-19",
+      "ocr_listed": true,
+      "title": "Orthodoxy in the German Lands by Matthew Hartley (2023)",
+      "url": "https://archive.org/details/orthodoxy-in-the-german-lands-by-matthew-hartley-2023"
+    },
+    "passionesvitaequesanctorum1": {
+      "date": "1896",
+      "day": "2026-12-19",
+      "ocr_listed": true,
+      "title": "Passiones vitaeque sanctorum aevi merovingici et antiquiorum aliquot. Edidit Bruno Krusch",
+      "url": "https://archive.org/details/passionesvitaequesanctorum1"
+    },
+    "passionesvitaequesanctorum2": {
+      "day": "2026-12-19",
+      "unavailable": true
+    },
+    "passionesvitaequesanctorum3": {
+      "day": "2026-12-19",
+      "unavailable": true
+    },
+    "passionesvitaequesanctorum4": {
+      "day": "2026-12-19",
+      "unavailable": true
+    },
+    "passionesvitaequesanctorum5": {
+      "date": "1920",
+      "day": "2026-12-19",
+      "ocr_listed": true,
+      "title": "Passiones vitaeque sanctorum aevi merovingici cum supplemento et appendice. Ediderunt B. Krusch et W. Levison",
+      "url": "https://archive.org/details/passionesvitaequesanctorum5"
     },
     "pennsylvaniagerm0000unse_t6m3": {
       "date": "2000",
@@ -415,8 +525,8 @@
     "cycle": 0,
     "parent_tick": 1,
     "phase_tick": 1,
-    "utc": "2026-12-19T15:02:53.639159+00:00"
+    "utc": "2026-12-19T19:04:07.631494+00:00"
   },
-  "revision": "d119ba8a7dfe7484d40a9e27a98c6b738d92ff87",
+  "revision": "26b547e0350a98ecdb98ca843dac2119dbc35c1e",
   "schema": "kiliani.scan.v1"
 }
