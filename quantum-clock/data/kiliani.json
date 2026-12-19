@@ -6,17 +6,17 @@
   "receipt": {
     "schema": "city.temporal-event.v1",
     "instrument": "kiliani",
-    "run_id": "25b207de-d380-4dfb-bfed-07531cd8d84e",
-    "event": "initialized",
+    "run_id": "1ca6bde4-3a72-4cb1-846b-fb778dcfce66",
+    "event": "research-pass",
     "sequence": 1,
-    "utc": "2026-12-19T14:41:47.202Z",
-    "started_utc": "2026-12-19T14:41:47.202Z",
-    "elapsed_ns": 7592,
-    "clock_source": "Node performance.now",
+    "utc": "2026-12-19T14:46:44.260Z",
+    "started_utc": "2026-12-19T14:44:38.553Z",
+    "elapsed_ns": null,
+    "clock_source": "UTC system clock (date and Node Date)",
     "uncertainty_ns": null,
-    "logical_ticks": 0,
+    "logical_ticks": 1,
     "cycle": 0,
-    "phase_tick": 0,
+    "phase_tick": 1,
     "simulated_proper_time": null,
     "quantum_phase_rad": null,
     "status": "open"
@@ -25,66 +25,96 @@
     {
       "id": 1,
       "name": "Passio minor dating",
-      "next": "Compare chapter 15 in Emmerich pp. 9–10 and Levison p. 728 with dated manuscript layers.",
+      "next": "Inspect Levison pp. 713 and 728 images, then Vienna 552 f.112r for the correction layer and Pippin ending.",
       "status": "open",
-      "attempts": 0,
-      "sources": []
+      "attempts": 1,
+      "sources": [
+        "https://geschichtsquellen.de/werk/5445?s=de",
+        "https://www.mgh-bibliothek.de/dokumente/z/zsn2a033235.pdf#page=28"
+      ],
+      "finding": "Chapter 15: MGH-hosted study notes 154–155 quotes sublevati and refers the late dating argument to Levison p. 713. Repertory 5445 also records 788 as a proposal and dates Vienna 552 to mid-9th century. Copy date and composition date remain separate. Archive.org p.728 image not recovered."
     },
     {
       "id": 2,
       "name": "Boniface mediation",
-      "next": "Check disclosure versus raising, omissions and shared exemplars in the Worms, Vienna, St Gallen, Munich and Admont witnesses.",
+      "next": "Check Vienna 430 f.111r and Munich Clm 332 f.70r for retention of mediation where the Burchard clause drops.",
       "status": "open",
-      "attempts": 0,
-      "sources": []
+      "attempts": 1,
+      "sources": [
+        "https://www.mgh-bibliothek.de/dokumente/z/zsn2a033235.pdf#page=28",
+        "https://github.com/nicholaskouns-create/Kiliani/blob/main/texts/passio-minor/collation/boniface-discovery-and-raising.md"
+      ],
+      "finding": "Note 154 quotes mediante Bonifatio archiepiscopo with Burchard and sublevati. Secondary quotation corroborates the printed reading, not a new manuscript witness. The Worms disclosure remains a separate action."
     },
     {
       "id": 3,
       "name": "Passio maior",
-      "next": "Transcribe Vat. lat. 8565 pp. 366–375 from images, beginning at p. 366. Mark the transition to Vita Burchardi.",
+      "next": "Resolve the elevated writing and abbreviation from the native scan and continue at Quo fit on p.366.",
       "status": "open",
-      "attempts": 0,
-      "sources": []
+      "attempts": 1,
+      "sources": [
+        "https://digi.vatlib.it/view/MSS_Vat.lat.8565/0373",
+        "https://github.com/nicholaskouns-create/Kiliani/blob/main/docs/assets/vatican/IMG_7160.jpeg"
+      ],
+      "finding": "Vat.lat.8565 p.366 scan 0373, direct inspection of IMG_7160.jpeg. Provisional normalized opening, / marks line breaks: [S]anctorum certamina [small elevated writing unclear] / quotiens ad memoriam / redeunt totiens ment[em?] / ardore compunctionis / tangunt. Rubric names martyrs separately."
     },
     {
       "id": 4,
       "name": "Kilian workshop",
-      "next": "Locate Georg Christoph Kilian’s family chronicle in Augsburg, verify shelfmark and inspect entries.",
+      "next": "Trace Babin’s footnote and Hämmerle 1922 for a manuscript identifier and distinguish biography from compilation.",
       "status": "open",
-      "attempts": 0,
-      "sources": []
+      "attempts": 1,
+      "sources": [
+        "https://www.sustb-augsburg.de/ueber-uns/bibliotheksportraet/geschichte/",
+        "https://ubt.opus.hbz-nrw.de/files/1243/Babin_Das_deutsche_Selbstbildnis_im_%2B17.Jahrhundert_28.09.2019.pdf#page=160"
+      ],
+      "finding": "Augsburg library history confirms Georg Christoph’s bequest of family engravings. Babin p.160 points to an ancestral biography. Neither establishes a shelfmark for the whole chronicle."
     },
     {
       "id": 5,
       "name": "Heckenauer household",
-      "next": "Locate the 1705 estate, inheritance or guardianship records and distinguish namesakes.",
+      "next": "Check volume coverage for 1705–06 and index Heggenauer, Heckenauer and Heckhenauer in probate and guardianship series.",
       "status": "open",
-      "attempts": 0,
-      "sources": []
+      "attempts": 1,
+      "sources": [
+        "https://www.augsburg.de/fileadmin/user_upload/kultur/stadtarchiv/benutzung_satzung/pdf/201908_Familienforschung_Flyer.pdf#page=2",
+        "https://www.familysearch.org/de/search/catalog/koha:171813"
+      ],
+      "finding": "City archive guide lists Pflegschaftsbücher 1435–1780 with gaps. No individual estate entry verified. FamilySearch 171813 direct retrieval unavailable."
     },
     {
       "id": 6,
       "name": "Armorial succession",
-      "next": "Locate the original grant, identify beneficiaries and compare parish, marriage and succession documents across generations.",
+      "next": "Obtain 221.19 document image or detailed record, identify recipient location and succession language.",
       "status": "open",
-      "attempts": 0,
-      "sources": []
+      "attempts": 1,
+      "sources": [
+        "https://www.archivinformationssystem.at/archivplansuche.aspx?ID=2475256"
+      ],
+      "finding": "Austrian catalogue separates 221.19 Johann Kilian, undated Wappenbrief mit dem Lehenartikel, from 221.20 Veit Kilian dated 1548-05-16. Date distinction settled. Grant text and transmission open."
     },
     {
       "id": 7,
       "name": "Migration",
-      "next": "Compare Dragon 1749 lists, oath and passenger records with Pennsylvania and North Carolina records, including Wilmington.",
+      "next": "Check printed list 137 C pp.465–467 against the oath facsimile and Pennsylvania baptismal witnesses, then trace Orange County.",
       "status": "open",
-      "attempts": 0,
-      "sources": []
+      "attempts": 1,
+      "sources": [
+        "https://books.google.com/books/about/Pennsylvania_German_Pioneers.html?id=yjV5AAAAMAAJ"
+      ],
+      "finding": "Printed contents distinguish Dragon entries on 26 September 1749 p.465 and 17 October p.481. The latter must not be merged with the September list. Signature not verified this pass."
     },
     {
       "id": 8,
       "name": "Fiscal continuity",
-      "next": "Trace Gollahgevui and Uueringeuui beyond the 889 and 923 fiscal lists through later charters and spelling variants.",
+      "next": "Check later Würzburg confirmations using both modern district names and compare D_Arn 069 to the 923 text.",
       "status": "open",
-      "attempts": 0,
-      "sources": []
+      "attempts": 1,
+      "sources": [
+        "https://francia.ahlfeldt.se/page/documents/433",
+        "https://nicholaskouns-create.github.io/Kiliani/assets/patrimonium/rights-transmission.json"
+      ],
+      "finding": "Regnum Francorum D_Arn 069 indexes Gollahgevui as Gollachgau and Uueringeuui as Werngau. These are search forms, not evidence of later disposition. Kiliani concordance records both as omitted."
     }
   ]
 }
