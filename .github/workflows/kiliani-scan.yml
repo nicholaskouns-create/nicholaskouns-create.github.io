@@ -34,7 +34,7 @@ jobs:
             /family/orthogonal-evidence.md
             /docs/assets/family/armorial/manifest.json
             /family/maternal-killion-line.md
-      - name: Compare eight tracks and refresh one public catalogue query
+      - name: Compare eight tracks and follow public catalogue leads
         run: |
           python3 quantum-clock/engine/kiliani.py archive "$(git -C archive rev-parse HEAD)" quantum-clock/data/kiliani.json quantum-clock/data/kiliani-scan.json --discover
           git add quantum-clock/data/kiliani-scan.json

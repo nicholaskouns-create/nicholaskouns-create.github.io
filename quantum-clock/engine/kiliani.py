@@ -62,6 +62,7 @@ if __name__=='__main__':
         except Exception as e:return dict(track=i+1,error=type(e).__name__)
     with ThreadPoolExecutor(8) as pool: results=list(pool.map(safe,range(8)))
     cache=dict(old.get('catalogue',{}))
+    details=dict(old.get('details',{}))
     if '--discover' in sys.argv:
         now=datetime.datetime.now(datetime.timezone.utc)
         # Page one first, then follow real result counts. Refresh each page once per UTC day.
@@ -79,7 +80,25 @@ if __name__=='__main__':
                     print('::warning::Catalogue unavailable. Prior results retained.')
                     break
                 time.sleep(1.2)
-    report=dict(schema='kiliani.scan.v1',revision=rev,inputs=paths,checks=results,catalogue=cache)
+        # Bounded second hop. Keep only public bibliographic metadata and OCR availability.
+        candidates=sorted({x for entry in cache.values() for x in entry['candidates']})
+        pending=sorted(candidates,key=lambda x:details.get(x,{}).get('day',''))
+        for identifier in [x for x in pending if x not in details or (now.date()-datetime.date.fromisoformat(details[x]['day'])).days>=30][:8]:
+            if not re.fullmatch('[a-zA-Z0-9][a-zA-Z0-9_.-]*',identifier):continue
+            try:
+                url='https://archive.org/metadata/'+identifier
+                req=urllib.request.Request(url,headers={'User-Agent':'Kiliani-public-bibliography/1.0'})
+                with urllib.request.urlopen(req,timeout=8) as r:data=json.loads(r.read(4000000))
+                m=data['metadata']
+                if m['identifier']!=identifier:continue
+                details[identifier]=dict(day=now.date().isoformat(),title=str(m.get('title',''))[:260],date=str(m.get('date',''))[:40],url='https://archive.org/details/'+identifier,ocr_listed=any(str(f.get('name','')).endswith('_djvu.txt') for f in data.get('files',[])))
+                print('Metadata indexed',identifier)
+            except Exception as e:
+                print('Metadata unavailable',identifier,type(e).__name__)
+                if getattr(e,'code',None) in [429,503]:break
+                details[identifier]=dict(day=now.date().isoformat(),unavailable=True)
+            time.sleep(1.2)
+    report=dict(details=details,schema='kiliani.scan.v1',revision=rev,inputs=paths,checks=results,catalogue=cache)
     if json.dumps(report,sort_keys=True)!=json.dumps({k:v for k,v in old.items() if k!='observation'},sort_keys=True):
         report['observation']=dict(utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),parent_tick=tick,cycle=tick//220,phase_tick=tick%220,clock='UTC / Kiliani logical parent')
         out.write_text(json.dumps(report,ensure_ascii=False,indent=2,sort_keys=True)+'\n')
