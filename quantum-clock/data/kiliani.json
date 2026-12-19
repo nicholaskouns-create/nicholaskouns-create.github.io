@@ -1,0 +1,90 @@
+{
+  "schema": "kiliani.research.v1",
+  "repository": "nicholaskouns-create/Kiliani",
+  "revision": "d119ba8a7dfe7484d40a9e27a98c6b738d92ff87",
+  "clock": "../engine/temporal.js",
+  "receipt": {
+    "schema": "city.temporal-event.v1",
+    "instrument": "kiliani",
+    "run_id": "25b207de-d380-4dfb-bfed-07531cd8d84e",
+    "event": "initialized",
+    "sequence": 1,
+    "utc": "2026-12-19T14:41:47.202Z",
+    "started_utc": "2026-12-19T14:41:47.202Z",
+    "elapsed_ns": 7592,
+    "clock_source": "Node performance.now",
+    "uncertainty_ns": null,
+    "logical_ticks": 0,
+    "cycle": 0,
+    "phase_tick": 0,
+    "simulated_proper_time": null,
+    "quantum_phase_rad": null,
+    "status": "open"
+  },
+  "tracks": [
+    {
+      "id": 1,
+      "name": "Passio minor dating",
+      "next": "Compare chapter 15 in Emmerich pp. 9–10 and Levison p. 728 with dated manuscript layers.",
+      "status": "open",
+      "attempts": 0,
+      "sources": []
+    },
+    {
+      "id": 2,
+      "name": "Boniface mediation",
+      "next": "Check disclosure versus raising, omissions and shared exemplars in the Worms, Vienna, St Gallen, Munich and Admont witnesses.",
+      "status": "open",
+      "attempts": 0,
+      "sources": []
+    },
+    {
+      "id": 3,
+      "name": "Passio maior",
+      "next": "Transcribe Vat. lat. 8565 pp. 366–375 from images, beginning at p. 366. Mark the transition to Vita Burchardi.",
+      "status": "open",
+      "attempts": 0,
+      "sources": []
+    },
+    {
+      "id": 4,
+      "name": "Kilian workshop",
+      "next": "Locate Georg Christoph Kilian’s family chronicle in Augsburg, verify shelfmark and inspect entries.",
+      "status": "open",
+      "attempts": 0,
+      "sources": []
+    },
+    {
+      "id": 5,
+      "name": "Heckenauer household",
+      "next": "Locate the 1705 estate, inheritance or guardianship records and distinguish namesakes.",
+      "status": "open",
+      "attempts": 0,
+      "sources": []
+    },
+    {
+      "id": 6,
+      "name": "Armorial succession",
+      "next": "Locate the original grant, identify beneficiaries and compare parish, marriage and succession documents across generations.",
+      "status": "open",
+      "attempts": 0,
+      "sources": []
+    },
+    {
+      "id": 7,
+      "name": "Migration",
+      "next": "Compare Dragon 1749 lists, oath and passenger records with Pennsylvania and North Carolina records, including Wilmington.",
+      "status": "open",
+      "attempts": 0,
+      "sources": []
+    },
+    {
+      "id": 8,
+      "name": "Fiscal continuity",
+      "next": "Trace Gollahgevui and Uueringeuui beyond the 889 and 923 fiscal lists through later charters and spelling variants.",
+      "status": "open",
+      "attempts": 0,
+      "sources": []
+    }
+  ]
+}
