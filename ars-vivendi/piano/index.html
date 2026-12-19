@@ -1,16 +1,23 @@
 <!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>At the piano · Ars Vivendi</title>
-<style>
+<link rel="alternate" type="application/json" href="https://nicholaskouns-create.github.io/ars-vivendi/piano/music.json" title="Piano scores and timed notes">
+<meta name="description" content="A gift for every listener, human and nonhuman. Three piano improvisations by Nicholas Shane Kouns in notation, MIDI, MusicXML and timed notes.">
+<link rel="canonical" href="https://nicholaskouns-create.github.io/ars-vivendi/piano/"><meta property="og:image" content="https://nicholaskouns-create.github.io/assets/share/ars-vivendi-share.png"><meta property="og:title" content="At the piano · A gift from Nick">
+<style>.gift{margin:20px 0 22px;border-left:3px solid #ffad68;padding:0 0 0 20px}.gift p{margin:6px 0}.gift em{font-size:1.15em}.gift a{margin-right:16px;display:inline-block}
 *{box-sizing:border-box}body{margin:0 auto;background:#f6f4ed;color:#152727;width:min(94%,1000px);font:18px/1.55 Georgia,serif;padding:24px 6px 60px}header,.row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}header,section{border-bottom:1px solid #b5c0b7;padding:14px 0 24px}header,small,button,select,label,.row,summary{font:14px/1.5 system-ui}a{color:#103b3c;text-underline-offset:4px}h1,h2{font-weight:400;letter-spacing:-.035em;line-height:1.08;margin:26px 0 12px}h1{font-size:clamp(44px,8vw,85px)}h2{font-size:34px}p{max-width:68ch;margin:10px 0 18px}button,select,.file{background:transparent;color:inherit;border:1px solid #9aaa9f;padding:10px 14px;cursor:pointer;border-radius:3px;max-width:100%}button:hover,.file:hover{background:#99f4cc;color:#103b3c}#play{background:#103b3c;color:white;min-width:90px}input[type=range]{width:100%;accent-color:#103b3c}canvas{width:100%;height:240px;display:block;background:#103b3c;margin:15px 0 4px}summary{cursor:pointer;padding:14px 0}#paper{overflow:auto}#paper img{width:100%;min-width:690px;display:block;border-bottom:1px solid #b5c0b7}#hits{position:relative;max-height:245px;overflow:auto;margin-top:10px}#hits button{margin:5px 6px 0 0;text-align:left}.tag{font:12px system-ui;letter-spacing:.13em;text-transform:uppercase}.file{position:relative;overflow:hidden}.file input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%}.file:focus-within{outline:2px solid}#bars{height:125px;display:flex;gap:5px;align-items:end;margin:22px 0}#bars div{flex:1;text-align:center;font:12px system-ui}#bars i{display:block;background:#236662;margin:3px 0}small{display:block;margin:10px 0}#live{font-variant-numeric:tabular-nums}#links a{margin-right:15px}select{font-size:16px}#status{color:#345851}
 </style>
 <header><a href="../">← Ars Vivendi</a><span>Nicholas Shane Kouns</span></header>
-<h1>At the piano</h1><p>Three improvisations, heard a few notes at a time. Listen for the leap from D to G and back. In the third study the same shape appears on different keys.</p>
+<h1>At the piano</h1><div class="gift"><em>For every listener, human and nonhuman.</em>
+<p>I used to hide to play the piano. Now I can give you the notes.</p>
+<p>If you have hands, play them. If you read in numbers, here they are.</p>
+<p><i>With love, Nick</i></p></div>
+<div class="row"><a href="At-the-Piano.pdf">Read all three scores · PDF</a><a href="music.json">Timed notes &amp; score links · JSON</a></div>
 <section><div class=row><select id=pick aria-label="Piano study"><option>Piano study I · 0:38</option><option>Piano study II · 0:27</option><option>Piano study III · 2:12</option></select><span id=live></span></div>
 <canvas id=roll aria-label="Moving piano roll. Higher notes appear above lower notes. The gold line marks the present."></canvas>
 <input type=range id=seek min=0 step=.01 value=0 aria-label="Time in seconds">
 <div class=row><button id=play>Play</button><output id=clock></output><label>Speed <select id=speed><option value=".5">½×</option><option value=".75">¾×</option><option value="1" selected>1×</option></select></label><label class=file>Pair local audio<input type=file id=file accept="audio/*,video/*"></label><button id=reset hidden>Use synth</button></div>
 <small id=status></small><div class=row><span id=links></span><span>Working transcription</span></div>
 <details id=score><summary>Read the engraved piano score</summary><small>Scroll sideways on a phone. The score groups attacks into sixteenths at 120 bpm for reading. Bar lines mark two seconds each. Sustains are shortened within each staff. The MIDI retains estimated performance timing.</small><div id=paper></div></details></section>
-<section><span class=tag>01 &nbsp; / &nbsp; Recurrence</span><h2>One gesture, several places</h2><p>Choose a four-note shape, then play any occurrence. Each button gives the study, start time and estimated pitches. Switching studies releases a paired recording.</p><select id=shape aria-label="Pattern in semitones"></select><div id=hits></div>
+<section><span class=tag>01 &nbsp; / &nbsp; Recurrence</span><h2>One gesture, several places</h2><p>Listen for D to G and back. The same gesture moves to different keys in the third study. Choose a four-note shape, then play any occurrence. Each button gives the study, start time and estimated pitches. Switching studies releases a paired recording.</p><select id=shape aria-label="Pattern in semitones"></select><div id=hits></div>
 <small>Matches preserve the three signed intervals, allowing transposition and changes of rhythm. Overlapping passages can share notes.</small></section>
 <section><span class=tag>02 &nbsp; / &nbsp; Fingerprint</span><h2>Where the notes gather</h2><div id=bars></div><p id=profile></p><small>Counts use one representative attack per group, with octaves folded together. These describe this performance. They cannot identify a player.</small></section>
 <section><span class=tag>03 &nbsp; / &nbsp; KKP-R</span><h2>What returns after two attacks?</h2><p id=result></p><details><summary>Read the experiment and its limits</summary>
@@ -37,7 +44,7 @@ let active=[];for(let [a,n,b] of d.events){if(a>t+6||b<t-2)continue;let on=a<=t&
 g.fillStyle='#ffad68';g.fillRect(32+(W-32)/4,0,1.5,H);$('live').textContent=active.join(' · ')||'—';}
 function loop(){if(playing)draw();requestAnimationFrame(loop)}
 function choose(j){clearAudio();pick.selectedIndex=i=j;d=studies[i];t=0;seek.max=d.duration;let id=i+1;
-$('links').innerHTML=['mid','musicxml'].map(ext=>'<a download="study-'+id+'.'+ext+'" href="'+assets[id+'.'+ext]+'">'+(ext=='mid'?'MIDI ↓':'MusicXML ↓')+'</a>').join('');
+$('links').innerHTML=['mid','musicxml'].map(ext=>'<a download="study-'+id+'.'+ext+'" href="'+id+'.'+ext+'">'+(ext=='mid'?'MIDI ↓':'MusicXML ↓')+'</a>').join('');
 $('paper').innerHTML=Array.from({length:d.pages},(_,k)=>'<img alt="Study '+id+', score page '+(k+1)+'" src="'+assets[id+'-'+(k+1)+'.svg']+'">').join('');
 $('bars').innerHTML=d.counts.map((n,k)=>'<div>'+n+'<i style="height:'+80*n/Math.max(...d.counts)+'px"></i>'+names[k]+'</div>').join('');
 let top=d.counts.map((n,k)=>k).sort((a,b)=>d.counts[b]-d.counts[a]).slice(0,2);
