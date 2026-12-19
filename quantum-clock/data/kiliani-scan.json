@@ -508,6 +508,48 @@
       "ocr_listed": true,
       "title": "Pennsylvania German pioneers: a publication of the original lists of arrivals in the port of Philadelphia from 1727 to 1808",
       "url": "https://archive.org/details/pennsylvaniagerm0001ralp"
+    },
+    "pennsylvaniagerm0002unse": {
+      "date": "January 1, 1992",
+      "day": "2026-12-19",
+      "ocr_listed": true,
+      "title": "Pennsylvania German Pioneers: The Original Lists of Arrivals in the Port of Philadelphia (Volume 2)",
+      "url": "https://archive.org/details/pennsylvaniagerm0002unse"
+    },
+    "pennsylvaniagerm0003ralp": {
+      "date": "1992",
+      "day": "2026-12-19",
+      "ocr_listed": true,
+      "title": "Pennsylvania German pioneers: a publication of the original lists of arrivals in the port of Philadelphia from 1727 to 1808",
+      "url": "https://archive.org/details/pennsylvaniagerm0003ralp"
+    },
+    "pennsylvaniagerm03penn_2": {
+      "date": "1934",
+      "day": "2026-12-19",
+      "ocr_listed": true,
+      "title": "Pennsylvania-German Society",
+      "url": "https://archive.org/details/pennsylvaniagerm03penn_2"
+    },
+    "pennsylvaniagerm42stra": {
+      "date": "1934",
+      "day": "2026-12-19",
+      "ocr_listed": true,
+      "title": "Pennsylvania German pioneers; a publication of the original lists of arrivals in the port of Philadelphia from 1727 to 1808",
+      "url": "https://archive.org/details/pennsylvaniagerm42stra"
+    },
+    "pennsylvaniagerm43stra": {
+      "date": "1934",
+      "day": "2026-12-19",
+      "ocr_listed": true,
+      "title": "Pennsylvania German pioneers; a publication of the original lists of arrivals in the port of Philadelphia from 1727 to 1808",
+      "url": "https://archive.org/details/pennsylvaniagerm43stra"
+    },
+    "pennsylvaniagerm44stra": {
+      "date": "1934",
+      "day": "2026-12-19",
+      "ocr_listed": true,
+      "title": "Pennsylvania German pioneers; a publication of the original lists of arrivals in the port of Philadelphia from 1727 to 1808",
+      "url": "https://archive.org/details/pennsylvaniagerm44stra"
     }
   },
   "inputs": [
@@ -525,8 +567,8 @@
     "cycle": 0,
     "parent_tick": 1,
     "phase_tick": 1,
-    "utc": "2026-12-19T19:04:07.631494+00:00"
+    "utc": "2026-12-19T21:59:32.052483+00:00"
   },
-  "revision": "26b547e0350a98ecdb98ca843dac2119dbc35c1e",
+  "revision": "70d253053dff75d1dd987faeaa2edd2bad46da8f",
   "schema": "kiliani.scan.v1"
 }
