@@ -39,13 +39,13 @@ def check(i):
     rows=obj(3)['concordance']
     return dict(total=len(rows),classes=Counter(r['classification'] for r in rows),omitted=[r['name_889'] for r in rows if r['classification'].startswith('omitted')])
 def discover(i,roundno,cache):
-    q=queries[i][roundno%len(queries[i])]
-    url='https://archive.org/advancedsearch.php?'+urllib.parse.urlencode({'q':'mediatype:texts AND ('+q+')','fl[]':'identifier','rows':20,'page':1+(roundno//3)%5,'output':'json','sort[]':'identifier asc'})
+    q,page=roundno
+    url='https://archive.org/advancedsearch.php?'+urllib.parse.urlencode({'q':'mediatype:texts AND ('+q+')','fl[]':'identifier','rows':20,'page':page,'output':'json','sort[]':'identifier asc'})
     try:
         with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'Kiliani-public-bibliography/1.0'}),timeout=12) as r:
             data=json.loads(r.read(500000))['response']
         ids=[d['identifier'] for d in data['docs'] if re.fullmatch('[a-zA-Z0-9_.-]+',d.get('identifier',''))]
-        cache[url]=dict(query=q,total=data['numFound'],candidates=sorted(set(ids)))
+        cache[url]=dict(query=q,page=page,total=data['numFound'],candidates=sorted(set(ids)),day=datetime.datetime.now(datetime.timezone.utc).date().isoformat())
         print('Catalogue candidates only',i+1,len(ids))
     except Exception as e:
         print('Catalogue unavailable',i+1,type(e).__name__,getattr(e,'code',''))
@@ -61,13 +61,24 @@ if __name__=='__main__':
         try:return dict(track=i+1,result=check(i))
         except Exception as e:return dict(track=i+1,error=type(e).__name__)
     with ThreadPoolExecutor(8) as pool: results=list(pool.map(safe,range(8)))
-    cache=old.get('catalogue',{})
+    cache=dict(old.get('catalogue',{}))
     if '--discover' in sys.argv:
         now=datetime.datetime.now(datetime.timezone.utc)
-        slot=int(now.timestamp()//300)
-        i=slot%8
-        roundno=slot//8
-        if not discover(i,roundno,cache):print('::warning::Source check failed, preserving earlier results')
+        # Page one first, then follow real result counts. Refresh each page once per UTC day.
+        for i,topics in enumerate(queries):
+            work=[]
+            for q in topics:
+                pages={r['page']:r for r in cache.values() if r['query']==q}
+                n=min(5, max(1,(pages.get(1,{}).get('total',0)+19)//20))
+                for page in range(1,n+1):
+                    if pages.get(page,{}).get('day')!=now.date().isoformat():
+                        work.append((page,q))
+            if work:
+                page,q=min(work,key=lambda t:(t[0],topics.index(t[1])))
+                if not discover(i,(q,page),cache):
+                    print('::warning::Catalogue unavailable. Prior results retained.')
+                    break
+                time.sleep(1.2)
     report=dict(schema='kiliani.scan.v1',revision=rev,inputs=paths,checks=results,catalogue=cache)
     if json.dumps(report,sort_keys=True)!=json.dumps({k:v for k,v in old.items() if k!='observation'},sort_keys=True):
         report['observation']=dict(utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),parent_tick=tick,cycle=tick//220,phase_tick=tick%220,clock='UTC / Kiliani logical parent')
