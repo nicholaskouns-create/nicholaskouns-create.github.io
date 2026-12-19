@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0b0d0b">
 <title>The Quantum Clock</title>
-<meta name="description" content="A qubit held in the protected 47-dimensional sector of V2⊗3 that reads its own proper time, keeps it through leak and recovery, and networks with other clocks on their own worldlines. Every number is recomputed in your browser and certified against a Python reference.">
+<meta name="description" content="A qubit held in the protected 47-dimensional sector of V2⊗3 that reads its own proper time, keeps it through leak and recovery, and networks with other clocks on their own worldlines. Explore phase, clicks and a reproducible numerical certificate.">
 <link rel="canonical" href="https://nicholaskouns-create.github.io/quantum-clock/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -220,8 +220,8 @@ footer p + p { margin-top: 0.4rem; }
 <header class="hero" id="top">
   <div class="eyebrow"><span>The Mathematical City</span><span aria-hidden="true">·</span><span>Quantum Clock</span><span class="ev e0">E0 proved</span><span class="ev e1">E1 computed</span><span class="ev e2">E2 simulated</span></div>
   <h1>The Quantum Clock</h1>
-  <p class="lead">A qubit held inside the protected 47-dimensional sector of <span class="m">V<sub>2</sub>⊗V<sub>2</sub>⊗V<sub>2</sub></span>. Its hand is the phase between the Casimir sectors <span class="m">C = 6</span> and <span class="m">C = 30</span>. It reads its own proper time, it keeps that time exactly while recovery pulls every leak back, and two of them on different worldlines drift apart by exactly <span class="m nowrap">(<i class="v">N</i><sub>1</sub> − <i class="v">N</i><sub>2</sub>)<i class="v">ω</i></span>.</p>
-  <p>Built from the corpus’ own formalism: the Casimir selector and <span class="m">P<sub>47</sub></span>, the Clock Math Lindblad theorem, the prime 47-cycle, the modular synchronisation clock, the time-chain identity, the E47 pullback metric, and the temporal quantum graph network. One forward tick of the clock is exactly the T gate of <a href="../matrix-quantum-simulator/">The Matrix</a>.</p>
+  <p class="lead">One hand follows a coherent phase. A second readout counts recovery clicks. In the matched model, the logical phase tracks proper time exactly even as population moves between the register and its syndrome states.</p>
+  <p>Built from the corpus’ own formalism: the Casimir selector and <span class="m">P<sub>47</sub></span>, the Clock Math Lindblad theorem, the prime 47-cycle, the modular synchronisation clock, the time-chain identity, the E47 pullback metric, and the temporal quantum graph network. One matched phase step of π/4 implements the logical T gate of <a href="../matrix-quantum-simulator/">The Matrix</a>.</p>
   <dl class="credits">
     <dt>Framework &amp; E47 kernel</dt><dd>Nicholas Shane Kouns</dd>
     <dt>Clock, engine &amp; instrument</dt><dd>Claude (Anthropic), 19 October 2026</dd>
@@ -231,7 +231,7 @@ footer p + p { margin-top: 0.4rem; }
   <div class="certline" role="status" aria-live="polite"><span>Precision certificate</span><span class="progress" aria-hidden="true"><span id="cert-bar"></span></span><b id="cert-status">running…</b><a href="#certificate">see every check</a></div>
   <nav class="toc" aria-label="Sections">
     <a href="./phase-retention/" title="Explore the protected clock phase and retention comparison">Phase &amp; retention lab ↗</a>
-    <a href="#clock">The clock</a><a href="#network">A network of clocks</a><a href="#construct">Construct it</a><a href="#certificate">Certificate</a><a href="#matrix">The Matrix bridge</a><a href="#automate">Automate</a><a href="#literature">Literature</a><a href="#formalism">Formalism</a><a href="#boundary">Evidence boundary</a>
+    <a href="#clock">The clock</a><a href="#network">A network of clocks</a><a href="#construct">Construct it</a><a href="#certificate">Certificate</a><a href="#matrix">The Matrix bridge</a><a href="#automate">Automate</a><a href="#literature">Literature</a><a href="#formalism">Formalism</a><a href="#bibliography">Bibliography</a><a href="#boundary">Evidence boundary</a>
   </nav>
 </header>
 
@@ -313,7 +313,7 @@ footer p + p { margin-top: 0.4rem; }
     <p class="status-line" id="net-msg" role="status" aria-live="polite"></p>
   </div>
   <figure style="margin-top:1.25rem"><svg id="net-plot" viewBox="0 0 720 220" role="img" aria-label="Phase of each clock relative to clock 1 against coordinate time"></svg>
-    <figcaption>Phase of each clock relative to clock 1 (solid) against the drift <span class="m">(N<sub>v</sub> − N<sub>1</sub>)ωt</span> the lapses predict (dashed). With <i class="v">J</i> = 0 and the matched clock they coincide to round-off; exchange between clocks on different worldlines is detuned by that same drift.</figcaption></figure>
+    <figcaption>Phase of each clock relative to clock 1 (solid) against the drift <span class="m">(N<sub>v</sub> − N<sub>1</sub>)ωt</span> the lapses predict (dashed). With J = Jzz = 0 and the matched clock they coincide to round-off; exchange between clocks on different worldlines is detuned by that same drift.</figcaption></figure>
 </section>
 
 <!-- ============================================================== CONSTRUCT -->
@@ -321,7 +321,7 @@ footer p + p { margin-top: 0.4rem; }
   <div class="head">
     <div class="eyebrow"><span>Built in this browser</span><span class="ev e0">E0</span><span class="ev e1">E1</span></div>
     <h2 id="con-h">Construct it from the carrier</h2>
-    <p class="prose">Nothing on this page is typed in. The page builds the three spin-2 systems, the total Casimir <span class="m">C</span>, its eigenspaces, the selector <span class="m">K = (C − 6I)(C − 30I)</span>, the projector, the clock states and the metric, then reads every number below off what it built.</p>
+    <p class="prose">The live construction builds the three spin-2 systems, the total Casimir <span class="m">C</span>, its eigenspaces, the selector <span class="m">K = (C − 6I)(C − 30I)</span>, the projector, the clock states and the metric, then reads every number below off what it built.</p>
   </div>
   <div class="figs">
     <figure><svg id="fig-spec" viewBox="0 0 520 240" role="img" aria-label="Casimir spectrum multiplicities with the E47 bands highlighted"></svg><figcaption id="cap-spec">Casimir spectrum of V₂⊗³. The gold bands, C = 6 and C = 30, are E47: 25 + 22 = 47 of 125.</figcaption></figure>
@@ -419,21 +419,21 @@ python tools/golden.py --tqgnn path/to/Time</pre>
   <div class="head">
     <div class="eyebrow"><span>Global literature</span><span>searched 18–19 October 2026</span></div>
     <h2 id="lit-h">What exists, and what this adds</h2>
-    <p class="prose">Every ingredient has a literature. I found no published construct that puts them together: a clock register defined by a pair of Casimir sectors of a spin tensor product; a leak-and-recovery cycle whose clicks are ticks; the matched-spectrum condition that keeps the logical phase exact through recovery, with the gap-24 obstruction that rules out the linear clock; and graphs of such clocks on worldlines, unravelled from stochastic ticks to a deterministic flow by the detection efficiency. So the tools here build it.</p>
+    <p class="prose">The construction combines a two-sector Casimir register, a matched syndrome spectrum, counted recovery jumps and a network with local proper times. A close precedent is <a href="https://arxiv.org/abs/1210.8007">error-transparent evolution</a>, including <a href="https://arxiv.org/abs/1909.06803">logical operations during correction</a>. The comparison below describes this implementation. Priority for the full combination remains unestablished. See the <a href="#bibliography">bibliography</a>.</p>
   </div>
   <div class="table-box"><table class="lit"><thead><tr><th>work</th><th>what it shares</th><th>what differs here</th></tr></thead><tbody>
     <tr><td><a href="https://arxiv.org/abs/1105.4531">Zych, Costa, Pikovski, Brukner 2011</a> · Nat. Commun. 2, 505</td><td>A quantum clock’s internal phase records proper time; which-path time dilation shows up as lost visibility.</td><td>Proper time enters as a lapse on a whole Lindblad generator, per node of a network.</td></tr>
-    <tr><td><a href="https://arxiv.org/abs/1311.1095">Pikovski, Zych, Costa, Brukner 2015</a> · Nat. Phys. 11, 668</td><td>Time dilation couples internal energy, a clock, to the centre of mass and decoheres spatial superpositions.</td><td>Here the clock itself is the protected system; its only dephasing comes from the recovery channel, and the matched clock removes that.</td></tr>
+    <tr><td><a href="https://arxiv.org/abs/1311.1095">Pikovski, Zych, Costa, Brukner 2015</a> · Nat. Phys. 11, 668</td><td>Time dilation couples internal energy, a clock, to the centre of mass and decoheres spatial superpositions.</td><td>Equal detunings eliminate recovery-induced logical dephasing in the specified model.</td></tr>
     <tr><td><a href="https://arxiv.org/abs/1507.01955">Castro-Ruiz, Giacomini, Brukner 2017</a> · PNAS 114, E2303</td><td>Clocks become entangled through gravity, by mass–energy and time dilation.</td><td>Clocks interact through QGNN graph Hamiltonians, scaled by edge lapses.</td></tr>
     <tr><td><a href="https://arxiv.org/abs/1904.12390">Smith, Ahmadi 2020</a> · Nat. Commun. 11, 5360</td><td>Relational (Page–Wootters) clocks observe classical and quantum time dilation.</td><td>A coordinate-time GKSL model with the time-chain identity, not a constraint formalism.</td></tr>
     <tr><td><a href="https://arxiv.org/abs/1310.6045">Kómár et al. 2014</a> · Nat. Phys. 10, 582</td><td>A network of entangled clocks.</td><td>Nodes are E47 clock-memory units on worldlines of an E47 pullback metric.</td></tr>
     <tr><td><a href="https://arxiv.org/abs/1310.3260">Kessler, Lovchinsky, Sushkov, Lukin 2014</a> · PRL 112, 150802; <a href="https://arxiv.org/abs/1310.3750">Dür et al. 2014</a> · PRL 112, 080801; <a href="https://arxiv.org/abs/1706.02445">Zhou, Zhang, Preskill, Jiang 2018</a> · Nat. Commun. 9, 78</td><td>Error correction protects a phase being sensed; correction must not act on the signal.</td><td>The signal is the clock itself. The obstruction is spectral: only Casimir gap 24 = 30 − 6 ticks at ω, so a linear clock can never be logical-blind to recovery; matching the syndrome sectors fixes it exactly.</td></tr>
-    <tr><td><a href="https://arxiv.org/abs/1609.06704">Erker et al. 2017</a> · PRX 7, 031022; <a href="https://arxiv.org/abs/1806.00491">Woods, Silva, Pütz, Stupar, Renner 2022</a> · PRX Quantum 3, 010319</td><td>Autonomous quantum clocks whose ticks are stochastic events; precision versus dimension and entropy.</td><td>Ticks are recovery clicks with sub-Poissonian statistics F = 1 − 24c²γ²/(γ² + 8c²)², read beside a phase clock that does not need clicks at all.</td></tr>
+    <tr><td><a href="https://arxiv.org/abs/1609.06704">Erker et al. 2017</a> · PRX 7, 031022; <a href="https://arxiv.org/abs/1806.00491">Woods, Silva, Pütz, Stupar, Renner 2022</a> · PRX Quantum 3, 010319</td><td>Autonomous quantum clocks whose ticks are stochastic events; precision versus dimension and entropy.</td><td>On resonance, ticks are recovery clicks with long-time statistics F = 1 − 24c²γ²/(γ² + 8c²)², read beside a phase clock that does not need clicks at all.</td></tr>
     <tr><td><a href="https://arxiv.org/abs/2006.08670">Pearson et al. 2021</a> · PRX 11, 021029</td><td>A measured clock: accuracy grows linearly with entropy per tick.</td><td>This quantum clock reads elapsed model time from quantum coherence. Laboratory entropy-per-tick measurements remain open.</td></tr>
     <tr><td><a href="https://arxiv.org/abs/2609.16121">Arandes, Manikandan 2026</a> · arXiv:2609.16121</td><td>Counting statistics of few-level clocks, including transients.</td><td>Here: long-time and finite-time click statistics of a protected two-sector register.</td></tr>
     <tr><td><a href="https://arxiv.org/abs/2303.04270">Landi et al. 2024</a> · PRX Quantum 5, 020201</td><td>Full counting statistics of open quantum systems.</td><td>The tilted-generator method used here for the Fano factors.</td></tr>
     <tr><td><a href="https://arxiv.org/abs/1208.5791">Lidar 2014</a> (review); Zanardi, Rasetti 1997; Knill, Laflamme, Viola 2000</td><td>Decoherence-free subspaces and noiseless subsystems under collective SU(2).</td><td>E47 = 5V₂ ⊕ 2V₅ is selected by the Casimir, not by a noise algebra; the clock’s two states are one vector from each of its two Casimir sectors.</td></tr>
-    <tr><td><a href="https://arxiv.org/abs/1909.12264">Verdon et al. 2019</a> · Quantum Graph Neural Networks</td><td>Graph-structured Hamiltonians as network layers; recurrent QGNNs learn Hamiltonian parameters.</td><td>Temporal: each layer is a coordinate-time step with per-node lapses, and the learnable parameters include the lapses.</td></tr>
+    <tr><td><a href="https://arxiv.org/abs/1909.12264">Verdon et al. 2019</a> · Quantum Graph Neural Networks</td><td>Graph-structured Hamiltonians as network layers; recurrent QGNNs learn Hamiltonian parameters.</td><td>Each coordinate-time layer uses per-node lapses. Fitting lapses would require a training objective.</td></tr>
   </tbody></table></div>
 </section>
 
@@ -441,22 +441,72 @@ python tools/golden.py --tqgnn path/to/Time</pre>
 <section class="band" id="formalism" aria-labelledby="fo-h">
   <div class="head">
     <div class="eyebrow"><span>Formalism used</span><span>GitHub · Notion · Drive</span></div>
-    <h2 id="fo-h">The formalism, and where it lives</h2>
+    <h2 id="fo-h">Phase, recovery and proper time</h2>
   </div>
+<div class="box" id="clock-derivation" style="line-height:1.65;overflow-wrap:anywhere">
+<p class="prose"><strong>What stays exact?</strong> The hand reads a logical phase. The second readout counts random recovery events. In the matched model the phase keeps advancing even during an interval with no clicks. A phase measurement alone gives time modulo 2π/ω and requires nonzero coherence and a reference.</p>
+<h3>1 · Selecting the register</h3>
+<p>In V₂⊗V₂⊗V₂ the total Casimir C has eigenvalues (0, 2, 6, 12, 20, 30, 42) with dimensions (1, 9, 25, 28, 27, 22, 13). The two roots of K = (C − 6I)(C − 30I) select E₄₇ = 5V₂ ⊕ 2V₅. Its dimension fraction is Ω<sub>c</sub> = 47/125 = 0.376.</p>
+<p>On the complement, the extreme eigenvalues of K² are 11664 and 186624. Their midpoint 99144 makes the extreme eigenvalues of Γ = I − K²/99144 equal to ±15/17. Thus ‖Γⁿ − P₄₇‖₂ = (15/17)ⁿ in operator norm. The limit on a vector is P₄₇ψ, possibly zero. Normalizing a filtered state is a separate step.</p>
+<h3>2 · Four states and one recovery channel</h3>
+<p>In units ℏ = 1, let V map the logical basis to a, b in sectors 6, 30 and W map it to a′, b′ in sectors 12, 42. Order the node as (a, a′, b, b′), or logical label × flag. H, R and R† preserve this span. Initial states supported here evolve exactly in four Hilbert dimensions, or 16 operator dimensions.</p>
+<p class="m">H = f(C) + c(WV† + VW†), &nbsp; R = √γ VW†<br>dρ/dτ = −i[H,ρ] + RρR† − ½{R†R,ρ}.</p>
+<p>Define ω = f(30) − f(6), Δₐ = f(12) − f(6) and Δᵦ = f(42) − f(30). The hand is −arg κ, where <strong>κ = ρ<sub>ba</sub> + ρ<sub>b′a′</sub></strong>. The second term counts coherence carried outside the selected space. See <a href="engine/node.js">readout and generator</a>.</p>
+<h3>3 · Why matching works</h3>
+<p>For f(C) = ωC/24 the detunings are ω/4 and ω/2. Only 6 → 30 has gap 24 in this spectrum, so two exterior Casimir sectors cannot reproduce it at nonzero ω. With zⱼ = 1/(Δⱼ − iγ/2), the weak-coupling dephasing rate to second order is γc²|zₐ − zᵦ|²/2.</p>
+<p>Set f(42) = f(12) + ω. Then Δₐ = Δᵦ = Δ. Apart from a scalar,</p>
+<p class="m">H = diag(0, ω) ⊗ I + I ⊗ [[0, c], [c, Δ]], &nbsp; R = I ⊗ √γ |0⟩⟨1|.</p>
+<p>Tracing out the flag gives dκ/dτ = −iωκ exactly. With the product preparation used here, every normalized click and no-click update acts on the flag alone in the logical rotating frame. This also covers missed detections. Separate branch-resolving jumps or initial correlations can change conditional readouts. The protection is specific to this noise model.</p>
+<h3>4 · Phase and click statistics</h3>
+<p>Gold shows ensemble evolution. Green follows a monitored trajectory with independent detection efficiency η. For γ &gt; 0 and c ≠ 0, set D = γ² + 8c² + 4Δ². The matched stationary leaked fraction is q = 4c²/D. The mean detected rate is ηγq per unit τ.</p>
+<p class="m">F = lim Var(count)/E(count) = 1 + 8c²(4Δ² − 3γ²)/D²<br>F<sub>η</sub> = 1 + η(F − 1), &nbsp; 0 &lt; η ≤ 1.</p>
+<p>The long-time result follows from the first two derivatives of the dominant eigenvalue with RρR† weighted by exp(s). On resonance F = 1 − 24c²γ²/(γ² + 8c²)². Counts are sub-Poissonian when 4Δ² &lt; 3γ². At η = 0 there are no observed counts. For unmatched branches the displayed Fano value refers to branch a.</p>
+<p><strong>Default matched example.</strong> At ω = π/4, c = 1, γ = 20 and η = 1, the common detuning is π/16. Stationary retention is 99.019978% and F ≈ 0.942381. Zero phase decay coexists with nonzero leakage.</p>
+<h3>5 · Worldlines and interactions</h3>
+<p>For the chosen pullback g = B₄†(P₆ − P₀)B₄ = diag(−1, 2, 8, 2), timelike motion gives dτ = N dt with N = √(1 − 2v₁² − 8v₂² − 2v₃²) &gt; 0. A local time change multiplies the Hamiltonian by N and the jump by √N.</p>
+<p class="m">Hₜ = Σᵥ Nᵥ Hᵥ + Σₑ Nₑ Hₑ, &nbsp; Lᵥ,ₜ = √Nᵥ Rᵥ.</p>
+<p>The <a href="engine/network.js">network</a> assigns each edge the arithmetic mean of its endpoint lapses. This is a modeling choice. For independent matched nodes the unwrapped phase difference changes by ω ∫(N₁ − N₂) dt. Exchange and Ising interactions can modify that law.</p>
+<h3>6 · Cycles and the Matrix bridge</h3>
+<p>The order-5 torus shift and the chosen 47-cycle have joint order 235. Separately, iterating z ↦ z² mod 5875 from 2 takes two transient steps before a 220-cycle. On the periodic register T²²⁰ = I, hence (Γ ⊗ T)²²⁰ = Γ²²⁰ ⊗ I. This filtered map is generally nonunitary.</p>
+<p>In the <a href="engine/receipt.js">Matrix encoding</a> 0 ↦ b and 1 ↦ a, the matched logical propagator is diag(1, exp(iωτ)) up to global phase. At ωτ = π/4 this is the T gate. SHA-256 checks receipt integrity. The physical calibration of ω and laboratory implementation remain open.</p>
+</div>
+<h3>Source equations and project records</h3>
   <div class="eqs">
     <div class="eq"><div class="t"><span class="ev e0">E0</span><span class="m">E<sub>47</sub> = ker K = 5V<sub>2</sub> ⊕ 2V<sub>5</sub>,&nbsp; K = (C − 6I)(C − 30I),&nbsp; Γ = I − K²/99144,&nbsp; ‖Γⁿ − P‖ = (15/17)ⁿ</span></div><div class="src">Canonical finite core · <a href="https://github.com/nicholaskouns-create/E47-Kartekeya">E47-Kartekeya</a></div></div>
     <div class="eq"><div class="t"><span class="ev e0">E0</span><span class="m">ρ(0) ⊂ E<sub>47</sub>, [H, P<sub>47</sub>] = 0 ⇒ ρ(t) ⊂ E<sub>47</sub>;&nbsp; KρK† − ½{K†K, ρ} = 0;&nbsp; gap 11664</span></div><div class="src">Clock Math — First-Principles Lindblad Proof of Open-System Timekeeping and Protected Memory · <a href="https://docs.google.com/document/d/1M_sYEDejIEtG7ZtfY7iVclFzu3CSKMGOMmMqJnwSmQI/edit">Drive</a></div></div>
     <div class="eq"><div class="t"><span class="ev e0">E0</span><span class="m">U<sub>47</sub>φ<sub>k</sub> = φ<sub>k+1 mod 47</sub>,&nbsp; ord U<sub>47</sub> = 47,&nbsp; ord(U<sub>Δ</sub> ⊗ U<sub>47</sub>) = 235;&nbsp; ker(L ⊗ I + I ⊗ K²) = 1<sub>N</sub> ⊗ E<sub>47</sub></span></div><div class="src">Prime Clock and Synchronized Kernel Dynamics · <a href="https://app.notion.com/p/3a346094fd3081898e98f50be43fee80">Notion</a> · the 47-cycle’s basis and phase origin are a declared choice, not canonical</div></div>
-    <div class="eq"><div class="t"><span class="ev e0">E0</span><span class="m">z<sub>n+1</sub> = z<sub>n</sub>² mod 5875: transient 2, period 220 = lcm(11, 20);&nbsp; U = Γ ⊗ T,&nbsp; U<sup>220</sup> = Γ<sup>220</sup> ⊗ I</span></div><div class="src">MC-E47-MODSYNC-20261015-001 · <a href="https://drive.google.com/file/d/1-bCyEuWcN1rtRb1IJF02O8tTe7RbmaEC/view">validator on Drive</a></div></div>
+    <div class="eq"><div class="t"><span class="ev e0">E0</span><span class="m">z₀ = 2, z<sub>n+1</sub> = z<sub>n</sub>² mod 5875: transient 2, period 220 = lcm(11, 20);&nbsp; on the cycle U = Γ ⊗ T,&nbsp; U<sup>220</sup> = Γ<sup>220</sup> ⊗ I</span></div><div class="src">MC-E47-MODSYNC-20261015-001 · <a href="https://drive.google.com/file/d/1-bCyEuWcN1rtRb1IJF02O8tTe7RbmaEC/view">validator on Drive</a></div></div>
     <div class="eq"><div class="t"><span class="ev e0">E0</span><span class="m">dτ = ψ<sub>C</sub> dt ⇒ d/dτ = ψ<sub>C</sub>⁻¹ d/dt;&nbsp; dρ/dt = N(t) L<sub>τ</sub> ρ</span></div><div class="src">ARR-C005 · Time-Chain Identity (correction C0-TIME-CHAIN) · <a href="https://app.notion.com/p/3ab46094fd30817b8318cb9584a4e88b">Notion</a> · <a href="https://docs.google.com/document/d/1gWgNwQFwH501z0rhUPCoD0WoS1kdCw7vV_MbPDlE-QA/edit">Drive</a></div></div>
     <div class="eq"><div class="t"><span class="ev e0">E0</span><span class="m">g = B<sub>4</sub>†(P<sub>6</sub> − P<sub>0</sub>)B<sub>4</sub> = diag(−1, 2, 8, 2),&nbsp; N = √(1 − 2v₁² − 8v₂² − 2v₃²)</span></div><div class="src">MC-E47-SPACETIME-PRIMA-FACIE-26-20260924 · <a href="https://github.com/nicholaskouns-create/E47-Kartekeya/blob/main/research/e47/validation/e47_spacetime_prima_facie.py">canonical runner</a></div></div>
-    <div class="eq"><div class="t"><span class="ev e0">E0</span><span class="m">H = f(C) + c(WV† + VW†),&nbsp; R = √γ VW†;&nbsp; q = 4c²/(γ² + 8c² + 4Δ²);&nbsp; f = ωC/24 ⇒ ⟨O⟩ = cos ωτ</span></div><div class="src">Time, Protected Memory, and E47: A Prima Facie Review · TQGNN reference (Python, 36/36)</div></div>
+    <div class="eq"><div class="t"><span class="ev e0">E0</span><span class="m">H = f(C) + c(WV† + VW†),&nbsp; R = √γ VW†;&nbsp; q = 4c²/(γ² + 8c² + 4Δ²);&nbsp; matched, κ(0) = ½ ⇒ 2 Re κ = cos ωτ</span></div><div class="src">Time, Protected Memory, and E47: A Prima Facie Review · TQGNN reference (Python, 36/36)</div></div>
     <div class="eq"><div class="t"><span class="ev e1">E1</span><span class="m">The clock is a typed map from phase to a reproducible readout: base 60, 12 and 5 dialects of one phase</span></div><div class="src">Clock-Based Mathematics · <a href="https://docs.google.com/presentation/d/1pgO9xUZXZ44soQQG6x39D6T765ZHn9AZX9cC94ROWaM/edit">Drive presentation</a></div></div>
     <div class="eq"><div class="t"><span class="ev e1">E1</span><span class="m">Matrix receipts: SHA-256 over sorted-json-v1, 3 qubits, basis q0q1q2</span></div><div class="src">THE MATRIX — Quantum Simulator · <a href="https://app.notion.com/p/3dd46094fd308072b5c2ef223460c15b">Notion</a> · <a href="../matrix-quantum-simulator/">site app</a></div></div>
   </div>
 </section>
 
 <!-- ============================================================== BOUNDARY -->
+<section class="band" id="bibliography" aria-labelledby="bib-title">
+<div class="head"><div class="eyebrow">Selected references · 19 works</div><h2 id="bib-title">Bibliography</h2></div>
+<p class="prose">Links lead to open manuscripts. Years follow publication where available. The model-specific equations above are derived for the operators on this page.</p>
+<h3>Proper time and networks</h3><ul class="prose"><li style="margin-block:.7em">Zych et al. (2011). <a href="https://arxiv.org/abs/1105.4531"><cite>Quantum interferometric visibility as a witness of general relativistic proper time</cite></a>. arXiv 1105.4531.</li>
+<li style="margin-block:.7em">Pikovski et al. (2015). <a href="https://arxiv.org/abs/1311.1095"><cite>Universal decoherence due to gravitational time dilation</cite></a>. arXiv 1311.1095.</li>
+<li style="margin-block:.7em">Castro-Ruiz, Giacomini &amp; Brukner (2017). <a href="https://arxiv.org/abs/1507.01955"><cite>Entanglement of quantum clocks through gravity</cite></a>. arXiv 1507.01955.</li>
+<li style="margin-block:.7em">Smith &amp; Ahmadi (2020). <a href="https://arxiv.org/abs/1904.12390"><cite>Quantum clocks observe classical and quantum time dilation</cite></a>. arXiv 1904.12390.</li>
+<li style="margin-block:.7em">Kómár et al. (2014). <a href="https://arxiv.org/abs/1310.6045"><cite>A quantum network of clocks</cite></a>. arXiv 1310.6045.</li></ul>
+<h3>Metrology and correction</h3><ul class="prose"><li style="margin-block:.7em">Kessler et al. (2014). <a href="https://arxiv.org/abs/1310.3260"><cite>Quantum Error Correction for Metrology</cite></a>. arXiv 1310.3260.</li>
+<li style="margin-block:.7em">Dür et al. (2014). <a href="https://arxiv.org/abs/1310.3750"><cite>Improved quantum metrology using quantum error-correction</cite></a>. arXiv 1310.3750.</li>
+<li style="margin-block:.7em">Zhou et al. (2018). <a href="https://arxiv.org/abs/1706.02445"><cite>Achieving the Heisenberg limit in quantum metrology using quantum error correction</cite></a>. arXiv 1706.02445.</li></ul>
+<h3>Ticks and counting statistics</h3><ul class="prose"><li style="margin-block:.7em">Erker et al. (2017). <a href="https://arxiv.org/abs/1609.06704"><cite>Autonomous quantum clocks: does thermodynamics limit our ability to measure time?</cite></a>. arXiv 1609.06704.</li>
+<li style="margin-block:.7em">Woods et al. (2022). <a href="https://arxiv.org/abs/1806.00491"><cite>Quantum clocks are more precise than classical ones</cite></a>. arXiv 1806.00491.</li>
+<li style="margin-block:.7em">Pearson et al. (2021). <a href="https://arxiv.org/abs/2006.08670"><cite>Measuring the thermodynamic cost of timekeeping</cite></a>. arXiv 2006.08670.</li>
+<li style="margin-block:.7em">Arandes &amp; Manikandan (2026, preprint). <a href="https://arxiv.org/abs/2609.16121"><cite>The Transient Counting Statistics of Autonomous Quantum Clocks</cite></a>. arXiv 2609.16121.</li>
+<li style="margin-block:.7em">Landi et al. (2024). <a href="https://arxiv.org/abs/2303.04270"><cite>Current fluctuations in open quantum systems: Bridging the gap between quantum continuous measurements and full counting statistics</cite></a>. arXiv 2303.04270.</li></ul>
+<h3>Noiseless codes and error-transparent dynamics</h3><ul class="prose"><li style="margin-block:.7em">Lidar (2014). <a href="https://arxiv.org/abs/1208.5791"><cite>Review of Decoherence Free Subspaces, Noiseless Subsystems, and Dynamical Decoupling</cite></a>. arXiv 1208.5791.</li>
+<li style="margin-block:.7em">Zanardi &amp; Rasetti (1997). <a href="https://arxiv.org/abs/quant-ph/9705044"><cite>Noiseless Quantum Codes</cite></a>. arXiv quant-ph/9705044.</li>
+<li style="margin-block:.7em">Knill, Laflamme &amp; Viola (2000). <a href="https://arxiv.org/abs/quant-ph/9908066"><cite>Theory of Quantum Error Correction for General Noise</cite></a>. arXiv quant-ph/9908066.</li>
+<li style="margin-block:.7em">Vy, Wang &amp; Jacobs (2013). <a href="https://arxiv.org/abs/1210.8007"><cite>Error-transparent evolution: the ability of multi-body interactions to bypass decoherence</cite></a>. arXiv 1210.8007.</li>
+<li style="margin-block:.7em">Ma et al. (2020). <a href="https://arxiv.org/abs/1909.06803"><cite>Error-transparent operations on a logical qubit protected by quantum error correction</cite></a>. arXiv 1909.06803.</li></ul>
+<h3>Graph Hamiltonians</h3><ul class="prose"><li style="margin-block:.7em">Verdon et al. (2019). <a href="https://arxiv.org/abs/1909.12264"><cite>Quantum Graph Neural Networks</cite></a>. arXiv 1909.12264.</li></ul></section>
 <section class="band" id="boundary" aria-labelledby="bd-h">
   <div class="head">
     <div class="eyebrow"><span>Evidence boundary</span></div>
@@ -465,7 +515,7 @@ python tools/golden.py --tqgnn path/to/Time</pre>
   <div class="bounds">
     <div class="bound e0"><span class="ev e0">E0 proved</span><ul>
       <li>The clock-memory node is exactly four-dimensional inside the 125-dimensional carrier.</li>
-      <li>The matched clock keeps <span class="m">κ(τ) = e<sup>−iωτ</sup>κ(0)</span> under any leak and recovery; the linear clock cannot, because only (6, 30) has Casimir gap 24.</li>
+      <li>The matched clock keeps <span class="m">κ(τ) = e<sup>−iωτ</sup>κ(0)</span> for the common coupling and single recovery channel above; the linear clock cannot, because only (6, 30) has Casimir gap 24.</li>
       <li>Lapse-scaled generators satisfy the time-chain identity; equal-lapse networks are the proper-time network run at rate <i class="v">N</i>.</li>
       <li>Orders 47 and 235; the 220-cycle and its synchronisation with Γ.</li>
     </ul></div>
