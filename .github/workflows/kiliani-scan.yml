@@ -1,0 +1,44 @@
+name: Kiliani parallel evidence scan
+on:
+  schedule:
+    - cron: '2-57/5 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['quantum-clock/engine/kiliani.py', '.github/workflows/kiliani-scan.yml', 'quantum-clock/data/kiliani.json']
+permissions:
+  contents: write
+concurrency:
+  group: kiliani-scan
+  cancel-in-progress: false
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: quantum-clock
+      - uses: actions/checkout@v4
+        with:
+          repository: nicholaskouns-create/Kiliani
+          path: archive
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /docs/data/variants.json
+            /docs/assets/vatican/high-resolution-index.csv
+            /docs/assets/family/orthogonal-evidence.json
+            /docs/assets/patrimonium/rights-transmission.json
+            /texts/passio-minor/witness-concordance.json
+            /family/orthogonal-evidence.md
+            /docs/assets/family/armorial/manifest.json
+            /family/maternal-killion-line.md
+      - name: Compare eight tracks and refresh one public catalogue query
+        run: |
+          python3 quantum-clock/engine/kiliani.py archive "$(git -C archive rev-parse HEAD)" quantum-clock/data/kiliani.json quantum-clock/data/kiliani-scan.json --discover
+          git add quantum-clock/data/kiliani-scan.json
+          if ! git diff --cached --quiet; then
+            git -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m 'Refresh Kiliani evidence index'
+            git push origin HEAD:main
+          fi

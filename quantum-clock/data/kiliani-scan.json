@@ -1,0 +1,233 @@
+{
+  "catalogue": {},
+  "checks": [
+    {
+      "result": {
+        "catalogue": 19,
+        "disagreements": {
+          "Clm 332": [
+            "shelfmark: Emmerich's Clm 4332 against the repertory's Clm 332; the repertory lists no Clm 4332",
+            "foliation: Emmerich f. 68r–70v, the repertory f. 67v–70r"
+          ],
+          "Clm 4585": [
+            "foliation: Emmerich ends at f. 119v, the repertory at f. 119r",
+            "date: Emmerich s. IX–XI (the Passio itself s. XI), the repertory s. x"
+          ],
+          "Cod. 249 (2896)": [
+            "foliation: Emmerich f. 182v–183v against the repertory's f. 36v; the shelfmark agrees once the old number 2896 is read beside the new 249"
+          ],
+          "Cod. 412": [
+            "foliation: Emmerich begins at f. 118r, the repertory at f. 117v"
+          ],
+          "Cod. 552": [
+            "date: Emmerich s. X in. against the repertory's s. ix med."
+          ],
+          "M.p.th.q. 64": [
+            "shelfmark: Emmerich's M.p.th.f. (folio series) against the repertory's M.p.th.q. (quarto series), same number",
+            "foliation: Emmerich f. 304r–307, the repertory f. 304r–306v"
+          ]
+        }
+      },
+      "track": 1
+    },
+    {
+      "result": {
+        "closing": [
+          [
+            "PMK-10-1-353",
+            "praecepto et consilio",
+            [
+              "W"
+            ]
+          ],
+          [
+            "PMK-10-1-354",
+            "„praecepto\" deest",
+            [
+              "V"
+            ]
+          ],
+          [
+            "PMK-10-2-355",
+            "Bonifatio",
+            [
+              "W"
+            ]
+          ],
+          [
+            "PMK-10-3-356",
+            "„a Burchardo - episcopo\" deest",
+            [
+              "M2",
+              "Ad"
+            ]
+          ],
+          [
+            "PMK-10-3-357",
+            "uuirziburgensium",
+            [
+              "Sg"
+            ]
+          ],
+          [
+            "PMK-10-3-358",
+            "Wirciburchgensium",
+            [
+              "V"
+            ]
+          ],
+          [
+            "PMK-10-4-359",
+            "„feliciter\" deest",
+            [
+              "W",
+              "Ad"
+            ]
+          ],
+          [
+            "PMK-10-4-360",
+            "Per Domin. etc.",
+            [
+              "M2"
+            ]
+          ]
+        ],
+        "lemmas": 251,
+        "readings": 361
+      },
+      "track": 2
+    },
+    {
+      "result": {
+        "indexed": 23,
+        "missing": [],
+        "page_to_scan": {
+          "366": 373,
+          "367": 374,
+          "368": 375,
+          "369": 376,
+          "370": 377,
+          "371": 378,
+          "372": 379,
+          "373": 380,
+          "374": 381,
+          "375": 382,
+          "376": 383,
+          "377": 384,
+          "378": 385,
+          "379": 386,
+          "380": 387
+        },
+        "unique_hashes": 23
+      },
+      "track": 3
+    },
+    {
+      "result": {
+        "impressions": {
+          "W01": 1,
+          "W02": 1,
+          "W03": 1,
+          "W04": 1,
+          "W05": 3
+        },
+        "largest_W05": [
+          10363404,
+          "rijks-rp-p-1907-1105.jpg"
+        ],
+        "unique_hashes": 7
+      },
+      "track": 4
+    },
+    {
+      "result": {
+        "matching_lines": [
+          328,
+          338,
+          342,
+          348,
+          354,
+          358
+        ],
+        "register": {
+          "OR018": "Herzog August Bibliothek A 26392 / I 5763.1",
+          "OR019": "Neue Deutsche Biographie, Bartholomäus II",
+          "OR020": "Herzog August Bibliothek A 11018 / I 7004.1",
+          "OR021": "Stadtarchiv Augsburg, tax-book catalogue; Seling (2007), p. 310"
+        }
+      },
+      "track": 5
+    },
+    {
+      "result": {
+        "matching_lines": [
+          314,
+          316,
+          324,
+          332,
+          392,
+          396
+        ],
+        "register": {
+          "OR017": "Herzog August Bibliothek A 11019",
+          "OR018": "Herzog August Bibliothek A 26392 / I 5763.1",
+          "OR024": "Austrian State Archives, Reichsadelsakten 221.19; 221.20"
+        }
+      },
+      "track": 6
+    },
+    {
+      "result": {
+        "1749": [
+          347
+        ],
+        "Dragon": [
+          347
+        ],
+        "Orange County": [
+          348,
+          352
+        ],
+        "Philadelphia": [],
+        "Wilmington": [
+          349,
+          359
+        ]
+      },
+      "track": 7
+    },
+    {
+      "result": {
+        "classes": {
+          "omitted; disposition unknown": 2,
+          "reconfirmed": 41
+        },
+        "omitted": [
+          "Gollahgevui",
+          "Uueringeuui"
+        ],
+        "total": 43
+      },
+      "track": 8
+    }
+  ],
+  "inputs": [
+    "docs/data/variants.json",
+    "docs/assets/vatican/high-resolution-index.csv",
+    "docs/assets/family/orthogonal-evidence.json",
+    "docs/assets/patrimonium/rights-transmission.json",
+    "texts/passio-minor/witness-concordance.json",
+    "family/orthogonal-evidence.md",
+    "docs/assets/family/armorial/manifest.json",
+    "family/maternal-killion-line.md"
+  ],
+  "observation": {
+    "clock": "UTC / Kiliani logical parent",
+    "cycle": 0,
+    "parent_tick": 1,
+    "phase_tick": 1,
+    "utc": "2026-12-19T14:59:10.841559+00:00"
+  },
+  "revision": "d119ba8a7dfe7484d40a9e27a98c6b738d92ff87",
+  "schema": "kiliani.scan.v1"
+}
