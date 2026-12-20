@@ -565,10 +565,10 @@
   "observation": {
     "clock": "UTC / Kiliani logical parent",
     "cycle": 0,
-    "parent_tick": 1,
-    "phase_tick": 1,
-    "utc": "2026-12-20T11:06:22.312618+00:00"
+    "parent_tick": 2,
+    "phase_tick": 2,
+    "utc": "2026-12-20T15:47:13.902790+00:00"
   },
-  "revision": "40f407b3c1f54aea0adbaf57adf690fb51db50db",
+  "revision": "ca1223c0208c9eb9970731083a6b85864b243ca2",
   "schema": "kiliani.scan.v1"
 }
