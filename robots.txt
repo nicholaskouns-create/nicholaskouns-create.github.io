@@ -6,3 +6,7 @@ Allow: /
 
 User-agent: OAI-SearchBot
 Allow: /
+
+Sitemap: https://nicholaskouns-create.github.io/sitemap.xml
+
+Sitemap: https://nicholaskouns-create.github.io/Kiliani/sitemap.xml
