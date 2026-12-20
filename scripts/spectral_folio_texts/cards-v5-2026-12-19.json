@@ -1,0 +1,53 @@
+{
+  "_about": "Reviewed text for the v5 Spectral Folio link-share cards of 19 December 2026: the Emmerich chapter 15 web edition and Linguae Kiliani in Kiliani, and InvariFold II in E47-Kartekeya. Each card is written to <repo>/<folder>/sf-v5-<sha256(page)[:20]>.png, where page is the path the site serves. The three panel drawings are new, so they are drawn by scripts/build_cards_v5_2026_12_19.py, which renders them with the unmodified v5 renderer: python scripts/build_cards_v5_2026_12_19.py OUT_DIR [key ...].",
+  "emmerich-chapter-15": {
+    "title": "Chapter 15, Emmerich 1896",
+    "deck": "The Passio minor’s closing chapter, printed in full with its critical apparatus",
+    "facts": "Latin text · translation · apparatus · what it changes",
+    "kicker": "PASSIO MINOR KILIANI",
+    "foot": "PAGE 9 → PAGE 10",
+    "sub": "SCHEMATIC PAGES · NOT A FACSIMILE",
+    "motif": "emmerich_pages",
+    "collection": "HUMANITIES · KILIANI",
+    "apparatus_p10": [2, 1, 3, 2],
+    "alt": "Spectral Folio card for Chapter 15, Emmerich 1896: two schematic printed pages, 9 and 10, with the closing sentence running across the page break and each note call tied to its entry in the apparatus; not a facsimile.",
+    "repo": "Kiliani",
+    "page": "emmerich-chapter-15.html",
+    "folder": "docs/assets/og",
+    "file": "sf-v5-9e0e683b9bc86e5cd34c.png"
+  },
+  "linguae": {
+    "title": "Linguae Kiliani",
+    "deck": "Verbum per Saecula · one invocation in eight languages and four scripts",
+    "facts": "parallel invocation · corpus reader · alphabet atlas",
+    "kicker": "BREATH · WIND · SPIRIT",
+    "foot": "EIGHT LANGUAGES · FOUR SCRIPTS",
+    "sub": "ONE STRAND PER LANGUAGE",
+    "motif": "linguae_strands",
+    "collection": "HUMANITIES · KILIANI",
+    "languages": [["English", "latin"], ["Hebrew", "hebrew"], ["Syriac", "syriac"], ["Greek", "greek"], ["Latin", "latin"], ["German", "latin"], ["Irish", "latin"], ["Italian", "latin"]],
+    "alt": "Spectral Folio card for Linguae Kiliani: one invocation branching into eight strands, one per language, coloured by script: Hebrew and Syriac in apricot, Greek in ivory, the five Latin-script languages in mint.",
+    "repo": "Kiliani",
+    "page": "linguae/index.html",
+    "folder": "docs/assets/og",
+    "file": "sf-v5-39f38045cfd9bfef62de.png"
+  },
+  "invarifold-ii": {
+    "title": "InvariFold II",
+    "deck": "Verbum in Forma · information → geometry → information → form",
+    "facts": "TC5b · BLOSUM62 · 125-D spin-2 carrier · protected rank 47",
+    "kicker": "FOLD / 02",
+    "foot": "Pρ′ = Pρ",
+    "sub": "SCHEMATIC CHAIN · NOT CALIBRATED MD",
+    "motif": "invarifold_sectors",
+    "collection": "PROTEIN FOLDING",
+    "sectors": [[0, 1], [1, 9], [2, 25], [3, 28], [4, 27], [5, 22], [6, 13]],
+    "protected": [2, 5],
+    "residues": 20,
+    "alt": "Spectral Folio card for InvariFold II: the 125 carrier dimensions in rows by ℓ = 0 to 6, with the ℓ = 2 and ℓ = 5 rows, 47 dimensions, lit; below, a schematic 20-residue chain folded back on itself; not a computed structure.",
+    "repo": "E47-Kartekeya",
+    "page": "interfaces/invarifold-ii/index.html",
+    "folder": "website/assets/share",
+    "file": "sf-v5-5ccb90f6a7554fb28783.png"
+  }
+}
