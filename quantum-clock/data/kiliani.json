@@ -1,22 +1,22 @@
 {
   "schema": "kiliani.research.v1",
   "repository": "nicholaskouns-create/Kiliani",
-  "revision": "d119ba8a7dfe7484d40a9e27a98c6b738d92ff87",
+  "revision": "ca1223c0208c9eb9970731083a6b85864b243ca2",
   "clock": "../engine/temporal.js",
   "receipt": {
     "schema": "city.temporal-event.v1",
     "instrument": "kiliani",
-    "run_id": "1ca6bde4-3a72-4cb1-846b-fb778dcfce66",
+    "run_id": "06fd01d5-3125-450e-822c-11ab5b6e5e16",
     "event": "research-pass",
     "sequence": 1,
-    "utc": "2026-12-19T14:46:44.260Z",
-    "started_utc": "2026-12-19T14:44:38.553Z",
+    "utc": "2026-12-20T15:46:10.389Z",
+    "started_utc": "2026-12-20T15:35:00.968Z",
     "elapsed_ns": null,
-    "clock_source": "UTC system clock (date and Node Date)",
+    "clock_source": "UTC system clock (date and JavaScript Date)",
     "uncertainty_ns": null,
-    "logical_ticks": 1,
+    "logical_ticks": 2,
     "cycle": 0,
-    "phase_tick": 1,
+    "phase_tick": 2,
     "simulated_proper_time": null,
     "quantum_phase_rad": null,
     "status": "open"
@@ -25,96 +25,224 @@
     {
       "id": 1,
       "name": "Passio minor dating",
-      "next": "Inspect Levison pp. 713 and 728 images, then Vienna 552 f.112r for the correction layer and Pippin ending.",
+      "next": "dMGH Levison pp.713 and 728; Vienna ÖNB 552 f.112r correction and Pippin ending; compare Arbeo and HAB abbreviated witness ff.146va–147ra.",
       "status": "open",
-      "attempts": 1,
+      "attempts": 2,
       "sources": [
         "https://geschichtsquellen.de/werk/5445?s=de",
-        "https://www.mgh-bibliothek.de/dokumente/z/zsn2a033235.pdf#page=28"
+        "https://www.mgh-bibliothek.de/dokumente/z/zsn2a033235.pdf#page=28",
+        "https://manuscripta.at/_scripts/php/msDescription2_m1_NEU.php?ID=9913&IDinitia=",
+        "https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/6953/Joanna-Thornborough-PhD-Thesis.pdf?sequence=6#page=83",
+        "https://www.dmgh.de/mgh_ss_rer_merov_5/index.htm",
+        "https://legendiers-latins.irht.cnrs.fr/9650",
+        "https://geschichtsquellen.de/werk/5445?s=en",
+        "https://diglib.hab.de/?catalog=Lesser&db=mss&id=388-helmst&lang=en&list=ms&mode=print"
       ],
-      "finding": "Chapter 15: MGH-hosted study notes 154–155 quotes sublevati and refers the late dating argument to Levison p. 713. Repertory 5445 also records 788 as a proposal and dates Vienna 552 to mid-9th century. Copy date and composition date remain separate. Archive.org p.728 image not recovered."
+      "finding": "Vienna Cod. 552 correction layer and f.112r identified in catalogue and scholarship; IRHT BHL 4660 and Repertorium distinguish composition from copy dating. HAB 388 Helmst., ff.146va–147ra, abbreviated witness 1446–47. Levison page images unavailable in attempted routes.",
+      "previous_findings": [
+        "Chapter 15: MGH-hosted study notes 154–155 quotes sublevati and refers the late dating argument to Levison p. 713. Repertory 5445 also records 788 as a proposal and dates Vienna 552 to mid-9th century. Copy date and composition date remain separate. Archive.org p.728 image not recovered."
+      ],
+      "operations_this_pass": {
+        "targeted_search_queries": 2,
+        "direct_image_inspections": 0,
+        "registered_findings": 3
+      }
     },
     {
       "id": 2,
       "name": "Boniface mediation",
-      "next": "Check Vienna 430 f.111r and Munich Clm 332 f.70r for retention of mediation where the Burchard clause drops.",
+      "next": "Inspect Vienna Cod.430 f.111r (old Salisb.404) and Munich Clm332 f.70r; follow Levison footnote.",
       "status": "open",
-      "attempts": 1,
+      "attempts": 2,
       "sources": [
         "https://www.mgh-bibliothek.de/dokumente/z/zsn2a033235.pdf#page=28",
-        "https://github.com/nicholaskouns-create/Kiliani/blob/main/texts/passio-minor/collation/boniface-discovery-and-raising.md"
+        "https://github.com/nicholaskouns-create/Kiliani/blob/main/texts/passio-minor/collation/boniface-discovery-and-raising.md",
+        "https://legendiers-latins.irht.cnrs.fr/9650",
+        "https://manuscripta.at/wienonb/sig/tabkonk.pdf#page=9"
       ],
-      "finding": "Note 154 quotes mediante Bonifatio archiepiscopo with Burchard and sublevati. Secondary quotation corroborates the printed reading, not a new manuscript witness. The Worms disclosure remains a separate action."
+      "finding": "IRHT witness network and Vienna shelfmark concordance locate Cod. 430 (old Salisb. 404); printed mediation formula corroborated previously. Direct readings of Vienna and Munich still pending.",
+      "previous_findings": [
+        "Note 154 quotes mediante Bonifatio archiepiscopo with Burchard and sublevati. Secondary quotation corroborates the printed reading, not a new manuscript witness. The Worms disclosure remains a separate action."
+      ],
+      "operations_this_pass": {
+        "targeted_search_queries": 2,
+        "direct_image_inspections": 0,
+        "registered_findings": 1
+      }
     },
     {
       "id": 3,
       "name": "Passio maior",
-      "next": "Resolve the elevated writing and abbreviation from the native scan and continue at Quo fit on p.366.",
+      "next": "Native scan for elevated writing; continue p.366–375; compare Paris BnF lat.05278 ff.107r–110r, IRHT exemplaire 125959, Dublin 19375.",
       "status": "open",
-      "attempts": 1,
+      "attempts": 2,
       "sources": [
         "https://digi.vatlib.it/view/MSS_Vat.lat.8565/0373",
-        "https://github.com/nicholaskouns-create/Kiliani/blob/main/docs/assets/vatican/IMG_7160.jpeg"
+        "https://github.com/nicholaskouns-create/Kiliani/blob/main/docs/assets/vatican/IMG_7160.jpeg",
+        "https://legendiers-latins.irht.cnrs.fr/9652",
+        "https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/6953/Joanna-Thornborough-PhD-Thesis.pdf?sequence=6#page=36",
+        "https://legendiers-latins.irht.cnrs.fr/115150",
+        "https://legendiers-latins.irht.cnrs.fr/116411",
+        "https://legendiers-latins.irht.cnrs.fr/118850",
+        "https://geschichtsquellen.de/werk/5446?s=en"
       ],
-      "finding": "Vat.lat.8565 p.366 scan 0373, direct inspection of IMG_7160.jpeg. Provisional normalized opening, / marks line breaks: [S]anctorum certamina [small elevated writing unclear] / quotiens ad memoriam / redeunt totiens ment[em?] / ardore compunctionis / tangunt. Rubric names martyrs separately."
+      "finding": "Direct reinspection of local Vatican p.366 image: main line Sanctorum certamina, no separate martyrum visible in main line; elevated writing still unclear, ending tangunt. IRHT printed/catalogue prologue has martyrum; Thornborough quotes tangent. BHL 4661 catalogue network adds comparison targets.",
+      "previous_findings": [
+        "Vat.lat.8565 p.366 scan 0373, direct inspection of IMG_7160.jpeg. Provisional normalized opening, / marks line breaks: [S]anctorum certamina [small elevated writing unclear] / quotiens ad memoriam / redeunt totiens ment[em?] / ardore compunctionis / tangunt. Rubric names martyrs separately."
+      ],
+      "operations_this_pass": {
+        "targeted_search_queries": 2,
+        "direct_image_inspections": 1,
+        "registered_findings": 3
+      }
     },
     {
       "id": 4,
       "name": "Kilian workshop",
-      "next": "Trace Babin’s footnote and Hämmerle 1922 for a manuscript identifier and distinguish biography from compilation.",
+      "next": "Manuscript inventories, Hämmerle 1922 52pp and Babin footnote; trace actual chronicle identifier, segregate workshop prints.",
       "status": "open",
-      "attempts": 1,
+      "attempts": 2,
       "sources": [
         "https://www.sustb-augsburg.de/ueber-uns/bibliotheksportraet/geschichte/",
-        "https://ubt.opus.hbz-nrw.de/files/1243/Babin_Das_deutsche_Selbstbildnis_im_%2B17.Jahrhundert_28.09.2019.pdf#page=160"
+        "https://ubt.opus.hbz-nrw.de/files/1243/Babin_Das_deutsche_Selbstbildnis_im_%2B17.Jahrhundert_28.09.2019.pdf#page=160",
+        "https://www.wissner.com/stadtlexikon-augsburg/artikel/stadtlexikon/kilian/4388",
+        "https://www.sustb-augsburg.de/recherche-und-service/suchen-und-finden/",
+        "https://www.journals.uchicago.edu/doi/pdf/10.2307/497915#page=25",
+        "https://commons.wikimedia.org/wiki/File:Eigentliche_Abbildungen_Beeder_R%C3%B6mm._Kayserl._wie_auch_der_R%C3%B6m._K%C3%B6nigl._Majest%C3%A4ten_und_dann_s%C3%A4mtlicher_Herren_Chur-Fuersten_dess_H._R%C3%B6m_Reichs_..._Statt_Augsburg_im_Jahr_1689_und_(IA_eigentlicheabbil00heck).pdf",
+        "https://mintmaster.geschichte.lmu.de/17197/Leonhard%C2%A0Heckenauer%C2%A0%281627%E2%80%931705%29"
       ],
-      "finding": "Augsburg library history confirms Georg Christoph’s bequest of family engravings. Babin p.160 points to an ancestral biography. Neither establishes a shelfmark for the whole chronicle."
+      "finding": "Georg Christoph family chronicler confirmed through Augsburg Stadtlexikon and library bequest; manuscript and Hämmerle identifiers targeted. Candidate archive item eigentlicheabbil00heck is 1689–90 court-festival print collection attributed to younger engraver, not probate or family chronicle.",
+      "previous_findings": [
+        "Augsburg library history confirms Georg Christoph’s bequest of family engravings. Babin p.160 points to an ancestral biography. Neither establishes a shelfmark for the whole chronicle."
+      ],
+      "operations_this_pass": {
+        "targeted_search_queries": 2,
+        "direct_image_inspections": 0,
+        "registered_findings": 3
+      }
     },
     {
       "id": 5,
       "name": "Heckenauer household",
-      "next": "Check volume coverage for 1705–06 and index Heggenauer, Heckenauer and Heckhenauer in probate and guardianship series.",
+      "next": "Target elder 1705 and younger 1704 estates separately; Oberpflegamt sibling volumes 1704–06, all three surname variants, 12 July burial, citizenship record; Wolfenbüttel Jacob Wilhelm court appointment, church and household 1705–13; Augsburg Philipp goldsmith records.",
       "status": "open",
-      "attempts": 1,
+      "attempts": 2,
       "sources": [
         "https://www.augsburg.de/fileadmin/user_upload/kultur/stadtarchiv/benutzung_satzung/pdf/201908_Familienforschung_Flyer.pdf#page=2",
-        "https://www.familysearch.org/de/search/catalog/koha:171813"
+        "https://www.familysearch.org/de/search/catalog/koha:171813",
+        "https://recherche-stadtarchiv.augsburg.de/records/7063e906-4e6e-4484-80b7-b840c22e9945",
+        "https://recherche-stadtarchiv.augsburg.de/dls-1/benutzung/personen-und-familienforschung",
+        "https://www.augsburg.de/fileadmin/user_upload/kultur/stadtarchiv/benutzung_satzung/pdf/202308_Familienforschung_Flyer.pdf#page=2",
+        "https://www.augsburg.de/kultur/stadtarchiv-augsburg/aufgaben-und-geschichte",
+        "https://recherche-stadtarchiv.augsburg.de/dls/",
+        "https://mintmaster.geschichte.lmu.de/17197/Leonhard%C2%A0Heckenauer%C2%A0%281627%E2%80%931705%29",
+        "https://mintmaster.geschichte.uni-muenchen.de/14198/Philipp%C2%A0Heckenauer%C2%A0%281671%E2%80%931729%29",
+        "https://mintmaster.geschichte.uni-muenchen.de/14197/Johann%C2%A0Heckenauer%C2%A0%281659%E2%80%931681%29",
+        "https://portraits.hab.de/werk/25679",
+        "https://mintmaster.geschichte.lmu.de/17199/Jacob%C2%A0Wilhelm%C2%A0Heckenauer%C2%A0%281669%E2%80%931738%29",
+        "https://portraits.hab.de/werk/11020"
       ],
-      "finding": "City archive guide lists Pflegschaftsbücher 1435–1780 with gaps. No individual estate entry verified. FamilySearch 171813 direct retrieval unavailable."
+      "finding": "Municipal Oberpflegamt classification, six collateral series and confessional provenance documented. MMLO elder Leonhard has four named sons and burial dated 12 July 1705; Jacob Wilhelm documented at Wolfenbüttel from 1705; Philipp remains an Augsburg goldsmith route. Distinguish elder's 1705 estate from younger engraver's 1704 estate. No estate instrument obtained.",
+      "previous_findings": [
+        "City archive guide lists Pflegschaftsbücher 1435–1780 with gaps. No individual estate entry verified. FamilySearch 171813 direct retrieval unavailable."
+      ],
+      "operations_this_pass": {
+        "targeted_search_queries": 2,
+        "direct_image_inspections": 0,
+        "registered_findings": 5
+      }
     },
     {
       "id": 6,
       "name": "Armorial succession",
-      "next": "Obtain 221.19 document image or detailed record, identify recipient location and succession language.",
+      "next": "Obtain RAA 221.19 image and recipient/location/succession wording; cross-check Veit Kriegsmann and Zimmermann Wappensammlung.",
       "status": "open",
-      "attempts": 1,
+      "attempts": 2,
       "sources": [
-        "https://www.archivinformationssystem.at/archivplansuche.aspx?ID=2475256"
+        "https://www.archivinformationssystem.at/archivplansuche.aspx?ID=2475256",
+        "https://www.augsburg.de/fileadmin/user_upload/kultur/stadtarchiv/benutzung_satzung/pdf/202308_Familienforschung_Flyer.pdf#page=2",
+        "https://www.augsburg.de/buergerservice-rathaus/buergerservice/dienste-a-z/aemterweise/leistungen-stadtarchiv/wappensammlung/",
+        "https://www.augsburg.de/kultur/stadtarchiv-augsburg/veroeffentlichungen-des-stadtarchivs/weitere-publikationen/zimmermann-wappen"
       ],
-      "finding": "Austrian catalogue separates 221.19 Johann Kilian, undated Wappenbrief mit dem Lehenartikel, from 221.20 Veit Kilian dated 1548-05-16. Date distinction settled. Grant text and transmission open."
+      "finding": "RAA 221 official inventory corroborates five separate instruments; 221.19 undated Johann grant distinct from 1548 Veit. Augsburg Zimmermann heraldic index offers separate name-based acquisition route. Original grant succession clause not yet recovered.",
+      "previous_findings": [
+        "Austrian catalogue separates 221.19 Johann Kilian, undated Wappenbrief mit dem Lehenartikel, from 221.20 Veit Kilian dated 1548-05-16. Date distinction settled. Grant text and transmission open."
+      ],
+      "operations_this_pass": {
+        "targeted_search_queries": 2,
+        "direct_image_inspections": 0,
+        "registered_findings": 2
+      }
     },
     {
       "id": 7,
       "name": "Migration",
-      "next": "Check printed list 137 C pp.465–467 against the oath facsimile and Pennsylvania baptismal witnesses, then trace Orange County.",
+      "next": "Compare 137B oath and adjacent Moravian pages for date; Ittlingen 1732 baptism, Lancaster PA marriage and baptism, Orange County NC; distinguish September and October ship records.",
       "status": "open",
-      "attempts": 1,
+      "attempts": 2,
       "sources": [
-        "https://books.google.com/books/about/Pennsylvania_German_Pioneers.html?id=yjV5AAAAMAAJ"
+        "https://books.google.com/books/about/Pennsylvania_German_Pioneers.html?id=yjV5AAAAMAAJ",
+        "https://www.pa.gov/agencies/phmc/pa-state-archives/research-online/research-guides/ships-passenger-lists",
+        "https://d-nb.info/368337006/04#page=4",
+        "https://static.libnet.info/frontend-images/pdfs/acpl/Genealogy/Pennsylvania_German_Passenger_Lists_Handout.pdf#page=1",
+        "https://nicholaskouns-create.github.io/Kiliani/assets/family/migration/Dragon-1749-List-137C-p465.jpg",
+        "https://nicholaskouns-create.github.io/Kiliani/assets/family/migration/Dragon-1749-List-137C-p466.jpg",
+        "https://nicholaskouns-create.github.io/Kiliani/assets/family/migration/Dragon-1749-List-137C-p467-Michael-Killian.jpg",
+        "https://dlg.usg.edu/record/hathi_hathidl_miu01-000315892",
+        "https://hdl.handle.net/2027/mdp.39015040766415",
+        "https://nicholaskouns-create.github.io/Kiliani/assets/family/migration/Friedland-Diary-1789-p2291.jpg"
       ],
-      "finding": "Printed contents distinguish Dragon entries on 26 September 1749 p.465 and 17 October p.481. The latter must not be merged with the September list. Signature not verified this pass."
+      "finding": "Three 137C facsimile pages directly inspected and deposited: Michael name and cross mark on printed p.467; not autograph, exact final vowel in surname uncertain. Philadelphia 26 Sep 1749 entry, distinct October voyage. Fourth scan Moravian edition p.2291 records widow Anna Gertraut and Samuel Fockel marriage on Aug 2; year/context must be verified on adjacent pages. Four images saved at original resolution with SHA-256 and Git blob identity verified.",
+      "previous_findings": [
+        "Printed contents distinguish Dragon entries on 26 September 1749 p.465 and 17 October p.481. The latter must not be merged with the September list. Signature not verified this pass."
+      ],
+      "operations_this_pass": {
+        "targeted_search_queries": 2,
+        "direct_image_inspections": 4,
+        "registered_findings": 3
+      }
     },
     {
       "id": 8,
       "name": "Fiscal continuity",
-      "next": "Check later Würzburg confirmations using both modern district names and compare D_Arn 069 to the 923 text.",
+      "next": "Later Würzburg charter regesta and original 889 and 923 fiscal wording using Gollachgau and Werngau variants; keep 807 exchange separate.",
       "status": "open",
-      "attempts": 1,
+      "attempts": 2,
       "sources": [
         "https://francia.ahlfeldt.se/page/documents/433",
-        "https://nicholaskouns-create.github.io/Kiliani/assets/patrimonium/rights-transmission.json"
+        "https://nicholaskouns-create.github.io/Kiliani/assets/patrimonium/rights-transmission.json",
+        "https://www.leo-bw.de/en/web/guest/detail-gis/-/Detail/details/DOKUMENT/labw_wub/130/Kaiser%2BKarl%2Bder%2BGro%C3%9Fe%2Bbest%C3%A4tigt%2Bden%2BTausch%2Bvon%2BG%C3%BCtern%2Bim%2BGollach-%2Bund%2BTaubergau%2Bzwischen%2Bdem%2BBischof%2BAgilward%2Bvon%2BW%C3%BCrzbu",
+        "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf"
       ],
-      "finding": "Regnum Francorum D_Arn 069 indexes Gollahgevui as Gollachgau and Uueringeuui as Werngau. These are search forms, not evidence of later disposition. Kiliani concordance records both as omitted."
+      "finding": "807 Gollachgau/Taubergau property exchange retrieved at regest level, distinct from tithe/fiscal rights. Later disposition of Gollachgau and Werngau still open.",
+      "previous_findings": [
+        "Regnum Francorum D_Arn 069 indexes Gollahgevui as Gollachgau and Uueringeuui as Werngau. These are search forms, not evidence of later disposition. Kiliani concordance records both as omitted."
+      ],
+      "operations_this_pass": {
+        "targeted_search_queries": 2,
+        "direct_image_inspections": 0,
+        "registered_findings": 1
+      }
     }
-  ]
+  ],
+  "last_pass": {
+    "published_findings": 21,
+    "register_total": 30,
+    "original_resolution_images": 4,
+    "operation_count_scope": "Two dedicated search queries per track; additional joint searches and lookups not counted in this field. Direct inspections count one Vatican image and four recovered facsimile files.",
+    "scanner": {
+      "revision": "40f407b3c1f54aea0adbaf57adf690fb51db50db",
+      "candidates": 22,
+      "attempted_unavailable": [
+        "00077217bsb",
+        "11429440bsb",
+        "11254368bsb",
+        "passionesvitaequesanctorum3",
+        "pennsylvaniagerm43stra"
+      ],
+      "catalogue_match": "eigentlicheabbil00heck — court-festival prints, not estate",
+      "excluded": "gov.uscourts.flmd.451728 — unrelated modern-litigation identifier",
+      "remaining": "pending"
+    }
+  }
 }
