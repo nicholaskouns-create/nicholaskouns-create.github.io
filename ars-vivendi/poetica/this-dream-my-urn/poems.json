@@ -2154,7 +2154,17 @@
       "part": "The Lamentation",
       "source_page": "18",
       "proof_family": "PROVENANCE",
-      "match_type": "title-only; text identity not established"
+      "match_type": "title match; distinct text confirmed",
+      "source_document": "https://docs.google.com/document/d/1kqPBDCcHoWN5OiR6as-TkMbsqEPZQgfXKgRXRuBkWys",
+      "source_part": "The Lamentation",
+      "source_ordinal": 19,
+      "source_body_sha256": "c35879658da2e07ae85ccda3a3d950aa2092ce7ac438392e1a6e84c54249ed89",
+      "urn_body_sha256": "20728715abd892c2e46723a397c29eef56fb08c4609cab7b2c8e8cfd00542c54",
+      "urn_word_count": 65,
+      "songs_word_count": 63,
+      "shared_distinct_words": 13,
+      "union_distinct_words": 88,
+      "lexical_jaccard": 0.14772727272727273
     },
     {
       "poem_id": "urn-071",
@@ -2163,7 +2173,17 @@
       "part": "The Lamentation",
       "source_page": "16",
       "proof_family": "FIXED_POINT",
-      "match_type": "title-only; text identity not established"
+      "match_type": "title match; distinct text confirmed",
+      "source_document": "https://docs.google.com/document/d/1kqPBDCcHoWN5OiR6as-TkMbsqEPZQgfXKgRXRuBkWys",
+      "source_part": "The Lamentation",
+      "source_ordinal": 16,
+      "source_body_sha256": "e1bb24c9d3bd910e298a49a4056293c63e3b757794078e670669521c83c0614f",
+      "urn_body_sha256": "f7d55da0fbabb357338cc24625e5d9245bf6b538d737bfa1a3a7ad87d85b10e1",
+      "urn_word_count": 107,
+      "songs_word_count": 65,
+      "shared_distinct_words": 18,
+      "union_distinct_words": 102,
+      "lexical_jaccard": 0.17647058823529413
     }
   ]
 }

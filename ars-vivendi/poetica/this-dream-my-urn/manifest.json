@@ -14,16 +14,16 @@
       "bytes": 73426
     },
     "index.html": {
-      "sha256": "6ce88cdd0420b2cee1ed635ff40ff01c23698d0c1430d949c33cdfdfe1e5cd23",
-      "bytes": 104363
+      "sha256": "3ad54f989c2f28893e41cf5c865287dad4e2fcc848a7297af9acd9b959637314",
+      "bytes": 107268
     },
     "nexus-collation.json": {
-      "sha256": "4f17ae2477c81220a0964a2b547d2f019f59f79ae6b1f0709de07f192a0bcfb6",
-      "bytes": 778
+      "sha256": "9a515e193b4bfaf43c36363d51698ee6070ea85378255ee8a1634a4d05bbff1d",
+      "bytes": 3138
     },
     "poems.json": {
-      "sha256": "d8095c29e842f1a1bb94657649a5017a49cb7a0c1f0f5ec46085b4fcfb3c63b3",
-      "bytes": 142643
+      "sha256": "9c41ed7ede81f05e01e07714e28f9f0b5861aa3e2831beb27d242d6270756dcf",
+      "bytes": 143711
     },
     "poems.tei.xml": {
       "sha256": "cfd64201950edc2936788ac10b39d8d48873ea161cf6b8db602b56a47e272a59",
