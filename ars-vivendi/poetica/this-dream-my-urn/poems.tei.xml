@@ -1,0 +1,3723 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>This Dream, My Urn</title>
+        <author>Nick Kouns</author>
+      </titleStmt>
+      <publicationStmt>
+        <p>Ars Vivendi · Ars Poetica. Copyright © 2024 Nick Kouns.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Book Edit 2, Songs From the Ruins.pdf · 72 pages · SHA-256 9022f538730b9b49bc0ed47fbd320c51f06fb2a924a53a44041da6597db1f18a</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <p>Transcription from PDF text layer; source retained without modification. Page layout and PDF line wrapping may differ. Contents list ends at 98; body contains 100. Repeated titles are independent witnesses. No text rewritten.</p>
+    </encodingDesc>
+  </teiHeader>
+  <text>
+    <front>
+      <div type="foreword">
+        <head>Foreword by Nick Kouns</head>
+        <p>In a way, this book is a mirror, a collection of fragments that refuse to stay still. It’s been years in the making, not just in the
+lines of the poetry itself but in the emotions, memories, and countless moments that shaped my life. Every poem, every
+stanza is a glimpse into the reflection that keeps shifting, much like the restlessness inside me.</p>
+        <p>When I started writing This Dream, My Urn, I didn’t know it would take this shape. Honestly, I didn’t know I’d be able to finish
+it at all, let alone stitch together a hundred poems that somehow map out my personal geography. But here it is—a collection
+that spans years, pulling pieces from memory and silence, binding them with light and dust, breath and shadow.</p>
+        <p>The book begins with Knowing, a chapter where every poem feels like an exhalation. I had to catch my breath writing them
+—each piece feels like a pulse. You’ll find stark language here, but it’s the kind of starkness that holds something back, just
+enough space for readers to slip in their own lives. It’s what I’ve always tried to do—invite you in, leave a trace of myself,
+and let you leave with something entirely your own.</p>
+        <p>Then there’s Memory. This chapter—well, it’s probably the hardest to read, not because of the words themselves but
+because of what they mean to me. It’s layered, spare, the way memory itself fades and sharpens at will. Poems like This
+Storm, My Mind and This Forgetting, My Body make me feel like I’m standing at a window, watching the past roll through,
+while the wind outside keeps shifting everything just enough that nothing can be held onto. That might be why I wrote it the
+way I did—lean and unburdened by too much explanation. Sometimes, it’s better to leave the edges ragged.</p>
+        <p>Becoming is where things change. You can feel it, in the rhythm, in the shift of breath between lines. There’s a lot in this
+chapter about transformation—not just in a physical sense, but the way life changes you over time, how silence becomes
+part of the body and how memory carves into skin. It’s a chapter that moves. There’s no way to sit still with it.</p>
+        <p>The following chapters—Moments That Vanish and Breath, Light, and Dust—are the heart of this book. They’re where my
+voice is strongest, where the spare precision I’ve always aimed for finally finds its form. You’ll notice the tight enjambment,
+the way each line leans into the next, carrying you through without letting you settle too comfortably. The poems demand
+attention, but not in a loud way—they just won’t let you look away.</p>
+        <p>The later chapters, especially Fractals and Unknown Unknowns, let me play with perspective, with subtle personification that
+creeps in quietly. I wanted these poems to feel like they were leading somewhere, even if you didn’t know where, and they
+do. They leave just enough room for your own breath to mix with mine.</p>
+        <p>The final poem, in a way, is an ending without being one at all. It circles back, opens a new door, and I think that’s what this
+whole book does. It’s a kind of release, but it’s also a reminder that I’ve been writing these lines for decades, long before I
+put them on paper.</p>
+        <p>Ultimately, This Dream, My Urn isn’t for anyone but me, and that’s the truth. It’s therapy. It’s hope. It’s despair. It’s love. It’s a
+way to make sense of the years I’ve lived through and, in some ways, to come to terms with the man I’ve become. You’ll see
+the fingerprints of loss and heartbreak, but also light, healing, and a deep sense of knowing that none of this was ever about
+me at all.</p>
+        <p>This book is a body of work that holds itself steady, even when I can’t. It’s my echo, my breath, my vanishing, my light. And if
+you see a little of yourself in its pages, then maybe, just maybe, it’ll feel like coming home.</p>
+      </div>
+    </front>
+    <body>
+      <div type="chapter" n="1" xml:id="chapter-01">
+        <head>Knowing</head>
+        <div type="poem" n="1" xml:id="urn-001" corresp="source.pdf#page=7">
+          <head>This Silence, My Breath</head>
+          <pb n="7" facs="source.pdf#page=7" />
+          <lg>
+            <l>The air gathers—</l>
+            <l>I cannot hold it longer,</l>
+            <l>its weight presses down</l>
+            <l>like a name I forgot to say.</l>
+          </lg>
+          <lg>
+            <l>Each breath a step,</l>
+            <l>each step a pull,</l>
+            <l>leading me to the edge</l>
+            <l>where silence waits.</l>
+          </lg>
+          <lg>
+            <l>Time spills through my chest,</l>
+            <l>empty hands tracing a map</l>
+            <l>to nowhere,</l>
+            <l>to this silence, my breath.</l>
+          </lg>
+          <lg>
+            <l>Still, the breath comes,</l>
+            <l>slow as gravity,</l>
+            <l>and the silence whispers</l>
+            <l>of things left unsaid.</l>
+          </lg>
+        </div>
+        <div type="poem" n="2" xml:id="urn-002" corresp="source.pdf#page=7">
+          <head>This Sky, My Reflection</head>
+          <pb n="7" facs="source.pdf#page=7" />
+          <lg>
+            <l>The sky cracks open</l>
+            <l>like a mirror,</l>
+            <l>its shards fall,</l>
+            <l>scatter across the wind.</l>
+          </lg>
+          <lg>
+            <l>I see myself in pieces—</l>
+            <l>fragmented clouds,</l>
+            <l>too distant,</l>
+            <l>too far to hold.</l>
+          </lg>
+          <lg>
+            <l>Each reflection,</l>
+            <l>a shadow of what I was,</l>
+            <l>or will be,</l>
+            <l>or something in between.</l>
+          </lg>
+          <lg>
+            <l>I reach,</l>
+            <l>but the sky holds me apart,</l>
+          </lg>
+          <pb n="8" facs="source.pdf#page=8" />
+          <lg>
+            <l>its silence a reminder</l>
+            <l>that I am still grounded.</l>
+          </lg>
+        </div>
+        <div type="poem" n="3" xml:id="urn-003" corresp="source.pdf#page=8">
+          <head>This Absence, My Hands</head>
+          <pb n="8" facs="source.pdf#page=8" />
+          <lg>
+            <l>My hands are empty,</l>
+            <l>weighted by the absence</l>
+            <l>of all I never touched,</l>
+            <l>of all I’ve lost.</l>
+          </lg>
+          <lg>
+            <l>They tremble with memory,</l>
+            <l>each line a story</l>
+            <l>of things unheld,</l>
+            <l>the shape of nothing.</l>
+          </lg>
+          <lg>
+            <l>Still, I reach,</l>
+            <l>my fingers grasp the air,</l>
+            <l>find no purchase</l>
+            <l>in the space between moments.</l>
+          </lg>
+          <lg>
+            <l>This absence—</l>
+            <l>a weight without form,</l>
+            <l>marking me</l>
+            <l>with what is gone.</l>
+          </lg>
+        </div>
+        <div type="poem" n="4" xml:id="urn-004" corresp="source.pdf#page=8">
+          <head>This Thought, My Pulse</head>
+          <pb n="8" facs="source.pdf#page=8" />
+          <lg>
+            <l>A pulse rises—</l>
+            <l>a thought unspoken,</l>
+            <l>flickering like a shadow</l>
+            <l>in the dark.</l>
+          </lg>
+          <lg>
+            <l>It stumbles through the hours,</l>
+            <l>a beat I cannot follow,</l>
+            <l>lost between the seconds</l>
+            <l>I failed to count.</l>
+          </lg>
+          <lg>
+            <l>Each pulse holds a memory,</l>
+            <l>each memory a thread,</l>
+            <l>unraveling into something</l>
+            <l>I cannot grasp.</l>
+          </lg>
+          <pb n="9" facs="source.pdf#page=9" />
+          <lg>
+            <l>Still, it beats,</l>
+            <l>a rhythm in the silence,</l>
+            <l>a pulse of knowing</l>
+            <l>that never rests.</l>
+          </lg>
+        </div>
+        <div type="poem" n="5" xml:id="urn-005" corresp="source.pdf#page=9">
+          <head>This Shadow, My Breath</head>
+          <pb n="9" facs="source.pdf#page=9" />
+          <lg>
+            <l>I breathe in the shadow</l>
+            <l>of words unspoken,</l>
+            <l>each breath a pause,</l>
+            <l>each pause an echo.</l>
+          </lg>
+          <lg>
+            <l>It holds its breath with mine,</l>
+            <l>silent as the air</l>
+            <l>between two strangers</l>
+            <l>who have forgotten their names.</l>
+          </lg>
+          <lg>
+            <l>I linger,</l>
+            <l>as if the silence knows</l>
+            <l>a secret I’ve misplaced,</l>
+            <l>a truth I cannot bear.</l>
+          </lg>
+          <lg>
+            <l>Still, I breathe,</l>
+            <l>my shadow breathing too,</l>
+            <l>and we both measure time</l>
+            <l>in the spaces between.</l>
+          </lg>
+        </div>
+        <div type="poem" n="6" xml:id="urn-006" corresp="source.pdf#page=9">
+          <head>This Darkness, My Thread</head>
+          <pb n="9" facs="source.pdf#page=9" />
+          <lg>
+            <l>A thread unwinds</l>
+            <l>in the darkness,</l>
+            <l>each turn a knot,</l>
+            <l>each knot a promise.</l>
+          </lg>
+          <lg>
+            <l>It pulls me closer</l>
+            <l>to where the night begins,</l>
+            <l>its hands unseen,</l>
+            <l>but steady.</l>
+          </lg>
+          <lg>
+            <l>I follow,</l>
+            <l>though I do not know the way,</l>
+            <l>the thread tightens,</l>
+            <l>leading me forward.</l>
+          </lg>
+          <pb n="10" facs="source.pdf#page=10" />
+          <lg>
+            <l>In this darkness,</l>
+            <l>I find my thread,</l>
+            <l>and with it,</l>
+            <l>a path I had forgotten to walk.</l>
+          </lg>
+        </div>
+        <div type="poem" n="7" xml:id="urn-007" corresp="source.pdf#page=10">
+          <head>This Flame, My Memory</head>
+          <pb n="10" facs="source.pdf#page=10" />
+          <lg>
+            <l>The flame flickers—</l>
+            <l>its light a memory,</l>
+            <l>its warmth a whisper</l>
+            <l>of something long gone.</l>
+          </lg>
+          <lg>
+            <l>I reach for it,</l>
+            <l>though I know it will fade,</l>
+            <l>the glow too fragile</l>
+            <l>to stay.</l>
+          </lg>
+          <lg>
+            <l>But still, I grasp,</l>
+            <l>my fingers brush the light,</l>
+            <l>and for a moment,</l>
+            <l>I remember.</l>
+          </lg>
+          <lg>
+            <l>The flame dies,</l>
+            <l>but the warmth lingers,</l>
+            <l>a trace of something</l>
+            <l>that refuses to leave.</l>
+          </lg>
+        </div>
+        <div type="poem" n="8" xml:id="urn-008" corresp="source.pdf#page=10">
+          <head>This Year, My Fingers</head>
+          <pb n="10" facs="source.pdf#page=10" />
+          <lg>
+            <l>Time slips,</l>
+            <l>falls through my fingers—</l>
+            <l>each year a ghost</l>
+            <l>I could not hold.</l>
+          </lg>
+          <lg>
+            <l>I trace the lines it left behind,</l>
+            <l>marks on my skin,</l>
+            <l>etched by days</l>
+            <l>I did not notice passing.</l>
+          </lg>
+          <lg>
+            <l>Still, the years fall,</l>
+            <l>and I watch them drift,</l>
+          </lg>
+          <pb n="11" facs="source.pdf#page=11" />
+          <lg>
+            <l>wondering when they began</l>
+            <l>and when they will return.</l>
+          </lg>
+          <lg>
+            <l>In my hands,</l>
+            <l>I feel the weight of time,</l>
+            <l>each year a thread</l>
+            <l>that I cannot untangle.</l>
+          </lg>
+        </div>
+        <div type="poem" n="9" xml:id="urn-009" corresp="source.pdf#page=11">
+          <head>This Light, My Choice</head>
+          <pb n="11" facs="source.pdf#page=11" />
+          <lg>
+            <l>The light waits—</l>
+            <l>I stand on the edge,</l>
+            <l>its pull a quiet hum</l>
+            <l>against the dark.</l>
+          </lg>
+          <lg>
+            <l>I must choose—</l>
+            <l>to step into its reach,</l>
+            <l>or turn away</l>
+            <l>into shadow.</l>
+          </lg>
+          <lg>
+            <l>Each step,</l>
+            <l>a fracture of what I knew,</l>
+            <l>each choice a path</l>
+            <l>I cannot retrace.</l>
+          </lg>
+          <lg>
+            <l>The light calls,</l>
+            <l>but the shadow holds me still,</l>
+            <l>its silence a reminder</l>
+            <l>that choices are always breaking.</l>
+          </lg>
+        </div>
+        <div type="poem" n="10" xml:id="urn-010" corresp="source.pdf#page=11">
+          <head>This Edge, My Unraveling</head>
+          <pb n="11" facs="source.pdf#page=11" />
+          <lg>
+            <l>The edge approaches,</l>
+            <l>sharp and clear,</l>
+            <l>a line I must cross</l>
+            <l>but do not understand.</l>
+          </lg>
+          <lg>
+            <l>It unravels beneath me,</l>
+            <l>each step pulling at the thread</l>
+            <l>of what I thought I knew,</l>
+            <l>of what I thought I was.</l>
+          </lg>
+          <pb n="12" facs="source.pdf#page=12" />
+          <lg>
+            <l>I step forward,</l>
+            <l>and with each step,</l>
+            <l>the thread tightens,</l>
+            <l>then loosens,</l>
+            <l>falling away like the air.</l>
+          </lg>
+          <lg>
+            <l>At the edge,</l>
+            <l>I find my unraveling—</l>
+            <l>not as a loss,</l>
+            <l>but as a becoming</l>
+            <l>I did not see before.</l>
+          </lg>
+          <lg>
+            <l>The horizon stretches wide,</l>
+            <l>opening like a door</l>
+            <l>I had kept closed,</l>
+            <l>its frame bending,</l>
+            <l>its lock breaking with my breath.</l>
+          </lg>
+          <lg>
+            <l>Still, I stand,</l>
+            <l>each step another falling stitch,</l>
+            <l>and with every step,</l>
+            <l>the edges soften,</l>
+            <l>the unraveling turns to light.</l>
+          </lg>
+        </div>
+      </div>
+      <div type="chapter" n="2" xml:id="chapter-02">
+        <head>Memory</head>
+        <div type="poem" n="11" xml:id="urn-011" corresp="source.pdf#page=12">
+          <head>This Past, My Echo</head>
+          <pb n="12" facs="source.pdf#page=12" />
+          <lg>
+            <l>The past echoes—</l>
+            <l>a voice I once knew,</l>
+            <l>soft as a whisper</l>
+            <l>that fades but never ends.</l>
+          </lg>
+          <lg>
+            <l>It circles back,</l>
+            <l>calling through walls</l>
+            <l>I built to hold it,</l>
+            <l>but still, it slips through.</l>
+          </lg>
+          <lg>
+            <l>I follow the sound,</l>
+            <l>finding pieces of myself</l>
+            <l>scattered in the corners,</l>
+            <l>forgotten but waiting.</l>
+          </lg>
+          <pb n="13" facs="source.pdf#page=13" />
+          <lg>
+            <l>Each echo grows quieter,</l>
+            <l>until I am left</l>
+            <l>with the silence</l>
+            <l>of what I never remembered.</l>
+          </lg>
+        </div>
+        <div type="poem" n="12" xml:id="urn-012" corresp="source.pdf#page=13">
+          <head>This Coat, My Years</head>
+          <pb n="13" facs="source.pdf#page=13" />
+          <lg>
+            <l>The years wear me</l>
+            <l>like a coat I never fit,</l>
+            <l>too heavy,</l>
+            <l>yet never enough.</l>
+          </lg>
+          <lg>
+            <l>They drape over my shoulders,</l>
+            <l>pulling me down</l>
+            <l>into the weight</l>
+            <l>of all I tried to shed.</l>
+          </lg>
+          <lg>
+            <l>Still, I wear them,</l>
+            <l>each stitch a reminder</l>
+            <l>of what I carried</l>
+            <l>and could not discard.</l>
+          </lg>
+          <lg>
+            <l>The years stretch on,</l>
+            <l>a fabric worn thin</l>
+            <l>by time,</l>
+            <l>but still clinging to my skin.</l>
+          </lg>
+        </div>
+        <div type="poem" n="13" xml:id="urn-013" corresp="source.pdf#page=13">
+          <head>This Storm, My Mind</head>
+          <pb n="13" facs="source.pdf#page=13" />
+          <lg>
+            <l>A storm brews</l>
+            <l>in the quiet corners</l>
+            <l>of my mind,</l>
+            <l>whispers turn to wind.</l>
+          </lg>
+          <lg>
+            <l>Clouds gather,</l>
+            <l>each thought a thread</l>
+            <l>pulling the sky taut</l>
+            <l>until it breaks.</l>
+          </lg>
+          <lg>
+            <l>The storm crashes,</l>
+            <l>unfolds into the air,</l>
+            <l>and I am caught</l>
+            <l>in the rain of my own making.</l>
+          </lg>
+          <pb n="14" facs="source.pdf#page=14" />
+          <lg>
+            <l>Still, it clears,</l>
+            <l>leaving behind</l>
+            <l>a sky washed clean</l>
+            <l>but stained at the edges.</l>
+          </lg>
+        </div>
+        <div type="poem" n="14" xml:id="urn-014" corresp="source.pdf#page=14">
+          <head>This Time, My Hands</head>
+          <pb n="14" facs="source.pdf#page=14" />
+          <lg>
+            <l>Time spills from my hands—</l>
+            <l>I try to hold it,</l>
+            <l>but it slips through,</l>
+            <l>unraveling in seconds.</l>
+          </lg>
+          <lg>
+            <l>Each moment is a grain,</l>
+            <l>falling fast,</l>
+            <l>and I cannot catch them all</l>
+            <l>before they disappear.</l>
+          </lg>
+          <lg>
+            <l>Still, I try—</l>
+            <l>my fingers clutch the air,</l>
+            <l>grasping at time</l>
+            <l>as if it would stay.</l>
+          </lg>
+          <lg>
+            <l>But time moves,</l>
+            <l>and my hands are empty,</l>
+            <l>left with only</l>
+            <l>the shadow of what was.</l>
+          </lg>
+        </div>
+        <div type="poem" n="15" xml:id="urn-015" corresp="source.pdf#page=14">
+          <head>This Silence, My Moment</head>
+          <pb n="14" facs="source.pdf#page=14" />
+          <lg>
+            <l>In the silence,</l>
+            <l>I find the moment—</l>
+            <l>a pause that holds</l>
+            <l>more weight than words.</l>
+          </lg>
+          <lg>
+            <l>It lingers between breaths,</l>
+            <l>settling into the space</l>
+            <l>where memory falters</l>
+            <l>and truth remains.</l>
+          </lg>
+          <lg>
+            <l>Each second stretches,</l>
+            <l>a thread of time</l>
+          </lg>
+          <pb n="15" facs="source.pdf#page=15" />
+          <lg>
+            <l>unbroken by the noise</l>
+            <l>that never reaches.</l>
+          </lg>
+          <lg>
+            <l>I sit with it,</l>
+            <l>this silence,</l>
+            <l>and it holds me</l>
+            <l>until the moment fades.</l>
+          </lg>
+        </div>
+        <div type="poem" n="16" xml:id="urn-016" corresp="source.pdf#page=15">
+          <head>This Light, My Breath</head>
+          <pb n="15" facs="source.pdf#page=15" />
+          <lg>
+            <l>Light gathers,</l>
+            <l>breaks through the air</l>
+            <l>in fragile beams</l>
+            <l>that stretch toward me.</l>
+          </lg>
+          <lg>
+            <l>I breathe in its warmth,</l>
+            <l>let it fill the spaces</l>
+            <l>where darkness</l>
+            <l>once lingered too long.</l>
+          </lg>
+          <lg>
+            <l>Each breath feels lighter,</l>
+            <l>as if the light could carry</l>
+            <l>the weight</l>
+            <l>I forgot I was holding.</l>
+          </lg>
+          <lg>
+            <l>Still, the light moves,</l>
+            <l>flickers out of reach,</l>
+            <l>and I am left</l>
+            <l>with the breath it touched.</l>
+          </lg>
+        </div>
+        <div type="poem" n="17" xml:id="urn-017" corresp="source.pdf#page=15">
+          <head>This Shadow, My Memory</head>
+          <pb n="15" facs="source.pdf#page=15" />
+          <lg>
+            <l>A shadow passes—</l>
+            <l>its form familiar,</l>
+            <l>but distant,</l>
+            <l>like a memory I can’t place.</l>
+          </lg>
+          <lg>
+            <l>It follows me,</l>
+            <l>though I never asked it to,</l>
+            <l>tracing the outline</l>
+            <l>of what I thought I forgot.</l>
+          </lg>
+          <pb n="16" facs="source.pdf#page=16" />
+          <lg>
+            <l>Each step it grows longer,</l>
+            <l>stretching into the past,</l>
+            <l>and I find myself</l>
+            <l>lost in its shape.</l>
+          </lg>
+          <lg>
+            <l>Still, the shadow holds</l>
+            <l>its place beside me,</l>
+            <l>silent and steady</l>
+            <l>as I walk through time.</l>
+          </lg>
+        </div>
+        <div type="poem" n="18" xml:id="urn-018" corresp="source.pdf#page=16">
+          <head>This Forgetting, My Body</head>
+          <pb n="16" facs="source.pdf#page=16" />
+          <lg>
+            <l>I forget the weight</l>
+            <l>of what I carried,</l>
+            <l>and my body moves</l>
+            <l>as if lighter, unburdened.</l>
+          </lg>
+          <lg>
+            <l>But the forgetting</l>
+            <l>is a trick—</l>
+            <l>the weight lingers,</l>
+            <l>hidden beneath my skin.</l>
+          </lg>
+          <lg>
+            <l>Each step reminds me</l>
+            <l>of what I tried to leave behind,</l>
+            <l>the heaviness buried</l>
+            <l>in the muscles and bones.</l>
+          </lg>
+          <lg>
+            <l>Still, I walk,</l>
+            <l>carrying the forgetting</l>
+            <l>as if it were enough</l>
+            <l>to lighten my load.</l>
+          </lg>
+        </div>
+        <div type="poem" n="19" xml:id="urn-019" corresp="source.pdf#page=16">
+          <head>This Space, My Self</head>
+          <pb n="16" facs="source.pdf#page=16" />
+          <lg>
+            <l>The space between</l>
+            <l>what I was</l>
+            <l>and what I am</l>
+            <l>stretches wide.</l>
+          </lg>
+          <lg>
+            <l>I try to fill it,</l>
+            <l>but the edges</l>
+            <l>are too far to touch,</l>
+            <l>too vast to know.</l>
+          </lg>
+          <pb n="17" facs="source.pdf#page=17" />
+          <lg>
+            <l>Each step feels smaller,</l>
+            <l>the space growing larger</l>
+            <l>until I am</l>
+            <l>but a flicker in its expanse.</l>
+          </lg>
+          <lg>
+            <l>Still, I stand</l>
+            <l>in the center,</l>
+            <l>trying to find myself</l>
+            <l>in all that was left behind.</l>
+          </lg>
+        </div>
+        <div type="poem" n="20" xml:id="urn-020" corresp="source.pdf#page=17">
+          <head>This Breath, My Distance</head>
+          <pb n="17" facs="source.pdf#page=17" />
+          <lg>
+            <l>The air between us thickens,</l>
+            <l>each breath a widening stretch,</l>
+            <l>a distance measured not in miles</l>
+            <l>but in moments lost to silence.</l>
+          </lg>
+          <lg>
+            <l>I reach across the space,</l>
+            <l>fingers grasping for a pulse</l>
+            <l>that fades with each passing word,</l>
+            <l>each breath slipping farther away.</l>
+          </lg>
+          <lg>
+            <l>Still, the air holds me back,</l>
+            <l>a weight that presses down,</l>
+            <l>and I wonder if this distance</l>
+            <l>was always there, unseen.</l>
+          </lg>
+          <lg>
+            <l>In the space between our breaths,</l>
+            <l>I find the truth—</l>
+            <l>not in what is spoken,</l>
+            <l>but in what has quietly gone.</l>
+          </lg>
+        </div>
+      </div>
+      <div type="chapter" n="3" xml:id="chapter-03">
+        <head>Becoming</head>
+        <div type="poem" n="21" xml:id="urn-021" corresp="source.pdf#page=17">
+          <head>This Body, My Silence</head>
+          <pb n="17" facs="source.pdf#page=17" />
+          <lg>
+            <l>The body speaks</l>
+            <l>in silence,</l>
+            <l>each breath a quiet word</l>
+            <l>of what it remembers.</l>
+          </lg>
+          <pb n="18" facs="source.pdf#page=18" />
+          <lg>
+            <l>It moves slowly,</l>
+            <l>each step a conversation</l>
+            <l>with the ground,</l>
+            <l>a whisper to the air.</l>
+          </lg>
+          <lg>
+            <l>I listen,</l>
+            <l>but the language is foreign,</l>
+            <l>a code I’ve yet to break</l>
+            <l>with the passing of years.</l>
+          </lg>
+          <lg>
+            <l>Still, the body becomes,</l>
+            <l>in silence and in motion,</l>
+            <l>transforming itself</l>
+            <l>in ways I do not yet understand.</l>
+          </lg>
+        </div>
+        <div type="poem" n="22" xml:id="urn-022" corresp="source.pdf#page=18">
+          <head>This Heartbeat, My Turning</head>
+          <pb n="18" facs="source.pdf#page=18" />
+          <lg>
+            <l>The heart turns,</l>
+            <l>not like a clock,</l>
+            <l>but like a river—</l>
+            <l>slow, steady, relentless.</l>
+          </lg>
+          <lg>
+            <l>It carves through the days,</l>
+            <l>shaping the land,</l>
+            <l>changing the face of time</l>
+            <l>with every pulse.</l>
+          </lg>
+          <lg>
+            <l>I follow its course,</l>
+            <l>sometimes willingly,</l>
+            <l>sometimes as a passenger</l>
+            <l>pulled by currents unseen.</l>
+          </lg>
+          <lg>
+            <l>But still, it turns,</l>
+            <l>this heartbeat,</l>
+            <l>leading me toward a horizon</l>
+            <l>I cannot yet see.</l>
+          </lg>
+        </div>
+        <div type="poem" n="23" xml:id="urn-023" corresp="source.pdf#page=18">
+          <head>This Memory, My Breath</head>
+          <pb n="18" facs="source.pdf#page=18" />
+          <lg>
+            <l>Memory moves like breath,</l>
+            <l>in and out,</l>
+            <l>a rhythm we do not control</l>
+            <l>but cannot escape.</l>
+          </lg>
+          <pb n="19" facs="source.pdf#page=19" />
+          <lg>
+            <l>Each inhale brings the past,</l>
+            <l>a flicker of a moment</l>
+            <l>too small to name</l>
+            <l>but heavy enough to carry.</l>
+          </lg>
+          <lg>
+            <l>And with each exhale,</l>
+            <l>we release it,</l>
+            <l>letting go of what was,</l>
+            <l>only to pull it back again.</l>
+          </lg>
+          <lg>
+            <l>Still, we breathe,</l>
+            <l>this memory and I,</l>
+            <l>locked in a dance</l>
+            <l>that has no end.</l>
+          </lg>
+        </div>
+        <div type="poem" n="24" xml:id="urn-024" corresp="source.pdf#page=19">
+          <head>This Reflection, My Stranger</head>
+          <pb n="19" facs="source.pdf#page=19" />
+          <lg>
+            <l>I look and see</l>
+            <l>a stranger in the glass—</l>
+            <l>familiar in shape,</l>
+            <l>but distant in knowing.</l>
+          </lg>
+          <lg>
+            <l>The reflection speaks,</l>
+            <l>its voice my own,</l>
+            <l>but the words are hollow,</l>
+            <l>an echo of someone else’s life.</l>
+          </lg>
+          <lg>
+            <l>Still, I listen,</l>
+            <l>wondering if this stranger</l>
+            <l>is becoming me,</l>
+            <l>or if I am fading into it.</l>
+          </lg>
+          <lg>
+            <l>We stare,</l>
+            <l>this reflection and I,</l>
+            <l>both waiting for the other</l>
+            <l>to speak the truth.</l>
+          </lg>
+        </div>
+        <div type="poem" n="25" xml:id="urn-025" corresp="source.pdf#page=19">
+          <head>This Time, My Fold</head>
+          <pb n="19" facs="source.pdf#page=19" />
+          <lg>
+            <l>Time folds upon itself,</l>
+            <l>a crease in the fabric</l>
+          </lg>
+          <pb n="20" facs="source.pdf#page=20" />
+          <lg>
+            <l>of what was and what is,</l>
+            <l>an overlap of moments.</l>
+          </lg>
+          <lg>
+            <l>I trace the fold,</l>
+            <l>feeling the edges blur,</l>
+            <l>the past and future</l>
+            <l>caught in the same breath.</l>
+          </lg>
+          <lg>
+            <l>Each layer hides</l>
+            <l>a part of me I once knew,</l>
+            <l>tucked away</l>
+            <l>in the bend of time’s hand.</l>
+          </lg>
+          <lg>
+            <l>Still, I fold into it,</l>
+            <l>letting time reshape me</l>
+            <l>as it always has,</l>
+            <l>and always will.</l>
+          </lg>
+        </div>
+        <div type="poem" n="26" xml:id="urn-026" corresp="source.pdf#page=20">
+          <head>This Light, My Monument</head>
+          <pb n="20" facs="source.pdf#page=20" />
+          <lg>
+            <l>Light rises,</l>
+            <l>not as a guide,</l>
+            <l>but as a monument</l>
+            <l>to all that has come before.</l>
+          </lg>
+          <lg>
+            <l>It stands tall,</l>
+            <l>casting shadows</l>
+            <l>that stretch long and lean</l>
+            <l>against the walls of the world.</l>
+          </lg>
+          <lg>
+            <l>I walk beneath it,</l>
+            <l>wondering if the light</l>
+            <l>will hold my weight,</l>
+            <l>if it will carry my name.</l>
+          </lg>
+          <lg>
+            <l>Still, it shines,</l>
+            <l>unmoved by my questions,</l>
+            <l>and I become</l>
+            <l>just another shadow in its reach.</l>
+          </lg>
+        </div>
+        <div type="poem" n="27" xml:id="urn-027" corresp="source.pdf#page=20">
+          <head>This Remnant, My Past</head>
+          <pb n="21" facs="source.pdf#page=21" />
+          <lg>
+            <l>What remains of the past</l>
+            <l>is a remnant,</l>
+            <l>a thread worn thin</l>
+            <l>but unbroken.</l>
+          </lg>
+          <lg>
+            <l>It clings to me,</l>
+            <l>not in weight,</l>
+            <l>but in memory—</l>
+            <l>a presence felt but unseen.</l>
+          </lg>
+          <lg>
+            <l>I follow it,</l>
+            <l>this remnant,</l>
+            <l>back to the places</l>
+            <l>where I left pieces of myself.</l>
+          </lg>
+          <lg>
+            <l>Still, it holds,</l>
+            <l>this fragile thread,</l>
+            <l>leading me forward</l>
+            <l>even as it pulls me back.</l>
+          </lg>
+        </div>
+        <div type="poem" n="28" xml:id="urn-028" corresp="source.pdf#page=21">
+          <head>This Waiting, My Weight</head>
+          <pb n="21" facs="source.pdf#page=21" />
+          <lg>
+            <l>I wait—</l>
+            <l>not for time to pass,</l>
+            <l>but for the weight</l>
+            <l>of waiting to lift.</l>
+          </lg>
+          <lg>
+            <l>It settles into my bones,</l>
+            <l>a heaviness I cannot shake,</l>
+            <l>as if time itself</l>
+            <l>has pressed into my skin.</l>
+          </lg>
+          <lg>
+            <l>Each second is a burden,</l>
+            <l>each minute a stone,</l>
+            <l>and still, I wait,</l>
+            <l>carrying the weight of it all.</l>
+          </lg>
+          <lg>
+            <l>But in the waiting,</l>
+            <l>there is something</l>
+            <l>that stirs,</l>
+            <l>a lightness beneath the load.</l>
+          </lg>
+        </div>
+        <div type="poem" n="29" xml:id="urn-029" corresp="source.pdf#page=21">
+          <head>This Forgetting, My Past</head>
+          <pb n="22" facs="source.pdf#page=22" />
+          <lg>
+            <l>Forgetting comes slowly,</l>
+            <l>like the tide,</l>
+            <l>pulling away</l>
+            <l>what was once solid ground.</l>
+          </lg>
+          <lg>
+            <l>It leaves behind</l>
+            <l>a smooth surface,</l>
+            <l>washed clean by time,</l>
+            <l>but something is always lost.</l>
+          </lg>
+          <lg>
+            <l>Each wave erases a name,</l>
+            <l>a place,</l>
+            <l>a moment,</l>
+            <l>until I am left with the bare shore.</l>
+          </lg>
+          <lg>
+            <l>Still, I stand there,</l>
+            <l>watching the water recede,</l>
+            <l>knowing that what is forgotten</l>
+            <l>is never truly gone.</l>
+          </lg>
+        </div>
+        <div type="poem" n="30" xml:id="urn-030" corresp="source.pdf#page=22">
+          <head>This Horizon, My Fragment</head>
+          <pb n="22" facs="source.pdf#page=22" />
+          <lg>
+            <l>The horizon stretches,</l>
+            <l>a line that never ends,</l>
+            <l>always just beyond reach,</l>
+            <l>always pulling me forward.</l>
+          </lg>
+          <lg>
+            <l>It fragments with each step,</l>
+            <l>breaking into pieces</l>
+            <l>that scatter like dust</l>
+            <l>beneath my feet.</l>
+          </lg>
+          <lg>
+            <l>But still, I walk,</l>
+            <l>toward that endless line,</l>
+            <l>a fragment of myself</l>
+            <l>left in every step.</l>
+          </lg>
+          <lg>
+            <l>The horizon waits,</l>
+            <l>not as a destination,</l>
+            <l>but as a reminder</l>
+            <l>that becoming is never complete.</l>
+          </lg>
+        </div>
+      </div>
+      <div type="chapter" n="4" xml:id="chapter-04">
+        <head>Moments That Vanish</head>
+        <div type="poem" n="31" xml:id="urn-031" corresp="source.pdf#page=23">
+          <head>This Breath, My Vanishing</head>
+          <pb n="23" facs="source.pdf#page=23" />
+          <lg>
+            <l>Each breath comes softly,</l>
+            <l>then fades—</l>
+            <l>a moment I cannot hold</l>
+            <l>but feel dissolve into air.</l>
+          </lg>
+          <lg>
+            <l>It passes through me,</l>
+            <l>a whisper of time,</l>
+            <l>vanishing before</l>
+            <l>I know it’s gone.</l>
+          </lg>
+          <lg>
+            <l>I reach for the breath,</l>
+            <l>try to capture it,</l>
+            <l>but it slips between my fingers,</l>
+            <l>too light to grasp.</l>
+          </lg>
+          <lg>
+            <l>Still, I breathe,</l>
+            <l>each inhale a brief return,</l>
+            <l>each exhale a release</l>
+            <l>into the space I cannot see.</l>
+          </lg>
+          <lg>
+            <l>The vanishing becomes the rhythm,</l>
+            <l>the silent beat of time</l>
+            <l>that moves through me,</l>
+            <l>then away.</l>
+          </lg>
+          <lg>
+            <l>And in this breath,</l>
+            <l>I find the vanishing—</l>
+            <l>a trace of something</l>
+            <l>that was never mine to keep.</l>
+          </lg>
+        </div>
+        <div type="poem" n="32" xml:id="urn-032" corresp="source.pdf#page=23">
+          <head>This Wind, My Memory</head>
+          <pb n="23" facs="source.pdf#page=23" />
+          <lg>
+            <l>The wind carries a memory,</l>
+            <l>tangled in its gusts,</l>
+            <l>a voice I once heard</l>
+            <l>now scattered across the fields.</l>
+          </lg>
+          <pb n="24" facs="source.pdf#page=24" />
+          <lg>
+            <l>It sweeps through me,</l>
+            <l>whispers in my ear,</l>
+            <l>but the words are lost</l>
+            <l>in the movement of air.</l>
+          </lg>
+          <lg>
+            <l>I chase the sound,</l>
+            <l>running into the wind,</l>
+            <l>hoping to catch the memory</l>
+            <l>before it slips away.</l>
+          </lg>
+          <lg>
+            <l>But the wind always moves faster,</l>
+            <l>carrying the past with it,</l>
+            <l>unseen but always there,</l>
+            <l>hovering just beyond reach.</l>
+          </lg>
+          <lg>
+            <l>Each gust brings a fragment,</l>
+            <l>a glimpse of what was,</l>
+            <l>and I find myself turning</l>
+            <l>to face the wind once more.</l>
+          </lg>
+          <lg>
+            <l>Still, the memory lingers,</l>
+            <l>held by the wind’s breath,</l>
+            <l>reminding me</l>
+            <l>that not all things can be held.</l>
+          </lg>
+        </div>
+        <div type="poem" n="33" xml:id="urn-033" corresp="source.pdf#page=24">
+          <head>This Ground, My Flight</head>
+          <pb n="24" facs="source.pdf#page=24" />
+          <lg>
+            <l>Between the cracks,</l>
+            <l>the earth opens, remembers.</l>
+            <l>I plant my feet,</l>
+            <l>feel its weight like a past I cannot shed.</l>
+          </lg>
+          <lg>
+            <l>The air teases, lifts</l>
+            <l>where roots unravel,</l>
+            <l>and still I’m held,</l>
+            <l>an anchor on wings I never spread.</l>
+          </lg>
+          <lg>
+            <l>This ground, it whispers,</l>
+            <l>tells of moments we left behind,</l>
+            <l>its silence a map</l>
+            <l>of places I’ve never flown.</l>
+          </lg>
+          <lg>
+            <l>I pull against it,</l>
+          </lg>
+          <pb n="25" facs="source.pdf#page=25" />
+          <lg>
+            <l>wanting to rise,</l>
+            <l>but the ground holds me steady,</l>
+            <l>reminding me of where I began.</l>
+          </lg>
+          <lg>
+            <l>Still, I dream of flight,</l>
+            <l>of air that carries me</l>
+            <l>above the weight of the earth,</l>
+            <l>above the place I’ve known too long.</l>
+          </lg>
+          <lg>
+            <l>But even in dreams,</l>
+            <l>the ground remains,</l>
+            <l>and I return to it</l>
+            <l>with each falling breath.</l>
+          </lg>
+        </div>
+        <div type="poem" n="34" xml:id="urn-034" corresp="source.pdf#page=25">
+          <head>This Star, My Silence</head>
+          <pb n="25" facs="source.pdf#page=25" />
+          <lg>
+            <l>The star hangs,</l>
+            <l>silent in the sky,</l>
+            <l>a distant light</l>
+            <l>that knows no time.</l>
+          </lg>
+          <lg>
+            <l>Its silence speaks</l>
+            <l>of ages passed,</l>
+            <l>of moments long forgotten</l>
+            <l>in the stretch of space.</l>
+          </lg>
+          <lg>
+            <l>I look up,</l>
+            <l>wondering if its light</l>
+            <l>has seen me,</l>
+            <l>if it remembers the world below.</l>
+          </lg>
+          <lg>
+            <l>But the star keeps its silence,</l>
+            <l>its glow too far,</l>
+            <l>its voice too quiet</l>
+            <l>to break the night.</l>
+          </lg>
+          <lg>
+            <l>Still, I listen,</l>
+            <l>hoping for a sound,</l>
+            <l>a flicker of recognition</l>
+            <l>in the vastness of its light.</l>
+          </lg>
+          <lg>
+            <l>And in that silence,</l>
+            <l>I find my own,</l>
+          </lg>
+          <pb n="26" facs="source.pdf#page=26" />
+          <lg>
+            <l>a quiet moment</l>
+            <l>beneath a star that never speaks.</l>
+          </lg>
+        </div>
+        <div type="poem" n="35" xml:id="urn-035" corresp="source.pdf#page=26">
+          <head>This Silence, My Sky</head>
+          <pb n="26" facs="source.pdf#page=26" />
+          <lg>
+            <l>The sky holds its breath,</l>
+            <l>a silence stretched wide</l>
+            <l>across the horizon,</l>
+            <l>unbroken by the wind.</l>
+          </lg>
+          <lg>
+            <l>It presses down,</l>
+            <l>a weightless force,</l>
+            <l>too vast to touch,</l>
+            <l>too still to see.</l>
+          </lg>
+          <lg>
+            <l>I stand beneath it,</l>
+            <l>feeling the silence</l>
+            <l>settle into my bones,</l>
+            <l>an ache that has no voice.</l>
+          </lg>
+          <lg>
+            <l>Each cloud moves slowly,</l>
+            <l>drifting without sound,</l>
+            <l>a reminder of time</l>
+            <l>that passes without a word.</l>
+          </lg>
+          <lg>
+            <l>Still, the silence grows,</l>
+            <l>filling the space between breaths,</l>
+            <l>an echo of things</l>
+            <l>I have yet to hear.</l>
+          </lg>
+          <lg>
+            <l>And in this sky,</l>
+            <l>I find the silence,</l>
+            <l>a vast expanse</l>
+            <l>that stretches beyond my reach.</l>
+          </lg>
+        </div>
+        <div type="poem" n="36" xml:id="urn-036" corresp="source.pdf#page=26">
+          <head>This Shadow, My Self</head>
+          <pb n="26" facs="source.pdf#page=26" />
+          <lg>
+            <l>A shadow falls beside me,</l>
+            <l>dark and familiar,</l>
+            <l>a shape I know</l>
+            <l>but do not recognize.</l>
+          </lg>
+          <pb n="27" facs="source.pdf#page=27" />
+          <lg>
+            <l>It moves with me,</l>
+            <l>silent and steady,</l>
+            <l>following every step</l>
+            <l>but never leading.</l>
+          </lg>
+          <lg>
+            <l>I try to outrun it,</l>
+            <l>to leave it behind,</l>
+            <l>but the shadow clings,</l>
+            <l>its form a mirror of mine.</l>
+          </lg>
+          <lg>
+            <l>Each movement I make,</l>
+            <l>it mimics—</l>
+            <l>a reflection of who I am,</l>
+            <l>or who I once was.</l>
+          </lg>
+          <lg>
+            <l>Still, I walk,</l>
+            <l>with the shadow at my side,</l>
+            <l>knowing that no light</l>
+            <l>can erase it.</l>
+          </lg>
+          <lg>
+            <l>In this shadow,</l>
+            <l>I find myself,</l>
+            <l>a darker version</l>
+            <l>of what I’ve yet to become.</l>
+          </lg>
+        </div>
+        <div type="poem" n="37" xml:id="urn-037" corresp="source.pdf#page=27">
+          <head>This Tide, My Memory</head>
+          <pb n="27" facs="source.pdf#page=27" />
+          <lg>
+            <l>The tide rolls in,</l>
+            <l>a soft whisper of memory</l>
+            <l>pulling at the edges of thought,</l>
+            <l>filling the spaces I had forgotten.</l>
+          </lg>
+          <lg>
+            <l>It tugs at the shore,</l>
+            <l>leaving traces of what once was,</l>
+            <l>each wave a reminder</l>
+            <l>of things I thought were gone.</l>
+          </lg>
+          <lg>
+            <l>Still, the tide retreats,</l>
+            <l>taking with it the fragments,</l>
+            <l>leaving the sand smooth and empty,</l>
+            <l>as if nothing had ever been there.</l>
+          </lg>
+          <lg>
+            <l>In the quiet that follows,</l>
+          </lg>
+          <pb n="28" facs="source.pdf#page=28" />
+          <lg>
+            <l>I find the memory still lingers,</l>
+            <l>not in the sea,</l>
+            <l>but in the spaces left behind.</l>
+          </lg>
+        </div>
+        <div type="poem" n="38" xml:id="urn-038" corresp="source.pdf#page=28">
+          <head>This Echo, My Life</head>
+          <pb n="28" facs="source.pdf#page=28" />
+          <lg>
+            <l>An echo lingers,</l>
+            <l>repeating what was once said,</l>
+            <l>fading but never fully gone,</l>
+            <l>a shadow of sound caught in the air.</l>
+          </lg>
+          <lg>
+            <l>It reflects the moments</l>
+            <l>I thought had passed,</l>
+            <l>bringing them back,</l>
+            <l>soft and distant.</l>
+          </lg>
+          <lg>
+            <l>Still, the echo carries on,</l>
+            <l>each repetition softer,</l>
+            <l>a reminder that what was</l>
+            <l>still finds a way to be heard.</l>
+          </lg>
+          <lg>
+            <l>And in this echo,</l>
+            <l>I find my life—</l>
+            <l>not as it was,</l>
+            <l>but as it continues to be.</l>
+          </lg>
+        </div>
+        <div type="poem" n="39" xml:id="urn-039" corresp="source.pdf#page=28">
+          <head>This Edge, My Forgetting</head>
+          <pb n="28" facs="source.pdf#page=28" />
+          <lg>
+            <l>The edge blurs,</l>
+            <l>soft as the fog that rolls in,</l>
+            <l>hiding what was once clear,</l>
+            <l>dulling the sharpness of memory.</l>
+          </lg>
+          <lg>
+            <l>I stand on the brink,</l>
+            <l>feeling the ground slip away,</l>
+            <l>and with it,</l>
+            <l>the names, the faces, the moments.</l>
+          </lg>
+          <lg>
+            <l>Still, the forgetting feels gentle,</l>
+            <l>a release rather than a loss,</l>
+            <l>as if letting go</l>
+            <l>was always the way forward.</l>
+          </lg>
+          <pb n="29" facs="source.pdf#page=29" />
+          <lg>
+            <l>At the edge,</l>
+            <l>I find the forgetting,</l>
+            <l>not as an end,</l>
+            <l>but as a quiet beginning.</l>
+          </lg>
+        </div>
+        <div type="poem" n="40" xml:id="urn-040" corresp="source.pdf#page=29">
+          <head>This Darkness, My Release</head>
+          <pb n="29" facs="source.pdf#page=29" />
+          <lg>
+            <l>The darkness falls,</l>
+            <l>soft and steady,</l>
+            <l>a blanket that wraps around me,</l>
+            <l>easing the tension I’ve carried too long.</l>
+          </lg>
+          <lg>
+            <l>It offers no judgment,</l>
+            <l>no answers,</l>
+            <l>only the release</l>
+            <l>of what I no longer need to hold.</l>
+          </lg>
+          <lg>
+            <l>I let the darkness take it—</l>
+            <l>the weight, the worry,</l>
+            <l>the things I thought</l>
+            <l>I couldn’t set down.</l>
+          </lg>
+          <lg>
+            <l>Still, the darkness stays,</l>
+            <l>a gentle presence,</l>
+            <l>and in its quiet,</l>
+            <l>I find a release I didn’t know I needed.</l>
+          </lg>
+        </div>
+      </div>
+      <div type="chapter" n="5" xml:id="chapter-05">
+        <head>Breath, Light, and Dust</head>
+        <div type="poem" n="41" xml:id="urn-041" corresp="source.pdf#page=29">
+          <head>This Breath, My Question</head>
+          <pb n="29" facs="source.pdf#page=29" />
+          <lg>
+            <l>The breath pauses,</l>
+            <l>a question suspended</l>
+            <l>in the air,</l>
+            <l>waiting for an answer.</l>
+          </lg>
+          <lg>
+            <l>It lingers on my lips,</l>
+            <l>unspoken,</l>
+            <l>caught between the inhale</l>
+            <l>and the exhale.</l>
+          </lg>
+          <pb n="30" facs="source.pdf#page=30" />
+          <lg>
+            <l>I wonder if the air knows,</l>
+            <l>if it holds the answer</l>
+            <l>within its currents,</l>
+            <l>carrying it just out of reach.</l>
+          </lg>
+          <lg>
+            <l>Each breath becomes a search,</l>
+            <l>a reaching out</l>
+            <l>into the unknown,</l>
+            <l>hoping to find something solid.</l>
+          </lg>
+          <lg>
+            <l>But the question remains,</l>
+            <l>hovering like a mist</l>
+            <l>that never settles,</l>
+            <l>a breath I cannot catch.</l>
+          </lg>
+          <lg>
+            <l>And in the space between,</l>
+            <l>I wait for the answer,</l>
+            <l>knowing it may never come,</l>
+            <l>but breathing just the same.</l>
+          </lg>
+        </div>
+        <div type="poem" n="42" xml:id="urn-042" corresp="source.pdf#page=30">
+          <head>This Light, My Breath</head>
+          <pb n="30" facs="source.pdf#page=30" />
+          <lg>
+            <l>Light spills into the room,</l>
+            <l>soft as breath,</l>
+            <l>filling the spaces</l>
+            <l>where shadow once lingered.</l>
+          </lg>
+          <lg>
+            <l>It moves like air,</l>
+            <l>gentle and unannounced,</l>
+            <l>touching everything</l>
+            <l>without a word.</l>
+          </lg>
+          <lg>
+            <l>I breathe it in,</l>
+            <l>let it warm my skin,</l>
+            <l>as if the light itself</l>
+            <l>were alive,</l>
+            <l>a pulse against my chest.</l>
+          </lg>
+          <lg>
+            <l>Each beam a silent whisper,</l>
+            <l>each flicker a promise</l>
+            <l>that something remains,</l>
+            <l>even in the quietest corners.</l>
+          </lg>
+          <pb n="31" facs="source.pdf#page=31" />
+          <lg>
+            <l>Still, the light fades,</l>
+            <l>retreating as the day shifts,</l>
+            <l>leaving only the memory</l>
+            <l>of where it touched.</l>
+          </lg>
+          <lg>
+            <l>And in the fading,</l>
+            <l>I find the breath,</l>
+            <l>steady and slow,</l>
+            <l>holding the light within.</l>
+          </lg>
+        </div>
+        <div type="poem" n="43" xml:id="urn-043" corresp="source.pdf#page=31">
+          <head>This Time, My Breath</head>
+          <pb n="31" facs="source.pdf#page=31" />
+          <lg>
+            <l>Time moves through breath,</l>
+            <l>each moment an exhale</l>
+            <l>released into the world,</l>
+            <l>a fragment of what was.</l>
+          </lg>
+          <lg>
+            <l>I count the seconds</l>
+            <l>in the rhythm of breathing,</l>
+            <l>each rise and fall</l>
+            <l>a marker of time passed.</l>
+          </lg>
+          <lg>
+            <l>But the breath keeps moving,</l>
+            <l>beyond the counting,</l>
+            <l>beyond the clock,</l>
+            <l>as if it knows something</l>
+            <l>I have yet to learn.</l>
+          </lg>
+          <lg>
+            <l>In the space between breaths,</l>
+            <l>time stretches,</l>
+            <l>a thread pulled tight</l>
+            <l>but never breaking.</l>
+          </lg>
+          <lg>
+            <l>And with each breath,</l>
+            <l>time softens,</l>
+            <l>becoming not a weight</l>
+            <l>but a presence—</l>
+            <l>quiet, unyielding, constant.</l>
+          </lg>
+          <lg>
+            <l>Still, I breathe,</l>
+            <l>letting time pass</l>
+            <l>without measure,</l>
+            <l>trusting it will return.</l>
+          </lg>
+        </div>
+        <div type="poem" n="44" xml:id="urn-044" corresp="source.pdf#page=32">
+          <head>This Dust, My Memory</head>
+          <pb n="32" facs="source.pdf#page=32" />
+          <lg>
+            <l>Dust gathers</l>
+            <l>in the corners of the room,</l>
+            <l>quiet as a memory</l>
+            <l>left too long untouched.</l>
+          </lg>
+          <lg>
+            <l>It settles into the air,</l>
+            <l>tiny particles of time</l>
+            <l>that drift unnoticed,</l>
+            <l>but never disappear.</l>
+          </lg>
+          <lg>
+            <l>I watch it swirl,</l>
+            <l>a dance of moments</l>
+            <l>caught in the light,</l>
+            <l>each speck a story</l>
+            <l>long forgotten.</l>
+          </lg>
+          <lg>
+            <l>The dust knows</l>
+            <l>what I have left behind,</l>
+            <l>holds it in the space</l>
+            <l>between breath and shadow.</l>
+          </lg>
+          <lg>
+            <l>Still, it clings,</l>
+            <l>a silent witness</l>
+            <l>to the passage of days,</l>
+            <l>to the fading of memory.</l>
+          </lg>
+          <lg>
+            <l>And in the dust,</l>
+            <l>I see the years,</l>
+            <l>each one a particle</l>
+            <l>of something I once held.</l>
+          </lg>
+        </div>
+        <div type="poem" n="45" xml:id="urn-045" corresp="source.pdf#page=32">
+          <head>This Pause, My World</head>
+          <pb n="32" facs="source.pdf#page=32" />
+          <lg>
+            <l>The world pauses—</l>
+            <l>a breath held in anticipation,</l>
+            <l>waiting for the next moment</l>
+            <l>to begin.</l>
+          </lg>
+          <lg>
+            <l>In that pause,</l>
+          </lg>
+          <pb n="33" facs="source.pdf#page=33" />
+          <lg>
+            <l>I find the quiet,</l>
+            <l>a space where time halts,</l>
+            <l>where everything is still.</l>
+          </lg>
+          <lg>
+            <l>The sky holds its breath,</l>
+            <l>the trees sway without sound,</l>
+            <l>and the earth turns slowly,</l>
+            <l>as if unsure of its own motion.</l>
+          </lg>
+          <lg>
+            <l>I stand in the middle,</l>
+            <l>feeling the weight of the pause,</l>
+            <l>as if the world itself</l>
+            <l>has forgotten to move.</l>
+          </lg>
+          <lg>
+            <l>But even in the stillness,</l>
+            <l>there is a hum,</l>
+            <l>a faint vibration</l>
+            <l>beneath the silence,</l>
+            <l>a whisper of what comes next.</l>
+          </lg>
+          <lg>
+            <l>And in this pause,</l>
+            <l>I find the world,</l>
+            <l>waiting with me</l>
+            <l>for the breath to return.</l>
+          </lg>
+        </div>
+        <div type="poem" n="46" xml:id="urn-046" corresp="source.pdf#page=33">
+          <head>This Silence, My Breath</head>
+          <pb n="33" facs="source.pdf#page=33" />
+          <lg>
+            <l>The silence wraps itself around me,</l>
+            <l>soft as breath,</l>
+            <l>a presence felt</l>
+            <l>but never heard.</l>
+          </lg>
+          <lg>
+            <l>It presses against my skin,</l>
+            <l>filling the spaces</l>
+            <l>between my thoughts,</l>
+            <l>a quiet pulse</l>
+            <l>that mirrors my own.</l>
+          </lg>
+          <lg>
+            <l>I breathe into it,</l>
+            <l>let the silence expand,</l>
+            <l>until it becomes a part of me,</l>
+            <l>a rhythm I cannot break.</l>
+          </lg>
+          <pb n="34" facs="source.pdf#page=34" />
+          <lg>
+            <l>Each breath a note,</l>
+            <l>each silence a rest,</l>
+            <l>and together they form</l>
+            <l>a song I never knew I was singing.</l>
+          </lg>
+          <lg>
+            <l>Still, the silence grows,</l>
+            <l>stretching into the night,</l>
+            <l>a blanket of stillness</l>
+            <l>that covers the world.</l>
+          </lg>
+          <lg>
+            <l>And in that silence,</l>
+            <l>I find the breath,</l>
+            <l>steady and sure,</l>
+            <l>a reminder that I am still here.</l>
+          </lg>
+        </div>
+        <div type="poem" n="47" xml:id="urn-047" corresp="source.pdf#page=34">
+          <head>This Air, My Voice</head>
+          <pb n="34" facs="source.pdf#page=34" />
+          <lg>
+            <l>The air holds my voice,</l>
+            <l>not as sound,</l>
+            <l>but as presence,</l>
+            <l>a vibration that moves</l>
+            <l>through space and time.</l>
+          </lg>
+          <lg>
+            <l>It carries my breath,</l>
+            <l>my words,</l>
+            <l>into the world,</l>
+            <l>even when I cannot speak.</l>
+          </lg>
+          <lg>
+            <l>I feel it shift,</l>
+            <l>a gentle push</l>
+            <l>against the silence,</l>
+            <l>a reminder that my voice</l>
+            <l>is not lost.</l>
+          </lg>
+          <lg>
+            <l>Each word,</l>
+            <l>each whisper,</l>
+            <l>becomes a part of the air,</l>
+            <l>moving forward,</l>
+            <l>reaching out.</l>
+          </lg>
+          <lg>
+            <l>Still, the air remains,</l>
+            <l>holding my voice</l>
+            <l>in its quiet embrace,</l>
+          </lg>
+          <pb n="35" facs="source.pdf#page=35" />
+          <lg>
+            <l>a promise that it will carry on.</l>
+          </lg>
+          <lg>
+            <l>And in this air,</l>
+            <l>I find my voice,</l>
+            <l>a sound that lingers,</l>
+            <l>even when I am silent.</l>
+          </lg>
+        </div>
+        <div type="poem" n="48" xml:id="urn-048" corresp="source.pdf#page=35">
+          <head>This Breath, My Years</head>
+          <pb n="35" facs="source.pdf#page=35" />
+          <lg>
+            <l>The years pass through me</l>
+            <l>like breath,</l>
+            <l>quiet and unnoticed,</l>
+            <l>but always there.</l>
+          </lg>
+          <lg>
+            <l>I breathe them in,</l>
+            <l>let them settle,</l>
+            <l>a weight I do not feel</l>
+            <l>until it is gone.</l>
+          </lg>
+          <lg>
+            <l>Each year is a breath,</l>
+            <l>a moment caught in time,</l>
+            <l>but released into the world,</l>
+            <l>disappearing with the exhale.</l>
+          </lg>
+          <lg>
+            <l>I try to hold them,</l>
+            <l>these years,</l>
+            <l>to keep them close,</l>
+            <l>but they slip away</l>
+            <l>as easily as air.</l>
+          </lg>
+          <lg>
+            <l>Still, I breathe,</l>
+            <l>letting the years come and go,</l>
+            <l>knowing they are part of me,</l>
+            <l>even as they fade.</l>
+          </lg>
+          <lg>
+            <l>And in this breath,</l>
+            <l>I find my years,</l>
+            <l>not as something lost,</l>
+            <l>but as something carried.</l>
+          </lg>
+        </div>
+        <div type="poem" n="49" xml:id="urn-049" corresp="source.pdf#page=35">
+          <head>This Light, My Departure</head>
+          <pb n="36" facs="source.pdf#page=36" />
+          <lg>
+            <l>The light fades slowly,</l>
+            <l>a soft retreat</l>
+            <l>into the shadows,</l>
+            <l>a quiet departure.</l>
+          </lg>
+          <lg>
+            <l>It does not leave</l>
+            <l>with haste,</l>
+            <l>but with grace,</l>
+            <l>a gentle pull</l>
+            <l>toward the edge of night.</l>
+          </lg>
+          <lg>
+            <l>I watch it go,</l>
+            <l>feeling its warmth linger</l>
+            <l>on my skin,</l>
+            <l>even as the darkness</l>
+            <l>takes its place.</l>
+          </lg>
+          <lg>
+            <l>Still, the light remains,</l>
+            <l>a memory</l>
+            <l>of what was,</l>
+            <l>a promise of what will come.</l>
+          </lg>
+          <lg>
+            <l>And in its fading,</l>
+            <l>I find my departure,</l>
+            <l>not as an end,</l>
+            <l>but as a passage,</l>
+            <l>a step into the unknown.</l>
+          </lg>
+        </div>
+        <div type="poem" n="50" xml:id="urn-050" corresp="source.pdf#page=36">
+          <head>This Dust, My End</head>
+          <pb n="36" facs="source.pdf#page=36" />
+          <lg>
+            <l>The dust settles,</l>
+            <l>quiet and still,</l>
+            <l>a final resting place</l>
+            <l>for all that has been.</l>
+          </lg>
+          <lg>
+            <l>It gathers in the corners,</l>
+            <l>in the cracks,</l>
+            <l>a reminder that everything</l>
+            <l>returns to the earth.</l>
+          </lg>
+          <lg>
+            <l>I watch it fall,</l>
+            <l>tiny particles of time</l>
+            <l>drifting through the air,</l>
+          </lg>
+          <pb n="37" facs="source.pdf#page=37" />
+          <lg>
+            <l>silent witnesses to the end.</l>
+          </lg>
+          <lg>
+            <l>But the dust does not mourn,</l>
+            <l>it simply is,</l>
+            <l>a part of the cycle,</l>
+            <l>a part of the story</l>
+            <l>that continues.</l>
+          </lg>
+          <lg>
+            <l>Still, I breathe,</l>
+            <l>and the dust rises,</l>
+            <l>carried on the air,</l>
+            <l>a reminder that even in the end,</l>
+            <l>there is movement.</l>
+          </lg>
+          <lg>
+            <l>And in this dust,</l>
+            <l>I find my end,</l>
+            <l>not as a conclusion,</l>
+            <l>but as a return</l>
+            <l>to where it all began.</l>
+          </lg>
+        </div>
+      </div>
+      <div type="chapter" n="6" xml:id="chapter-06">
+        <head>What is Forgotten, What is Kept</head>
+        <div type="poem" n="51" xml:id="urn-051" corresp="source.pdf#page=37">
+          <head>This Heart, My Memory</head>
+          <pb n="37" facs="source.pdf#page=37" />
+          <lg>
+            <l>The heart holds memory</l>
+            <l>in its chambers,</l>
+            <l>each beat a reminder</l>
+            <l>of what was.</l>
+          </lg>
+          <lg>
+            <l>It pulses with the past,</l>
+            <l>sending it through my veins,</l>
+            <l>a current I cannot stop</l>
+            <l>but can only follow.</l>
+          </lg>
+          <lg>
+            <l>I feel the weight of it,</l>
+            <l>the way the heart clings</l>
+            <l>to moments long gone,</l>
+            <l>to faces I no longer see.</l>
+          </lg>
+          <lg>
+            <l>Still, it beats,</l>
+            <l>a rhythm of remembrance,</l>
+            <l>each thump a name</l>
+            <l>I have forgotten to speak.</l>
+          </lg>
+          <pb n="38" facs="source.pdf#page=38" />
+          <lg>
+            <l>But the heart keeps its secrets,</l>
+            <l>holds them close</l>
+            <l>in the dark,</l>
+            <l>a treasure chest</l>
+            <l>buried deep beneath the skin.</l>
+          </lg>
+          <lg>
+            <l>And in its keeping,</l>
+            <l>I find the memory,</l>
+            <l>alive and beating,</l>
+            <l>even when I cannot recall.</l>
+          </lg>
+        </div>
+        <div type="poem" n="52" xml:id="urn-052" corresp="source.pdf#page=38">
+          <head>This Shadow, My Years</head>
+          <pb n="38" facs="source.pdf#page=38" />
+          <lg>
+            <l>The years cast shadows,</l>
+            <l>long and dark,</l>
+            <l>stretching behind me</l>
+            <l>as I walk forward.</l>
+          </lg>
+          <lg>
+            <l>They follow my steps,</l>
+            <l>silent and persistent,</l>
+            <l>a reminder</l>
+            <l>that time always lingers.</l>
+          </lg>
+          <lg>
+            <l>Each shadow grows,</l>
+            <l>lengthening as the sun sets,</l>
+            <l>a marker of time passed</l>
+            <l>but never fully left behind.</l>
+          </lg>
+          <lg>
+            <l>I try to outrun them,</l>
+            <l>but the years are faster,</l>
+            <l>their shadows always at my heels,</l>
+            <l>even when I think I am free.</l>
+          </lg>
+          <lg>
+            <l>Still, they hold me,</l>
+            <l>these shadows,</l>
+            <l>a tether to the past</l>
+            <l>I cannot break.</l>
+          </lg>
+          <lg>
+            <l>And in their darkness,</l>
+            <l>I find the years,</l>
+            <l>wrapped in shadow,</l>
+            <l>waiting to be seen.</l>
+          </lg>
+        </div>
+        <div type="poem" n="53" xml:id="urn-053" corresp="source.pdf#page=38">
+          <head>This Stillness, My Loss</head>
+          <pb n="39" facs="source.pdf#page=39" />
+          <lg>
+            <l>Loss comes in stillness,</l>
+            <l>a quiet moment</l>
+            <l>where nothing moves,</l>
+            <l>where everything is felt.</l>
+          </lg>
+          <lg>
+            <l>It sits beside me,</l>
+            <l>a presence unseen</l>
+            <l>but heavy,</l>
+            <l>pressing into the air.</l>
+          </lg>
+          <lg>
+            <l>I breathe,</l>
+            <l>but the stillness remains,</l>
+            <l>a weight that settles</l>
+            <l>into the silence.</l>
+          </lg>
+          <lg>
+            <l>Each loss a moment paused,</l>
+            <l>each stillness a reminder</l>
+            <l>of what is gone</l>
+            <l>and cannot return.</l>
+          </lg>
+          <lg>
+            <l>Still, the stillness holds me,</l>
+            <l>gently,</l>
+            <l>as if to say</l>
+            <l>that loss is not the end.</l>
+          </lg>
+          <lg>
+            <l>And in that stillness,</l>
+            <l>I find the space</l>
+            <l>to carry the loss,</l>
+            <l>to keep it close</l>
+            <l>without letting it drown me.</l>
+          </lg>
+        </div>
+        <div type="poem" n="54" xml:id="urn-054" corresp="source.pdf#page=39">
+          <head>This Mind, My Drift</head>
+          <pb n="39" facs="source.pdf#page=39" />
+          <lg>
+            <l>The mind drifts,</l>
+            <l>a boat unmoored,</l>
+            <l>floating between</l>
+            <l>what was and what is.</l>
+          </lg>
+          <lg>
+            <l>It moves through time,</l>
+            <l>carried by currents unseen,</l>
+            <l>lost in the sea of thought</l>
+            <l>that stretches out before it.</l>
+          </lg>
+          <lg>
+            <l>Each drift a journey,</l>
+          </lg>
+          <pb n="40" facs="source.pdf#page=40" />
+          <lg>
+            <l>each wave a memory</l>
+            <l>that pulls me further</l>
+            <l>from the shore.</l>
+          </lg>
+          <lg>
+            <l>I try to anchor it,</l>
+            <l>to hold the mind still,</l>
+            <l>but the drift is endless,</l>
+            <l>a tide that never stops.</l>
+          </lg>
+          <lg>
+            <l>Still, I sail,</l>
+            <l>letting the mind wander,</l>
+            <l>knowing that sometimes</l>
+            <l>the drift is the only way</l>
+            <l>to find the way back.</l>
+          </lg>
+          <lg>
+            <l>And in the drifting,</l>
+            <l>I find the mind,</l>
+            <l>floating free,</l>
+            <l>but never truly lost.</l>
+          </lg>
+        </div>
+        <div type="poem" n="55" xml:id="urn-055" corresp="source.pdf#page=40">
+          <head>This Surface, My Sleep</head>
+          <pb n="40" facs="source.pdf#page=40" />
+          <lg>
+            <l>Sleep lies just beneath the surface,</l>
+            <l>a thin layer of calm</l>
+            <l>that hovers over the mind,</l>
+            <l>waiting for release.</l>
+          </lg>
+          <lg>
+            <l>I reach for it,</l>
+            <l>feel its softness</l>
+            <l>beneath my fingertips,</l>
+            <l>but it slips away,</l>
+            <l>just out of grasp.</l>
+          </lg>
+          <lg>
+            <l>Each night is a search,</l>
+            <l>a quest for rest</l>
+            <l>that never comes easily,</l>
+            <l>always just beyond reach.</l>
+          </lg>
+          <lg>
+            <l>Still, I lie there,</l>
+            <l>feeling the surface ripple,</l>
+            <l>knowing that sleep</l>
+            <l>is waiting for me</l>
+            <l>just beneath the edge of waking.</l>
+          </lg>
+          <pb n="41" facs="source.pdf#page=41" />
+          <lg>
+            <l>And in that waiting,</l>
+            <l>I find the rest,</l>
+            <l>a brief pause</l>
+            <l>before the surface breaks again.</l>
+          </lg>
+        </div>
+        <div type="poem" n="56" xml:id="urn-056" corresp="source.pdf#page=41">
+          <head>This Quiet, My Time</head>
+          <pb n="41" facs="source.pdf#page=41" />
+          <lg>
+            <l>Time moves quietly now,</l>
+            <l>a soft ticking</l>
+            <l>beneath the noise,</l>
+            <l>a presence felt but not seen.</l>
+          </lg>
+          <lg>
+            <l>It slips through the hours,</l>
+            <l>silent as a shadow,</l>
+            <l>marking moments</l>
+            <l>with a whisper I cannot hear.</l>
+          </lg>
+          <lg>
+            <l>I try to catch it,</l>
+            <l>to hold the time in my hands,</l>
+            <l>but it moves too softly,</l>
+            <l>too quietly to be kept.</l>
+          </lg>
+          <lg>
+            <l>Still, I feel it,</l>
+            <l>the quiet hum of time,</l>
+            <l>vibrating in the air,</l>
+            <l>a reminder that it is always there.</l>
+          </lg>
+          <lg>
+            <l>And in the quiet,</l>
+            <l>I find the time,</l>
+            <l>moving slowly,</l>
+            <l>but never stopping,</l>
+            <l>always just ahead.</l>
+          </lg>
+        </div>
+        <div type="poem" n="57" xml:id="urn-057" corresp="source.pdf#page=41">
+          <head>This Echo, My Memory</head>
+          <pb n="41" facs="source.pdf#page=41" />
+          <lg>
+            <l>The echo returns,</l>
+            <l>soft as the wind through trees,</l>
+            <l>carrying with it a fragment of something</l>
+            <l>I had long forgotten.</l>
+          </lg>
+          <lg>
+            <l>It circles back to me,</l>
+            <l>a sound familiar but distant,</l>
+            <l>a memory that was not lost,</l>
+            <l>just waiting to be heard again.</l>
+          </lg>
+          <pb n="42" facs="source.pdf#page=42" />
+          <lg>
+            <l>Still, the echo lingers,</l>
+            <l>repeating what was said,</l>
+            <l>fading, but never fully gone,</l>
+            <l>a reminder of what remains.</l>
+          </lg>
+          <lg>
+            <l>And in the echo,</l>
+            <l>I find my memory,</l>
+            <l>not as it once was,</l>
+            <l>but as it has always been—echoing.</l>
+          </lg>
+        </div>
+        <div type="poem" n="58" xml:id="urn-058" corresp="source.pdf#page=42">
+          <head>This Silence, My Hands</head>
+          <pb n="42" facs="source.pdf#page=42" />
+          <lg>
+            <l>My hands hold silence,</l>
+            <l>heavy as stone,</l>
+            <l>their grasp tight around</l>
+            <l>the words I could not say.</l>
+          </lg>
+          <lg>
+            <l>Each line in my palm,</l>
+            <l>a story untold,</l>
+            <l>a silence that stretches</l>
+            <l>from fingertip to fingertip.</l>
+          </lg>
+          <lg>
+            <l>Still, the silence settles,</l>
+            <l>filling the spaces</l>
+            <l>between touch and thought,</l>
+            <l>between what was felt and what was missed.</l>
+          </lg>
+          <lg>
+            <l>In this silence,</l>
+            <l>my hands find a truth</l>
+            <l>that words could never carry,</l>
+            <l>a quiet that speaks for itself.</l>
+          </lg>
+        </div>
+        <div type="poem" n="59" xml:id="urn-059" corresp="source.pdf#page=42">
+          <head>This Weight, My Burden</head>
+          <pb n="42" facs="source.pdf#page=42" />
+          <lg>
+            <l>The weight settles in my chest,</l>
+            <l>not as a stone,</l>
+            <l>but as something softer,</l>
+            <l>a presence I have carried for years.</l>
+          </lg>
+          <lg>
+            <l>It presses gently,</l>
+            <l>reminding me of the burdens</l>
+            <l>I took on without question,</l>
+            <l>without knowing they would stay.</l>
+          </lg>
+          <lg>
+            <l>I walk with it,</l>
+          </lg>
+          <pb n="43" facs="source.pdf#page=43" />
+          <lg>
+            <l>feeling its quiet tug</l>
+            <l>with each step,</l>
+            <l>a heaviness that feels like home.</l>
+          </lg>
+          <lg>
+            <l>The weight shifts,</l>
+            <l>changing with time,</l>
+            <l>but never leaving—</l>
+            <l>an old friend I have learned to accept.</l>
+          </lg>
+          <lg>
+            <l>Still, it grows lighter</l>
+            <l>as the years stretch on,</l>
+            <l>and I realize the burden</l>
+            <l>is not mine alone to carry.</l>
+          </lg>
+          <lg>
+            <l>And in this weight,</l>
+            <l>I find my strength,</l>
+            <l>not in the release,</l>
+            <l>but in the bearing of it.</l>
+          </lg>
+        </div>
+        <div type="poem" n="60" xml:id="urn-060" corresp="source.pdf#page=43">
+          <head>This Shadow, My Forgotten</head>
+          <pb n="43" facs="source.pdf#page=43" />
+          <lg>
+            <l>The shadow follows,</l>
+            <l>not as a darkness,</l>
+            <l>but as a forgotten part of me</l>
+            <l>I have yet to remember.</l>
+          </lg>
+          <lg>
+            <l>It stretches behind,</l>
+            <l>long and thin,</l>
+            <l>a fragment of who I was</l>
+            <l>and who I left behind.</l>
+          </lg>
+          <lg>
+            <l>I turn to face it,</l>
+            <l>but the shadow only shifts,</l>
+            <l>always just beyond my reach,</l>
+            <l>always part of me, but separate.</l>
+          </lg>
+          <lg>
+            <l>It holds the forgotten moments,</l>
+            <l>the names I once knew,</l>
+            <l>the faces that blurred</l>
+            <l>as time swept them away.</l>
+          </lg>
+          <lg>
+            <l>Still, the shadow stays,</l>
+            <l>never fading,</l>
+            <l>a reminder that some things</l>
+          </lg>
+          <pb n="44" facs="source.pdf#page=44" />
+          <lg>
+            <l>are forgotten, but never gone.</l>
+          </lg>
+          <lg>
+            <l>And in the shadow,</l>
+            <l>I find myself,</l>
+            <l>not as I was,</l>
+            <l>but as I might still be.</l>
+          </lg>
+        </div>
+      </div>
+      <div type="chapter" n="7" xml:id="chapter-07">
+        <head>Fractals</head>
+        <div type="poem" n="61" xml:id="urn-061" corresp="source.pdf#page=44">
+          <head>This Weight, My Burden</head>
+          <pb n="44" facs="source.pdf#page=44" />
+          <lg>
+            <l>The weight settles,</l>
+            <l>not as a stone,</l>
+            <l>but as a constant pressure,</l>
+            <l>a presence I carry quietly.</l>
+          </lg>
+          <lg>
+            <l>It grows with time,</l>
+            <l>accumulating moments</l>
+            <l>that press into my bones,</l>
+            <l>each one heavier than the last.</l>
+          </lg>
+          <lg>
+            <l>I walk with it,</l>
+            <l>step by step,</l>
+            <l>its quiet pull reminding me</l>
+            <l>of the burdens I have taken on.</l>
+          </lg>
+          <lg>
+            <l>Still, I carry it,</l>
+            <l>not with resentment,</l>
+            <l>but with the knowledge</l>
+            <l>that some weights</l>
+            <l>are never meant to be set down.</l>
+          </lg>
+          <lg>
+            <l>And in this burden,</l>
+            <l>I find a strange comfort,</l>
+            <l>a strength that comes not</l>
+            <l>from what I release,</l>
+            <l>but from what I continue to hold.</l>
+          </lg>
+        </div>
+        <div type="poem" n="62" xml:id="urn-062" corresp="source.pdf#page=44">
+          <head>This Shadow, My Forgotten</head>
+          <pb n="44" facs="source.pdf#page=44" />
+          <lg>
+            <l>A shadow follows,</l>
+            <l>not the darkness behind me,</l>
+            <l>but the shape of something</l>
+            <l>I’ve yet to remember.</l>
+          </lg>
+          <pb n="45" facs="source.pdf#page=45" />
+          <lg>
+            <l>It stretches long,</l>
+            <l>fading into the light,</l>
+            <l>a flicker of what once was,</l>
+            <l>now hidden from my grasp.</l>
+          </lg>
+          <lg>
+            <l>Each step I take</l>
+            <l>draws it closer,</l>
+            <l>but it slips away,</l>
+            <l>a memory too faint to hold.</l>
+          </lg>
+          <lg>
+            <l>Still, I feel it—</l>
+            <l>a quiet pull</l>
+            <l>from the edges of thought,</l>
+            <l>a reminder that the past</l>
+            <l>is never truly gone.</l>
+          </lg>
+          <lg>
+            <l>And in this shadow,</l>
+            <l>I find myself,</l>
+            <l>not as I was,</l>
+            <l>but as I may become.</l>
+          </lg>
+        </div>
+        <div type="poem" n="63" xml:id="urn-063" corresp="source.pdf#page=45">
+          <head>This Time, My Crack</head>
+          <pb n="45" facs="source.pdf#page=45" />
+          <lg>
+            <l>Time cracks open</l>
+            <l>in the smallest moments,</l>
+            <l>a fracture spreading quietly</l>
+            <l>through the hours I thought were whole.</l>
+          </lg>
+          <lg>
+            <l>I see the lines,</l>
+            <l>hair-thin and endless,</l>
+            <l>stretching through the days</l>
+            <l>I once counted as solid.</l>
+          </lg>
+          <lg>
+            <l>Each crack a reminder</l>
+            <l>that nothing holds forever,</l>
+            <l>that even time itself</l>
+            <l>splinters under its own weight.</l>
+          </lg>
+          <lg>
+            <l>But through the cracks,</l>
+            <l>there is light,</l>
+            <l>a glow that leaks from the breaks,</l>
+            <l>illuminating what was once hidden.</l>
+          </lg>
+          <pb n="46" facs="source.pdf#page=46" />
+          <lg>
+            <l>And in this time,</l>
+            <l>I find the cracks,</l>
+            <l>not as flaws,</l>
+            <l>but as openings.</l>
+          </lg>
+        </div>
+        <div type="poem" n="64" xml:id="urn-064" corresp="source.pdf#page=46">
+          <head>This Moment, My Fragment</head>
+          <pb n="46" facs="source.pdf#page=46" />
+          <lg>
+            <l>The moment arrives,</l>
+            <l>a shard of time</l>
+            <l>too small to grasp,</l>
+            <l>yet too vital to ignore.</l>
+          </lg>
+          <lg>
+            <l>It flickers in my hand,</l>
+            <l>a fragment of something</l>
+            <l>larger than I can see,</l>
+            <l>a glimpse of a world</l>
+            <l>I have yet to understand.</l>
+          </lg>
+          <lg>
+            <l>I hold it gently,</l>
+            <l>feeling its weight,</l>
+            <l>knowing it is part</l>
+            <l>of a larger story</l>
+            <l>I am still writing.</l>
+          </lg>
+          <lg>
+            <l>Still, the moment passes,</l>
+            <l>slipping through my fingers,</l>
+            <l>but leaving behind</l>
+            <l>a trace of itself</l>
+            <l>in my skin.</l>
+          </lg>
+          <lg>
+            <l>And in this fragment,</l>
+            <l>I find the whole—</l>
+            <l>a life lived</l>
+            <l>in pieces.</l>
+          </lg>
+        </div>
+        <div type="poem" n="65" xml:id="urn-065" corresp="source.pdf#page=46">
+          <head>This Fragment, My Whole</head>
+          <pb n="46" facs="source.pdf#page=46" />
+          <lg>
+            <l>The fragments gather,</l>
+            <l>not as broken pieces,</l>
+            <l>but as parts of a whole</l>
+            <l>I am only now beginning to see.</l>
+          </lg>
+          <lg>
+            <l>Each shard fits,</l>
+            <l>not perfectly,</l>
+            <l>but enough to form</l>
+            <l>the outline of something</l>
+          </lg>
+          <pb n="47" facs="source.pdf#page=47" />
+          <lg>
+            <l>I once was.</l>
+          </lg>
+          <lg>
+            <l>I see myself in the fragments,</l>
+            <l>a mosaic of moments,</l>
+            <l>each one a reflection</l>
+            <l>of what I’ve become.</l>
+          </lg>
+          <lg>
+            <l>The whole is incomplete,</l>
+            <l>but it grows with time,</l>
+            <l>each day adding another piece</l>
+            <l>to the puzzle I am still solving.</l>
+          </lg>
+          <lg>
+            <l>And in this whole,</l>
+            <l>I find the fragments,</l>
+            <l>not as remnants,</l>
+            <l>but as the very thing</l>
+            <l>that makes me complete.</l>
+          </lg>
+        </div>
+        <div type="poem" n="66" xml:id="urn-066" corresp="source.pdf#page=47">
+          <head>This Edge, My Glow</head>
+          <pb n="47" facs="source.pdf#page=47" />
+          <lg>
+            <l>The edge approaches,</l>
+            <l>not sharp,</l>
+            <l>but glowing,</l>
+            <l>a line of light</l>
+            <l>on the horizon.</l>
+          </lg>
+          <lg>
+            <l>It calls to me softly,</l>
+            <l>a pull I cannot ignore,</l>
+            <l>even as I hesitate</l>
+            <l>to move forward.</l>
+          </lg>
+          <lg>
+            <l>The glow is gentle,</l>
+            <l>a reminder that some edges</l>
+            <l>are not to be feared,</l>
+            <l>but to be crossed.</l>
+          </lg>
+          <lg>
+            <l>I step closer,</l>
+            <l>feeling the warmth</l>
+            <l>of the light against my skin,</l>
+            <l>knowing that this edge</l>
+            <l>is a beginning,</l>
+            <l>not an end.</l>
+          </lg>
+          <lg>
+            <l>And in this glow,</l>
+          </lg>
+          <pb n="48" facs="source.pdf#page=48" />
+          <lg>
+            <l>I find my edge,</l>
+            <l>a threshold of becoming,</l>
+            <l>where the shadows</l>
+            <l>give way to light.</l>
+          </lg>
+        </div>
+        <div type="poem" n="67" xml:id="urn-067" corresp="source.pdf#page=48">
+          <head>This Time, My Unraveling</head>
+          <pb n="48" facs="source.pdf#page=48" />
+          <lg>
+            <l>Time unravels,</l>
+            <l>a thread pulled loose</l>
+            <l>from the fabric of the day,</l>
+            <l>fraying at the edges</l>
+            <l>of what I thought was whole.</l>
+          </lg>
+          <lg>
+            <l>It drifts in strands,</l>
+            <l>moments unraveling slowly,</l>
+            <l>each one falling apart</l>
+            <l>before I can catch it.</l>
+          </lg>
+          <lg>
+            <l>I hold the end of the thread,</l>
+            <l>trying to keep it from slipping</l>
+            <l>through my fingers,</l>
+            <l>but it pulls away,</l>
+            <l>and with it,</l>
+            <l>I begin to unravel too.</l>
+          </lg>
+          <lg>
+            <l>Still, I follow,</l>
+            <l>letting time unwind,</l>
+            <l>knowing that in this unraveling,</l>
+            <l>there is release.</l>
+          </lg>
+          <lg>
+            <l>And in this time,</l>
+            <l>I find the unraveling,</l>
+            <l>not as a loss,</l>
+            <l>but as a letting go.</l>
+          </lg>
+        </div>
+        <div type="poem" n="68" xml:id="urn-068" corresp="source.pdf#page=48">
+          <head>This Second, My Life</head>
+          <pb n="48" facs="source.pdf#page=48" />
+          <lg>
+            <l>A second stretches,</l>
+            <l>longer than I thought possible,</l>
+            <l>holding within it</l>
+            <l>the weight of everything</l>
+            <l>I am.</l>
+          </lg>
+          <lg>
+            <l>It lingers,</l>
+            <l>a breath suspended,</l>
+            <l>a moment so full</l>
+          </lg>
+          <pb n="49" facs="source.pdf#page=49" />
+          <lg>
+            <l>it threatens to overflow.</l>
+          </lg>
+          <lg>
+            <l>In this second,</l>
+            <l>I see my life,</l>
+            <l>not as a linear path,</l>
+            <l>but as a series of pulses,</l>
+            <l>each one holding a universe</l>
+            <l>of its own.</l>
+          </lg>
+          <lg>
+            <l>Still, the second moves,</l>
+            <l>slipping into the next,</l>
+            <l>and with it,</l>
+            <l>I move too,</l>
+            <l>carried forward</l>
+            <l>by the rhythm of time.</l>
+          </lg>
+          <lg>
+            <l>And in this second,</l>
+            <l>I find my life—</l>
+            <l>not as a moment,</l>
+            <l>but as a continuous becoming.</l>
+          </lg>
+        </div>
+        <div type="poem" n="69" xml:id="urn-069" corresp="source.pdf#page=49">
+          <head>This Fragment, My World</head>
+          <pb n="49" facs="source.pdf#page=49" />
+          <lg>
+            <l>A fragment lies before me,</l>
+            <l>small and sharp,</l>
+            <l>a piece of something</l>
+            <l>I have yet to name.</l>
+          </lg>
+          <lg>
+            <l>It glints in the light,</l>
+            <l>reflecting not what is broken,</l>
+            <l>but what still shines</l>
+            <l>within the cracks.</l>
+          </lg>
+          <lg>
+            <l>I hold it close,</l>
+            <l>this fragment of my world,</l>
+            <l>knowing it is part</l>
+            <l>of something larger,</l>
+            <l>something I cannot yet see.</l>
+          </lg>
+          <lg>
+            <l>Each step forward</l>
+            <l>brings me closer to the whole,</l>
+            <l>but for now,</l>
+            <l>I am content with the fragment.</l>
+          </lg>
+          <pb n="50" facs="source.pdf#page=50" />
+          <lg>
+            <l>And in this fragment,</l>
+            <l>I find my world,</l>
+            <l>not as it should be,</l>
+            <l>but as it is—</l>
+            <l>splintered,</l>
+            <l>but bright.</l>
+          </lg>
+        </div>
+        <div type="poem" n="70" xml:id="urn-070" corresp="source.pdf#page=50">
+          <head>This Breaking, My Whole</head>
+          <pb n="50" facs="source.pdf#page=50" />
+          <lg>
+            <l>The breaking comes,</l>
+            <l>not with violence,</l>
+            <l>but with a quiet shattering,</l>
+            <l>a gentle fracture</l>
+            <l>that opens without pain.</l>
+          </lg>
+          <lg>
+            <l>It spreads through me,</l>
+            <l>breaking apart</l>
+            <l>the pieces I thought</l>
+            <l>were solid,</l>
+            <l>but leaving room</l>
+            <l>for something new to form.</l>
+          </lg>
+          <lg>
+            <l>In the breaking,</l>
+            <l>there is no loss,</l>
+            <l>only the chance</l>
+            <l>to rebuild.</l>
+          </lg>
+          <lg>
+            <l>And in this breaking,</l>
+            <l>I find my whole—</l>
+            <l>not as something shattered,</l>
+            <l>but as something</l>
+            <l>that has always been</l>
+            <l>waiting to emerge.</l>
+          </lg>
+        </div>
+      </div>
+      <div type="chapter" n="8" xml:id="chapter-08">
+        <head>Where Light Begins</head>
+        <div type="poem" n="71" xml:id="urn-071" corresp="source.pdf#page=50">
+          <head>This Light, My Beginning</head>
+          <pb n="50" facs="source.pdf#page=50" />
+          <lg>
+            <l>Light gathers at the horizon,</l>
+            <l>soft and golden,</l>
+            <l>stretching out its fingers</l>
+            <l>to pull me from the dark.</l>
+          </lg>
+          <lg>
+            <l>It feels like a beginning,</l>
+          </lg>
+          <pb n="51" facs="source.pdf#page=51" />
+          <lg>
+            <l>a moment where the past dissolves</l>
+            <l>into something new,</l>
+            <l>something brighter.</l>
+          </lg>
+          <lg>
+            <l>I step into the light,</l>
+            <l>letting it wrap around me,</l>
+            <l>warm and familiar,</l>
+            <l>as if it has been waiting for me all along.</l>
+          </lg>
+          <lg>
+            <l>The shadows fall away,</l>
+            <l>retreating into the corners</l>
+            <l>where they belong,</l>
+            <l>and I walk forward, unafraid.</l>
+          </lg>
+          <lg>
+            <l>Still, the light grows,</l>
+            <l>expanding into the world,</l>
+            <l>illuminating the path</l>
+            <l>I did not know I was on.</l>
+          </lg>
+          <lg>
+            <l>And in this light,</l>
+            <l>I find my beginning,</l>
+            <l>not as a place,</l>
+            <l>but as a becoming.</l>
+          </lg>
+        </div>
+        <div type="poem" n="72" xml:id="urn-072" corresp="source.pdf#page=51">
+          <head>This Shadow, My Becoming</head>
+          <pb n="51" facs="source.pdf#page=51" />
+          <lg>
+            <l>The shadow follows,</l>
+            <l>but now it feels different,</l>
+            <l>not as a weight,</l>
+            <l>but as a reminder of what I am becoming.</l>
+          </lg>
+          <lg>
+            <l>It moves with me,</l>
+            <l>its darkness no longer a burden,</l>
+            <l>but a part of the light</l>
+            <l>that surrounds me.</l>
+          </lg>
+          <lg>
+            <l>Each step forward</l>
+            <l>brings the shadow closer,</l>
+            <l>until it becomes a part of me,</l>
+            <l>no longer separate, no longer feared.</l>
+          </lg>
+          <lg>
+            <l>The shadow is not the end,</l>
+            <l>but a necessary part</l>
+            <l>of the light I am stepping into,</l>
+          </lg>
+          <pb n="52" facs="source.pdf#page=52" />
+          <lg>
+            <l>a balance I am learning to accept.</l>
+          </lg>
+          <lg>
+            <l>Still, I walk forward,</l>
+            <l>knowing that the shadow</l>
+            <l>is not something to escape,</l>
+            <l>but something to embrace.</l>
+          </lg>
+          <lg>
+            <l>And in this shadow,</l>
+            <l>I find my becoming,</l>
+            <l>not as something distant,</l>
+            <l>but as something I have carried all along.</l>
+          </lg>
+        </div>
+        <div type="poem" n="73" xml:id="urn-073" corresp="source.pdf#page=52">
+          <head>This Sky, My Turning</head>
+          <pb n="52" facs="source.pdf#page=52" />
+          <lg>
+            <l>The sky stretches above,</l>
+            <l>vast and endless,</l>
+            <l>a canvas of colors</l>
+            <l>that shift and turn with the day.</l>
+          </lg>
+          <lg>
+            <l>I watch it change,</l>
+            <l>each moment a new hue,</l>
+            <l>each turn a reminder</l>
+            <l>that nothing stays the same.</l>
+          </lg>
+          <lg>
+            <l>The sky holds me,</l>
+            <l>even as it moves,</l>
+            <l>its turning a reflection</l>
+            <l>of the changes I feel within.</l>
+          </lg>
+          <lg>
+            <l>Still, I stand beneath it,</l>
+            <l>letting the sky turn,</l>
+            <l>letting its vastness remind me</l>
+            <l>that I am part of something greater.</l>
+          </lg>
+          <lg>
+            <l>And in this sky,</l>
+            <l>I find my turning,</l>
+            <l>a quiet shift</l>
+            <l>into something more.</l>
+          </lg>
+        </div>
+        <div type="poem" n="74" xml:id="urn-074" corresp="source.pdf#page=52">
+          <head>This Day, My Shadow</head>
+          <pb n="52" facs="source.pdf#page=52" />
+          <lg>
+            <l>The day unfolds slowly,</l>
+            <l>its light soft and steady,</l>
+            <l>and I walk through it,</l>
+            <l>my shadow by my side.</l>
+          </lg>
+          <pb n="53" facs="source.pdf#page=53" />
+          <lg>
+            <l>The shadow no longer feels heavy,</l>
+            <l>no longer something to fear,</l>
+            <l>but a part of the day</l>
+            <l>that follows without question.</l>
+          </lg>
+          <lg>
+            <l>Each step I take,</l>
+            <l>the shadow mirrors,</l>
+            <l>a quiet presence</l>
+            <l>that keeps pace with the sun.</l>
+          </lg>
+          <lg>
+            <l>The day stretches on,</l>
+            <l>and I realize the shadow</l>
+            <l>is not a burden,</l>
+            <l>but a companion.</l>
+          </lg>
+          <lg>
+            <l>Still, the light remains,</l>
+            <l>guiding both shadow and self,</l>
+            <l>and I find peace</l>
+            <l>in the balance of the two.</l>
+          </lg>
+          <lg>
+            <l>And in this day,</l>
+            <l>I find my shadow,</l>
+            <l>not as something to escape,</l>
+            <l>but as something that belongs.</l>
+          </lg>
+        </div>
+        <div type="poem" n="75" xml:id="urn-075" corresp="source.pdf#page=53">
+          <head>This Light, My Birth</head>
+          <pb n="53" facs="source.pdf#page=53" />
+          <lg>
+            <l>Light breaks through the clouds,</l>
+            <l>soft and gentle,</l>
+            <l>a moment of birth</l>
+            <l>in the quiet dawn.</l>
+          </lg>
+          <lg>
+            <l>It feels like the beginning,</l>
+            <l>a moment where the world</l>
+            <l>opens its eyes</l>
+            <l>and takes its first breath.</l>
+          </lg>
+          <lg>
+            <l>I stand in the light,</l>
+            <l>feeling its warmth on my skin,</l>
+            <l>as if the day itself</l>
+            <l>were welcoming me into its fold.</l>
+          </lg>
+          <lg>
+            <l>The light holds me,</l>
+          </lg>
+          <pb n="54" facs="source.pdf#page=54" />
+          <lg>
+            <l>cradles me in its glow,</l>
+            <l>and I realize this is a birth,</l>
+            <l>not of something new,</l>
+            <l>but of something remembered.</l>
+          </lg>
+          <lg>
+            <l>Still, the light grows,</l>
+            <l>expanding into the morning,</l>
+            <l>and I walk forward,</l>
+            <l>reborn into the day.</l>
+          </lg>
+          <lg>
+            <l>And in this light,</l>
+            <l>I find my birth,</l>
+            <l>a reminder that beginnings</l>
+            <l>are always waiting.</l>
+          </lg>
+        </div>
+        <div type="poem" n="76" xml:id="urn-076" corresp="source.pdf#page=54">
+          <head>This Sky, My Fall</head>
+          <pb n="54" facs="source.pdf#page=54" />
+          <lg>
+            <l>The sky opens wide,</l>
+            <l>a canvas of blue and gold,</l>
+            <l>and I feel the pull</l>
+            <l>of the earth beneath me.</l>
+          </lg>
+          <lg>
+            <l>There is a fall,</l>
+            <l>not a descent,</l>
+            <l>but a slow surrender</l>
+            <l>to gravity’s quiet pull.</l>
+          </lg>
+          <lg>
+            <l>I let myself fall,</l>
+            <l>not into darkness,</l>
+            <l>but into the arms of the sky,</l>
+            <l>trusting it will hold me.</l>
+          </lg>
+          <lg>
+            <l>Each cloud moves softly,</l>
+            <l>a gentle reminder</l>
+            <l>that falling is not an end,</l>
+            <l>but a way to touch the ground.</l>
+          </lg>
+          <lg>
+            <l>Still, the sky stretches above,</l>
+            <l>vast and endless,</l>
+            <l>and in its reach,</l>
+            <l>I find my place in the fall.</l>
+          </lg>
+          <lg>
+            <l>And in this sky,</l>
+            <l>I fall not away,</l>
+          </lg>
+          <pb n="55" facs="source.pdf#page=55" />
+          <lg>
+            <l>but into something deeper,</l>
+            <l>something that was always mine.</l>
+          </lg>
+        </div>
+        <div type="poem" n="77" xml:id="urn-077" corresp="source.pdf#page=55">
+          <head>This Light, My Lingering</head>
+          <pb n="55" facs="source.pdf#page=55" />
+          <lg>
+            <l>Light lingers at the edge</l>
+            <l>of the day,</l>
+            <l>stretching its fingers</l>
+            <l>across the horizon,</l>
+            <l>refusing to let go.</l>
+          </lg>
+          <lg>
+            <l>It waits,</l>
+            <l>as if knowing</l>
+            <l>that darkness will come,</l>
+            <l>but not yet.</l>
+          </lg>
+          <lg>
+            <l>I stand in the glow,</l>
+            <l>feeling the light’s warmth</l>
+            <l>linger on my skin,</l>
+            <l>a touch that is fading,</l>
+            <l>but not forgotten.</l>
+          </lg>
+          <lg>
+            <l>Each moment stretches,</l>
+            <l>caught in the balance</l>
+            <l>between night and day,</l>
+            <l>between holding on</l>
+            <l>and letting go.</l>
+          </lg>
+          <lg>
+            <l>Still, the light remains,</l>
+            <l>hovering in the quiet dusk,</l>
+            <l>a reminder that some things</l>
+            <l>linger longer than expected.</l>
+          </lg>
+          <lg>
+            <l>And in this light,</l>
+            <l>I find my lingering,</l>
+            <l>a pause before the night</l>
+            <l>enfolds me once again.</l>
+          </lg>
+        </div>
+        <div type="poem" n="78" xml:id="urn-078" corresp="source.pdf#page=55">
+          <head>This Day, My Breaking</head>
+          <pb n="55" facs="source.pdf#page=55" />
+          <lg>
+            <l>The day breaks,</l>
+            <l>not in violence,</l>
+            <l>but in the quiet way</l>
+            <l>morning gives itself</l>
+            <l>to the light.</l>
+          </lg>
+          <pb n="56" facs="source.pdf#page=56" />
+          <lg>
+            <l>Each moment cracks open,</l>
+            <l>releasing the warmth</l>
+            <l>of what was held inside,</l>
+            <l>the promise of a new beginning</l>
+            <l>hidden in the breaking.</l>
+          </lg>
+          <lg>
+            <l>I feel it,</l>
+            <l>this soft fracture,</l>
+            <l>this gentle separation</l>
+            <l>of night from day,</l>
+            <l>of what was from what is.</l>
+          </lg>
+          <lg>
+            <l>Still, the breaking continues,</l>
+            <l>each hour falling away,</l>
+            <l>and I walk through it,</l>
+            <l>not afraid of what shatters.</l>
+          </lg>
+          <lg>
+            <l>For in the breaking,</l>
+            <l>I find the pieces</l>
+            <l>of something I can rebuild,</l>
+            <l>something stronger than before.</l>
+          </lg>
+          <lg>
+            <l>And in this day,</l>
+            <l>I break open too,</l>
+            <l>not into fragments,</l>
+            <l>but into light.</l>
+          </lg>
+        </div>
+        <div type="poem" n="79" xml:id="urn-079" corresp="source.pdf#page=56">
+          <head>This Light, My Self</head>
+          <pb n="56" facs="source.pdf#page=56" />
+          <lg>
+            <l>The light finds me,</l>
+            <l>not as a searcher,</l>
+            <l>but as one who has always known</l>
+            <l>where I am.</l>
+          </lg>
+          <lg>
+            <l>It settles into my skin,</l>
+            <l>a quiet presence</l>
+            <l>that reminds me</l>
+            <l>I have been seen.</l>
+          </lg>
+          <lg>
+            <l>I am not lost,</l>
+            <l>not hidden,</l>
+            <l>but held in the warmth</l>
+            <l>of the light’s gaze.</l>
+          </lg>
+          <pb n="57" facs="source.pdf#page=57" />
+          <lg>
+            <l>Each ray touches me,</l>
+            <l>tracing the outlines</l>
+            <l>of who I am,</l>
+            <l>and I realize</l>
+            <l>I have been here all along.</l>
+          </lg>
+          <lg>
+            <l>Still, the light grows,</l>
+            <l>its reach expanding,</l>
+            <l>and in it,</l>
+            <l>I find the self</l>
+            <l>I thought I had forgotten.</l>
+          </lg>
+          <lg>
+            <l>And in this light,</l>
+            <l>I find my self,</l>
+            <l>not as something lost,</l>
+            <l>but as something found.</l>
+          </lg>
+        </div>
+        <div type="poem" n="80" xml:id="urn-080" corresp="source.pdf#page=57">
+          <head>This Night, My Holding</head>
+          <pb n="57" facs="source.pdf#page=57" />
+          <lg>
+            <l>The night comes softly,</l>
+            <l>not as an ending,</l>
+            <l>but as a quiet holding</l>
+            <l>of all that came before.</l>
+          </lg>
+          <lg>
+            <l>It wraps itself around me,</l>
+            <l>a blanket of stars and shadow,</l>
+            <l>a comfort in the stillness</l>
+            <l>that fills the space between.</l>
+          </lg>
+          <lg>
+            <l>I feel its arms,</l>
+            <l>gentle and vast,</l>
+            <l>pulling me close,</l>
+            <l>not to close my eyes,</l>
+            <l>but to open them</l>
+            <l>to what I have not yet seen.</l>
+          </lg>
+          <lg>
+            <l>Each breath in the night</l>
+            <l>is a reminder</l>
+            <l>that even in darkness,</l>
+            <l>there is light,</l>
+            <l>waiting to be found.</l>
+          </lg>
+          <lg>
+            <l>Still, the night holds me,</l>
+          </lg>
+          <pb n="58" facs="source.pdf#page=58" />
+          <lg>
+            <l>not with fear,</l>
+            <l>but with tenderness,</l>
+            <l>and I surrender to its care.</l>
+          </lg>
+          <lg>
+            <l>And in this night,</l>
+            <l>I find my holding,</l>
+            <l>a place to rest,</l>
+            <l>to be held,</l>
+            <l>until the light returns.</l>
+          </lg>
+        </div>
+      </div>
+      <div type="chapter" n="9" xml:id="chapter-09">
+        <head>The Sound</head>
+        <div type="poem" n="81" xml:id="urn-081" corresp="source.pdf#page=58">
+          <head>This Silence, My Voice</head>
+          <pb n="58" facs="source.pdf#page=58" />
+          <lg>
+            <l>The silence expands,</l>
+            <l>a field untended for years,</l>
+            <l>where seeds fell and bloomed</l>
+            <l>without sound, without witness.</l>
+          </lg>
+          <lg>
+            <l>Now I walk through it,</l>
+            <l>hearing the quiet hum of life—</l>
+            <l>the unsaid ripens in the air,</l>
+            <l>heavy with the weight of waiting.</l>
+          </lg>
+          <lg>
+            <l>My voice rises,</l>
+            <l>not from the throat,</l>
+            <l>but from the stillness,</l>
+            <l>carving through the quiet,</l>
+            <l>a blade forged from silence itself.</l>
+          </lg>
+          <lg>
+            <l>Every word pulses,</l>
+            <l>a heartbeat against the unspoken,</l>
+            <l>and the sound shapes itself</l>
+            <l>into meaning, not for its volume,</l>
+            <l>but for the silence it leaves behind.</l>
+          </lg>
+          <lg>
+            <l>And in this silence,</l>
+            <l>I find my voice—</l>
+            <l>a soft song, vast as a field</l>
+            <l>and full as the spaces between the stars.</l>
+          </lg>
+        </div>
+        <div type="poem" n="82" xml:id="urn-082" corresp="source.pdf#page=59">
+          <head>This Space, My Self</head>
+          <pb n="59" facs="source.pdf#page=59" />
+          <lg>
+            <l>The air between us hums,</l>
+            <l>stretched wide and deep,</l>
+            <l>a distance measured not by miles</l>
+            <l>but by presence.</l>
+          </lg>
+          <lg>
+            <l>I step into it,</l>
+            <l>not fearing its emptiness,</l>
+            <l>for it is full of echoes—</l>
+            <l>memories etched in light and shadow,</l>
+            <l>reminders that I have always been more</l>
+            <l>than the lines that form me.</l>
+          </lg>
+          <lg>
+            <l>In this space, I breathe.</l>
+            <l>Each breath unfurls,</l>
+            <l>spreading like ink on paper,</l>
+            <l>revealing the self beneath the self,</l>
+            <l>a fluid figure moving through the endlessness.</l>
+          </lg>
+          <lg>
+            <l>The edges blur,</l>
+            <l>and the boundaries I clung to</l>
+            <l>dissolve into the air.</l>
+          </lg>
+          <lg>
+            <l>Still, I stand,</l>
+            <l>knowing that I am not defined</l>
+            <l>by what contains me,</l>
+            <l>but by what flows within.</l>
+          </lg>
+          <lg>
+            <l>And in this space,</l>
+            <l>I find my self,</l>
+            <l>vast and boundless,</l>
+            <l>a presence that fills the sky.</l>
+          </lg>
+        </div>
+        <div type="poem" n="83" xml:id="urn-083" corresp="source.pdf#page=59">
+          <head>This Silence, My Sound</head>
+          <pb n="59" facs="source.pdf#page=59" />
+          <lg>
+            <l>There is a sound in the silence,</l>
+            <l>not an absence, but a presence,</l>
+            <l>a hum that vibrates just beneath the skin.</l>
+          </lg>
+          <lg>
+            <l>It moves like water over stone,</l>
+            <l>slow, insistent, shaping everything</l>
+            <l>without force, without violence.</l>
+          </lg>
+          <lg>
+            <l>I lean into it,</l>
+          </lg>
+          <pb n="60" facs="source.pdf#page=60" />
+          <lg>
+            <l>letting the sound become a part of me,</l>
+            <l>feeling the resonance deepen,</l>
+            <l>turning the bones of my body</l>
+            <l>into instruments of knowing.</l>
+          </lg>
+          <lg>
+            <l>This silence hums with everything—</l>
+            <l>the sound of all that was,</l>
+            <l>all that could be,</l>
+            <l>and all that never needed to be.</l>
+          </lg>
+          <lg>
+            <l>It is not emptiness,</l>
+            <l>but a fullness that cannot be contained</l>
+            <l>in mere words or music.</l>
+          </lg>
+          <lg>
+            <l>Still, I listen,</l>
+            <l>as the silence grows louder,</l>
+            <l>until it becomes everything—</l>
+            <l>and in its pulse,</l>
+            <l>I find my own sound,</l>
+            <l>quiet as breath,</l>
+            <l>but vast as the world.</l>
+          </lg>
+        </div>
+        <div type="poem" n="84" xml:id="urn-084" corresp="source.pdf#page=60">
+          <head>This Silence, My Air</head>
+          <pb n="60" facs="source.pdf#page=60" />
+          <lg>
+            <l>The air holds its breath,</l>
+            <l>as if the universe itself has paused,</l>
+            <l>waiting for the right moment to exhale.</l>
+          </lg>
+          <lg>
+            <l>In that pause, I stand,</l>
+            <l>my lungs full of silence,</l>
+            <l>each breath a promise not yet spoken.</l>
+          </lg>
+          <lg>
+            <l>The air is thick with potential,</l>
+            <l>a living thing that presses against me,</l>
+            <l>demanding to be felt, to be known.</l>
+          </lg>
+          <lg>
+            <l>Each inhalation carries the weight of centuries,</l>
+            <l>and every exhalation releases</l>
+            <l>the burden of all that was never said.</l>
+          </lg>
+          <lg>
+            <l>I breathe it in,</l>
+            <l>this silent air,</l>
+            <l>and with it, I breathe in the knowing—</l>
+            <l>that nothing is ever truly still,</l>
+          </lg>
+          <pb n="61" facs="source.pdf#page=61" />
+          <lg>
+            <l>even when the world is silent.</l>
+          </lg>
+          <lg>
+            <l>And in this air,</l>
+            <l>I find the breath of the universe,</l>
+            <l>moving through me,</l>
+            <l>carrying me forward.</l>
+          </lg>
+        </div>
+        <div type="poem" n="85" xml:id="urn-085" corresp="source.pdf#page=61">
+          <head>This Silence, My Weight</head>
+          <pb n="61" facs="source.pdf#page=61" />
+          <lg>
+            <l>The silence is heavy,</l>
+            <l>not with absence, but with meaning—</l>
+            <l>it presses down like a memory</l>
+            <l>too full to be held by words.</l>
+          </lg>
+          <lg>
+            <l>I carry it in my chest,</l>
+            <l>this weight that grows heavier</l>
+            <l>the longer I remain still.</l>
+          </lg>
+          <lg>
+            <l>It holds the stories of everything</l>
+            <l>I’ve ever lost,</l>
+            <l>everything I’ve ever loved—</l>
+            <l>all folded into the folds of quiet.</l>
+          </lg>
+          <lg>
+            <l>But this weight is not a burden,</l>
+            <l>it is a form,</l>
+            <l>a shape that defines the edges</l>
+            <l>of who I am becoming.</l>
+          </lg>
+          <lg>
+            <l>Still, I carry it,</l>
+            <l>each step a reminder</l>
+            <l>that silence is never empty—</l>
+            <l>it is the sound of the soul at rest.</l>
+          </lg>
+          <lg>
+            <l>And in this weight,</l>
+            <l>I find my strength—</l>
+            <l>not in what I put down,</l>
+            <l>but in what I carry with grace.</l>
+          </lg>
+        </div>
+        <div type="poem" n="86" xml:id="urn-086" corresp="source.pdf#page=61">
+          <head>This Breath, My World</head>
+          <pb n="61" facs="source.pdf#page=61" />
+          <lg>
+            <l>The world breathes with me,</l>
+            <l>in tandem with every exhale,</l>
+            <l>and I am reminded</l>
+            <l>that I am part of something larger,</l>
+            <l>something infinite.</l>
+          </lg>
+          <pb n="62" facs="source.pdf#page=62" />
+          <lg>
+            <l>Each breath I take</l>
+            <l>connects me to the ground beneath my feet,</l>
+            <l>to the sky above my head,</l>
+            <l>and to the vastness between.</l>
+          </lg>
+          <lg>
+            <l>The pulse of the earth moves through me,</l>
+            <l>its rhythm syncing with mine,</l>
+            <l>and in this quiet moment,</l>
+            <l>I realize that I am not alone—</l>
+            <l>I have never been alone.</l>
+          </lg>
+          <lg>
+            <l>Still, the breath moves,</l>
+            <l>carrying the world with it,</l>
+            <l>as if every inhale pulls us closer</l>
+            <l>to the center of the universe.</l>
+          </lg>
+          <lg>
+            <l>And in this breath,</l>
+            <l>I find my world—</l>
+            <l>not as something separate from me,</l>
+            <l>but as something I am a part of,</l>
+            <l>an extension of all that lives.</l>
+          </lg>
+        </div>
+        <div type="poem" n="87" xml:id="urn-087" corresp="source.pdf#page=62">
+          <head>This Quiet, My Self</head>
+          <pb n="62" facs="source.pdf#page=62" />
+          <lg>
+            <l>In the quiet, I find myself.</l>
+            <l>Not the self I show the world,</l>
+            <l>but the self that lives beneath the surface,</l>
+            <l>hidden in the folds of silence.</l>
+          </lg>
+          <lg>
+            <l>It is in this stillness</l>
+            <l>that I begin to see clearly—</l>
+            <l>the lines of my face,</l>
+            <l>the contours of my heart,</l>
+            <l>the edges of my soul.</l>
+          </lg>
+          <lg>
+            <l>The quiet strips away</l>
+            <l>everything that is not true,</l>
+            <l>everything that is not mine to hold.</l>
+          </lg>
+          <lg>
+            <l>And what is left</l>
+            <l>is a self made of light and shadow,</l>
+            <l>a figure that stands tall,</l>
+            <l>even in the absence of sound.</l>
+          </lg>
+          <pb n="63" facs="source.pdf#page=63" />
+          <lg>
+            <l>Still, the quiet remains,</l>
+            <l>and in its embrace,</l>
+            <l>I find a truth</l>
+            <l>I have always known—</l>
+            <l>that I am enough,</l>
+            <l>exactly as I am.</l>
+          </lg>
+          <lg>
+            <l>And in this quiet,</l>
+            <l>I find my self,</l>
+            <l>whole and complete.</l>
+          </lg>
+        </div>
+        <div type="poem" n="88" xml:id="urn-088" corresp="source.pdf#page=63">
+          <head>This Silence, My Knowing</head>
+          <pb n="63" facs="source.pdf#page=63" />
+          <lg>
+            <l>The silence holds the answer,</l>
+            <l>not in words,</l>
+            <l>but in the space between them.</l>
+          </lg>
+          <lg>
+            <l>It cradles the truth</l>
+            <l>with hands made of air,</l>
+            <l>gently offering it to me</l>
+            <l>without force, without expectation.</l>
+          </lg>
+          <lg>
+            <l>Each pause is a moment of clarity,</l>
+            <l>each breath a chance to understand</l>
+            <l>what cannot be spoken aloud.</l>
+          </lg>
+          <lg>
+            <l>The knowing comes softly,</l>
+            <l>like a feather landing in my palm,</l>
+            <l>light but sure,</l>
+            <l>delicate but undeniable.</l>
+          </lg>
+          <lg>
+            <l>Still, the silence stretches,</l>
+            <l>offering more than I can hold,</l>
+            <l>more than I can see.</l>
+          </lg>
+          <lg>
+            <l>And in this silence,</l>
+            <l>I find my knowing—</l>
+            <l>not as a revelation,</l>
+            <l>but as a quiet certainty</l>
+            <l>that was always there,</l>
+            <l>waiting for me to listen.</l>
+          </lg>
+        </div>
+        <div type="poem" n="89" xml:id="urn-089" corresp="source.pdf#page=63">
+          <head>This Silence, My Memory</head>
+          <pb n="64" facs="source.pdf#page=64" />
+          <lg>
+            <l>In the silence,</l>
+            <l>the past returns,</l>
+            <l>not as a ghost,</l>
+            <l>but as a whisper,</l>
+            <l>faint but clear.</l>
+          </lg>
+          <lg>
+            <l>The memories rise like mist,</l>
+            <l>slowly, softly,</l>
+            <l>until they surround me,</l>
+            <l>wrapping me in the warmth of days</l>
+            <l>long gone but not forgotten.</l>
+          </lg>
+          <lg>
+            <l>Each memory is a breath,</l>
+            <l>each breath a moment</l>
+            <l>etched into the quiet,</l>
+            <l>held by the stillness.</l>
+          </lg>
+          <lg>
+            <l>Still, I stand in the silence,</l>
+            <l>letting the memories drift past me,</l>
+            <l>not clinging to them,</l>
+            <l>but letting them flow.</l>
+          </lg>
+          <lg>
+            <l>And in this silence,</l>
+            <l>I find my memory,</l>
+            <l>not as something to be held,</l>
+            <l>but as something to be released,</l>
+            <l>a story told in the language of quiet.</l>
+          </lg>
+        </div>
+        <div type="poem" n="90" xml:id="urn-090" corresp="source.pdf#page=64">
+          <head>This Stillness, My Truth</head>
+          <pb n="64" facs="source.pdf#page=64" />
+          <lg>
+            <l>The stillness settles,</l>
+            <l>not as a weight,</l>
+            <l>but as a peace—</l>
+            <l>a moment where all things become clear,</l>
+            <l>where all truths rise to the surface.</l>
+          </lg>
+          <lg>
+            <l>In this quiet space,</l>
+            <l>I find what I’ve been searching for,</l>
+            <l>not in the noise,</l>
+            <l>but in the absence of it.</l>
+          </lg>
+          <lg>
+            <l>The truth does not scream,</l>
+            <l>it whispers.</l>
+            <l>It does not demand,</l>
+            <l>it waits.</l>
+          </lg>
+          <pb n="65" facs="source.pdf#page=65" />
+          <lg>
+            <l>And in the waiting,</l>
+            <l>I realize that the truth</l>
+            <l>was never something to be found,</l>
+            <l>but something to be remembered.</l>
+          </lg>
+          <lg>
+            <l>Still, the stillness remains,</l>
+            <l>holding me gently,</l>
+            <l>offering me the chance</l>
+            <l>to see what was always there.</l>
+          </lg>
+          <lg>
+            <l>And in this stillness,</l>
+            <l>I find my truth—</l>
+            <l>not as an answer,</l>
+            <l>but as a reflection</l>
+            <l>of everything I already knew.</l>
+          </lg>
+        </div>
+      </div>
+      <div type="chapter" n="10" xml:id="chapter-10">
+        <head>Unknown Unknowns</head>
+        <div type="poem" n="91" xml:id="urn-091" corresp="source.pdf#page=65">
+          <head>This Edge, My Knowing</head>
+          <pb n="65" facs="source.pdf#page=65" />
+          <lg>
+            <l>The edge is sharp,</l>
+            <l>but not as a blade—</l>
+            <l>it is the line where knowing ends</l>
+            <l>and mystery begins.</l>
+          </lg>
+          <lg>
+            <l>I stand at the edge,</l>
+            <l>feeling its pull,</l>
+            <l>its invitation to step beyond</l>
+            <l>what I think I know.</l>
+          </lg>
+          <lg>
+            <l>Each step closer</l>
+            <l>brings a clarity,</l>
+            <l>not of what is,</l>
+            <l>but of what is possible.</l>
+          </lg>
+          <lg>
+            <l>The edge does not cut,</l>
+            <l>but it challenges,</l>
+            <l>it asks for surrender</l>
+            <l>to the unknown.</l>
+          </lg>
+          <lg>
+            <l>Still, I stand,</l>
+            <l>ready to cross,</l>
+            <l>ready to leave behind</l>
+          </lg>
+          <pb n="66" facs="source.pdf#page=66" />
+          <lg>
+            <l>the safety of what is known.</l>
+          </lg>
+          <lg>
+            <l>And in this edge,</l>
+            <l>I find my knowing,</l>
+            <l>not in certainty,</l>
+            <l>but in the willingness to not know.</l>
+          </lg>
+        </div>
+        <div type="poem" n="92" xml:id="urn-092" corresp="source.pdf#page=66">
+          <head>This Unknown, My Heart</head>
+          <pb n="66" facs="source.pdf#page=66" />
+          <lg>
+            <l>The unknown pulses in my chest,</l>
+            <l>a heartbeat I cannot predict,</l>
+            <l>but trust all the same.</l>
+          </lg>
+          <lg>
+            <l>It carries me forward,</l>
+            <l>through the fog of uncertainty,</l>
+            <l>guiding me even when I cannot see</l>
+            <l>what lies ahead.</l>
+          </lg>
+          <lg>
+            <l>Each beat is a step,</l>
+            <l>each pulse a reminder</l>
+            <l>that the heart knows</l>
+            <l>what the mind does not.</l>
+          </lg>
+          <lg>
+            <l>The unknown does not frighten,</l>
+            <l>but it hums with possibility,</l>
+            <l>a song I have yet to learn</l>
+            <l>but feel in my bones.</l>
+          </lg>
+          <lg>
+            <l>Still, I move forward,</l>
+            <l>letting the unknown pull me,</l>
+            <l>trusting that my heart</l>
+            <l>will lead the way.</l>
+          </lg>
+          <lg>
+            <l>And in this unknown,</l>
+            <l>I find my heart,</l>
+            <l>not as something to protect,</l>
+            <l>but as something to follow.</l>
+          </lg>
+        </div>
+        <div type="poem" n="93" xml:id="urn-093" corresp="source.pdf#page=66">
+          <head>This Void, My Step</head>
+          <pb n="66" facs="source.pdf#page=66" />
+          <lg>
+            <l>The void is vast,</l>
+            <l>but it is not empty—</l>
+            <l>it is filled with the steps</l>
+            <l>I have yet to take.</l>
+          </lg>
+          <pb n="67" facs="source.pdf#page=67" />
+          <lg>
+            <l>I stand on the edge,</l>
+            <l>looking into the nothing,</l>
+            <l>but knowing that within it</l>
+            <l>lies the path I have not yet walked.</l>
+          </lg>
+          <lg>
+            <l>Each step is a leap,</l>
+            <l>not into darkness,</l>
+            <l>but into the possibility</l>
+            <l>that the void holds.</l>
+          </lg>
+          <lg>
+            <l>Still, the void waits,</l>
+            <l>its silence a challenge,</l>
+            <l>its emptiness a canvas</l>
+            <l>for what is to come.</l>
+          </lg>
+          <lg>
+            <l>And in this void,</l>
+            <l>I find my step,</l>
+            <l>not hesitant,</l>
+            <l>but sure,</l>
+            <l>knowing that the void</l>
+            <l>is only the beginning.</l>
+          </lg>
+        </div>
+        <div type="poem" n="94" xml:id="urn-094" corresp="source.pdf#page=67">
+          <head>This Horizon, My Distance</head>
+          <pb n="67" facs="source.pdf#page=67" />
+          <lg>
+            <l>The horizon stretches,</l>
+            <l>a line that never ends,</l>
+            <l>but always calls me forward,</l>
+            <l>always just beyond reach.</l>
+          </lg>
+          <lg>
+            <l>It is not a destination,</l>
+            <l>but a reminder</l>
+            <l>that the journey is what matters,</l>
+            <l>that the distance is where we grow.</l>
+          </lg>
+          <lg>
+            <l>Each step I take</l>
+            <l>brings me closer,</l>
+            <l>but the horizon remains,</l>
+            <l>always moving with me,</l>
+            <l>always just ahead.</l>
+          </lg>
+          <lg>
+            <l>Still, I walk,</l>
+            <l>not to reach the end,</l>
+            <l>but to learn from the distance,</l>
+            <l>to find myself in the space</l>
+            <l>between here and there.</l>
+          </lg>
+          <pb n="68" facs="source.pdf#page=68" />
+          <lg>
+            <l>And in this horizon,</l>
+            <l>I find my distance,</l>
+            <l>not as a measure of time,</l>
+            <l>but as a way to understand</l>
+            <l>what lies beyond.</l>
+          </lg>
+        </div>
+        <div type="poem" n="95" xml:id="urn-095" corresp="source.pdf#page=68">
+          <head>This Knowing, My Limit</head>
+          <pb n="68" facs="source.pdf#page=68" />
+          <lg>
+            <l>Knowing comes in waves,</l>
+            <l>crashing against the shores</l>
+            <l>of what I cannot grasp,</l>
+            <l>what I cannot reach.</l>
+          </lg>
+          <lg>
+            <l>It is a limit,</l>
+            <l>not of knowledge,</l>
+            <l>but of understanding,</l>
+            <l>a boundary I cannot cross.</l>
+          </lg>
+          <lg>
+            <l>But the knowing is enough,</l>
+            <l>it fills the space</l>
+            <l>where certainty ends</l>
+            <l>and curiosity begins.</l>
+          </lg>
+          <lg>
+            <l>Still, I push against it,</l>
+            <l>feeling the edges of my knowing</l>
+            <l>bend but not break,</l>
+            <l>a limit that expands</l>
+            <l>with each question.</l>
+          </lg>
+          <lg>
+            <l>And in this knowing,</l>
+            <l>I find my limit,</l>
+            <l>not as a barrier,</l>
+            <l>but as an invitation to wonder</l>
+            <l>what lies beyond.</l>
+          </lg>
+        </div>
+        <div type="poem" n="96" xml:id="urn-096" corresp="source.pdf#page=68">
+          <head>This Edge, My Beginning</head>
+          <pb n="68" facs="source.pdf#page=68" />
+          <lg>
+            <l>The edge is not an end,</l>
+            <l>but a beginning,</l>
+            <l>a place where what I know</l>
+            <l>meets what I have yet to learn.</l>
+          </lg>
+          <lg>
+            <l>It stretches before me,</l>
+            <l>a line that divides</l>
+          </lg>
+          <pb n="69" facs="source.pdf#page=69" />
+          <lg>
+            <l>the familiar from the unknown,</l>
+            <l>but also connects them.</l>
+          </lg>
+          <lg>
+            <l>Each step toward the edge</l>
+            <l>is a step into something new,</l>
+            <l>something waiting to be discovered,</l>
+            <l>something waiting to be born.</l>
+          </lg>
+          <lg>
+            <l>Still, the edge remains,</l>
+            <l>not as a threat,</l>
+            <l>but as a promise</l>
+            <l>that the beginning is always there,</l>
+            <l>waiting for me to arrive.</l>
+          </lg>
+          <lg>
+            <l>And in this edge,</l>
+            <l>I find my beginning,</l>
+            <l>not as a place,</l>
+            <l>but as a way forward.</l>
+          </lg>
+        </div>
+        <div type="poem" n="97" xml:id="urn-097" corresp="source.pdf#page=69">
+          <head>This Question, My Search</head>
+          <pb n="69" facs="source.pdf#page=69" />
+          <lg>
+            <l>The question is not the answer,</l>
+            <l>but the search,</l>
+            <l>the journey of wondering</l>
+            <l>what could be.</l>
+          </lg>
+          <lg>
+            <l>It lingers in the air,</l>
+            <l>not as doubt,</l>
+            <l>but as curiosity,</l>
+            <l>a pull toward something</l>
+            <l>just out of sight.</l>
+          </lg>
+          <lg>
+            <l>Each question brings a step,</l>
+            <l>not toward certainty,</l>
+            <l>but toward discovery,</l>
+            <l>a path unmarked.</l>
+          </lg>
+          <lg>
+            <l>Still, I follow,</l>
+            <l>not to reach the end,</l>
+            <l>but to understand the asking,</l>
+            <l>to feel the search unfold.</l>
+          </lg>
+          <lg>
+            <l>And in this question,</l>
+            <l>I find my search,</l>
+          </lg>
+          <pb n="70" facs="source.pdf#page=70" />
+          <lg>
+            <l>not as a conclusion,</l>
+            <l>but as a way forward,</l>
+            <l>always becoming.</l>
+          </lg>
+        </div>
+        <div type="poem" n="98" xml:id="urn-098" corresp="source.pdf#page=70">
+          <head>This Uncertainty, My Path</head>
+          <pb n="70" facs="source.pdf#page=70" />
+          <lg>
+            <l>The path is uncertain,</l>
+            <l>winding through places</l>
+            <l>I have never seen,</l>
+            <l>never imagined.</l>
+          </lg>
+          <lg>
+            <l>But I step forward,</l>
+            <l>trusting the ground beneath me,</l>
+            <l>even when I cannot see</l>
+            <l>what lies ahead.</l>
+          </lg>
+          <lg>
+            <l>Each turn is a question,</l>
+            <l>each step a decision</l>
+            <l>made in the dark,</l>
+            <l>but with a faith</l>
+            <l>that the path will hold.</l>
+          </lg>
+          <lg>
+            <l>Still, the uncertainty lingers,</l>
+            <l>not as a fear,</l>
+            <l>but as a guide,</l>
+            <l>a reminder that the unknown</l>
+            <l>is not to be avoided,</l>
+            <l>but embraced.</l>
+          </lg>
+          <lg>
+            <l>And in this uncertainty,</l>
+            <l>I find my path,</l>
+            <l>not straight,</l>
+            <l>but winding,</l>
+            <l>leading me where I need to go.</l>
+          </lg>
+        </div>
+        <div type="poem" n="99" xml:id="urn-099" corresp="source.pdf#page=70">
+          <head>This Line, My Light</head>
+          <pb n="70" facs="source.pdf#page=70" />
+          <lg>
+            <l>The line stretches before me,</l>
+            <l>a thin thread of light</l>
+            <l>in the vastness of the unknown.</l>
+          </lg>
+          <lg>
+            <l>It is fragile,</l>
+            <l>but it holds,</l>
+            <l>guiding me forward</l>
+            <l>through the shadows.</l>
+          </lg>
+          <pb n="71" facs="source.pdf#page=71" />
+          <lg>
+            <l>Each step brings me closer,</l>
+            <l>the light growing brighter,</l>
+            <l>illuminating the edges</l>
+            <l>of what I have yet to understand.</l>
+          </lg>
+          <lg>
+            <l>Still, the line remains,</l>
+            <l>a constant in the uncertainty,</l>
+            <l>a reminder that even in the dark,</l>
+            <l>there is always light to follow.</l>
+          </lg>
+          <lg>
+            <l>And in this line,</l>
+            <l>I find my light,</l>
+            <l>a beacon that leads me,</l>
+            <l>not to answers,</l>
+            <l>but to clarity.</l>
+          </lg>
+        </div>
+        <div type="poem" n="100" xml:id="urn-100" corresp="source.pdf#page=71">
+          <head>This Match, My Knowing</head>
+          <pb n="71" facs="source.pdf#page=71" />
+          <lg>
+            <l>The match strikes,</l>
+            <l>a flare of light</l>
+            <l>in the darkness,</l>
+            <l>brief but brilliant.</l>
+          </lg>
+          <lg>
+            <l>It flickers,</l>
+            <l>a moment of knowing,</l>
+            <l>a spark of understanding</l>
+            <l>that lights the way.</l>
+          </lg>
+          <lg>
+            <l>But the match is not the end,</l>
+            <l>it is the beginning,</l>
+            <l>a single flame</l>
+            <l>that ignites the search</l>
+            <l>for something more.</l>
+          </lg>
+          <lg>
+            <l>Each strike is a revelation,</l>
+            <l>each flicker a glimpse</l>
+            <l>of what lies beyond</l>
+            <l>the shadows.</l>
+          </lg>
+          <lg>
+            <l>Still, the match burns,</l>
+            <l>not as a final answer,</l>
+            <l>but as a guide,</l>
+            <l>a light to carry me forward.</l>
+          </lg>
+          <pb n="72" facs="source.pdf#page=72" />
+          <lg>
+            <l>And in this match,</l>
+            <l>I find my knowing,</l>
+            <l>not as a destination,</l>
+            <l>but as a spark</l>
+            <l>that will lead me through the dark.</l>
+          </lg>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

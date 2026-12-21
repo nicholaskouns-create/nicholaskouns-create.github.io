@@ -1,0 +1,49 @@
+{
+  "title": "This Dream, My Urn",
+  "original": {
+    "file": "source.pdf",
+    "sha256": "9022f538730b9b49bc0ed47fbd320c51f06fb2a924a53a44041da6597db1f18a",
+    "pages": 72
+  },
+  "editorial_policy": "Transcription from PDF text layer; source retained without modification. Page layout and PDF line wrapping may differ. Contents list ends at 98; body contains 100. Repeated titles are independent witnesses. No text rewritten.",
+  "poems": 100,
+  "chapters": 10,
+  "files": {
+    "concordance.json": {
+      "sha256": "78b18947865eb6708e61c47a1fd24dc7f5b11591bdf3f445056f1c774ec79c06",
+      "bytes": 73426
+    },
+    "index.html": {
+      "sha256": "6ce88cdd0420b2cee1ed635ff40ff01c23698d0c1430d949c33cdfdfe1e5cd23",
+      "bytes": 104363
+    },
+    "nexus-collation.json": {
+      "sha256": "4f17ae2477c81220a0964a2b547d2f019f59f79ae6b1f0709de07f192a0bcfb6",
+      "bytes": 778
+    },
+    "poems.json": {
+      "sha256": "d8095c29e842f1a1bb94657649a5017a49cb7a0c1f0f5ec46085b4fcfb3c63b3",
+      "bytes": 142643
+    },
+    "poems.tei.xml": {
+      "sha256": "cfd64201950edc2936788ac10b39d8d48873ea161cf6b8db602b56a47e272a59",
+      "bytes": 132355
+    },
+    "reader.js": {
+      "sha256": "1718af98f69bb9bd28aadebbe9c6d97501189c0caf5f0fc509ae1e71b30a14fb",
+      "bytes": 2922
+    },
+    "reading.txt": {
+      "sha256": "150f127aa89f1a55bff40c82b7e6e7cafb9d34487175dffb0ea99ac5c4efc577",
+      "bytes": 55175
+    },
+    "source.pdf": {
+      "sha256": "9022f538730b9b49bc0ed47fbd320c51f06fb2a924a53a44041da6597db1f18a",
+      "bytes": 630025
+    },
+    "source.txt": {
+      "sha256": "f4ba65b23135120c16b314cf1c20bd5e076eb00f123668e414ab5d6e8e2712c0",
+      "bytes": 60436
+    }
+  }
+}

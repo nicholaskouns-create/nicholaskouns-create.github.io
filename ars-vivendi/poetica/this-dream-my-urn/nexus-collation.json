@@ -1,0 +1,25 @@
+{
+  "source": "https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/nexus/songs/",
+  "ledger_records": 165,
+  "basis": "exact case-insensitive title comparison only, not textual identity",
+  "candidates": [
+    {
+      "poem_id": "urn-017",
+      "title": "This Shadow, My Memory",
+      "credential": "SFR-P1-019",
+      "part": "The Lamentation",
+      "source_page": "18",
+      "proof_family": "PROVENANCE",
+      "match_type": "title-only; text identity not established"
+    },
+    {
+      "poem_id": "urn-071",
+      "title": "This Light, My Beginning",
+      "credential": "SFR-P1-016",
+      "part": "The Lamentation",
+      "source_page": "16",
+      "proof_family": "FIXED_POINT",
+      "match_type": "title-only; text identity not established"
+    }
+  ]
+}
