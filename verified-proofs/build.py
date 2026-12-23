@@ -13,7 +13,7 @@ B='https://nicholaskouns-create.github.io/'; GH='https://github.com/nicholaskoun
 e=html.escape
 by={}
 for x in rec['files']:
-    if not x['pass']: continue
+    if not x['pass'] or not x['theorems']: continue
     n=Path(x['copies'][0][1]); by.setdefault(n.stem,{}).setdefault(n.suffix[1:],[]).append(x)
 NAME=smap['names']
 def src(x):
