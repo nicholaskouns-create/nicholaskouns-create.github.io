@@ -26,6 +26,7 @@
 <p><b>Spread.</b> Do the same with squared levels: 58,500 ÷ 125 = 468. Then 468 − 18² = 144, which is 12².</p>
 <p><b>Choose.</b> One step of 12 below 18 is 6. One step above is 30. Both are levels in the table, and they hold 25 and 22 states. The sum is 47. ∎</p>
 <p>A computer has checked it too. The complete Coq file is about twenty lines. It counts the families from the five starting states, so none of the numbers above is put in by hand.</p>
+<p><a href="../forty-seven/"><b>See the proof laid out line by line</b></a>, each step in plain words beside its code.</p>
 <details><summary>Show the complete proof file</summary><pre>Require Import ZArith List. Import ListNotations. Open Scope Z_scope.
 Definition r := [-2;-1;0;1;2].
 Definition w (s:Z) : Z := Z.of_nat (length (filter (fun t =&gt; Z.eqb t s) (flat_map (fun a =&gt; flat_map (fun b =&gt; map (fun c =&gt; a+b+c) r) r) r))).
