@@ -8,7 +8,7 @@ STOPS=[('start','Start here','One question, one theorem, one proof',R+'start/'),
 ('proofs','The Verified Proofs','101 works by title, in Lean and Coq',R+'verified-proofs/'),
 ('browser','Proof Browser','Read the Lean and Coq source',R+'Identity/site/proof/lean-coq/'),
 ('campaign','100-Stage Campaign','20 documents, five checks each',R+'Identity/site/proof/research-campaign/'),
-('atlas','Formal Proof Atlas','How the proof modules fit together',R+'formal-proof-atlas/'),
+('atlas','Formal Proof Atlas','20 validation groups and their identities',R+'formal-proof-atlas/'),
 ('identity','E47 Identity','The 47 states in depth',R+'e47-identity/'),
 ('clock','Quantum Clock','The clock that times the campaign',R+'quantum-clock/'),
 ('latent','LATENT','Projector proofs and quantum replay',R+'latent/')]
