@@ -17,6 +17,9 @@ Fixpoint evolve (n : nat) (x : X) : X :=
 Theorem projector_iterate : forall n x, P (evolve n x) = P x.
 Proof. induction n as [|n IH]; intro x. reflexivity. simpl. rewrite h, IH. reflexivity. Qed.
 End CityCircuit.
-Theorem census : 47 + 78 = 125. Proof. reflexivity. Qed.
+(* Compare one step at a time, so the check also fits in a browser's small stack. *)
+Lemma nat_eqb_sound : forall n m, Nat.eqb n m = true -> n = m.
+Proof. induction n as [|n IH]; intros [|m] e; simpl in e; try discriminate e. reflexivity. rewrite (IH m e). reflexivity. Qed.
+Theorem census : 47 + 78 = 125. Proof. apply nat_eqb_sound. reflexivity. Qed.
 Print Assumptions projector_step.
 Print Assumptions projector_iterate.

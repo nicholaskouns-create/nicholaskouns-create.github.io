@@ -20,7 +20,8 @@ const {chromium}=require('playwright');const assert=require('node:assert/strict'
  console.log('MATRIX reload restored local learner weights and case count.');
  for(const e of ['lean','coq']){
   await p.selectOption('#engine',e);await p.click('#projector-load');
-  await p.waitForFunction(()=>document.querySelector('#status').textContent.startsWith('Loaded'),{},{timeout:60000});
+  // Wait for the source itself: the status can still say Loaded from the previous step.
+  await p.waitForFunction(k=>{const s=document.querySelector('#source').value;return s.includes('projector_iterate')&&s.includes(k==='lean'?'namespace CityCircuit':'Section CityCircuit')&&document.querySelector('#status').textContent.startsWith('Loaded');},e,{timeout:60000});
   await p.click('#run');await p.waitForFunction(()=>['ACCEPTED','REJECTED','ERROR'].includes(document.querySelector('#status').textContent),{},{timeout:1000000});
   console.log('PROJECTOR '+e+' '+await p.locator('#output').innerText());assert.equal(await p.locator('#status').innerText(),'ACCEPTED');
  }

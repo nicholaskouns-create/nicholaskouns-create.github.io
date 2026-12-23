@@ -9056,7 +9056,7 @@
      "latent/ProjectorPreservation.v"
     ]
    ],
-   "sha256": "70cfa4bbd9c2ad99f31dc3ce428a3f8301a60b21e3c4fb7f3746986a9ff761fd",
+   "sha256": "78ea27a37c197503f20efe7a3f62b7a1a6211b02aad49b7eb91fa21c31f9bf90",
    "pass": true,
    "evidence": "Coq 8.18.0, workspace run",
    "native": false,
@@ -9066,6 +9066,9 @@
     ],
     [
      "projector_iterate"
+    ],
+    [
+     "nat_eqb_sound"
     ],
     [
      "census"
