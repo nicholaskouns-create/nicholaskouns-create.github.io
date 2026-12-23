@@ -23,7 +23,7 @@
     },
     "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+%28%22Franz+Emmerich%22+AND+Kilian%29&fl%5B%5D=identifier&rows=20&page=1&output=json&sort%5B%5D=identifier+asc": {
       "candidates": [],
-      "day": "2026-12-22",
+      "day": "2026-12-23",
       "page": 1,
       "query": "\"Franz Emmerich\" AND Kilian",
       "total": 0
@@ -58,7 +58,7 @@
     },
     "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+%28%22Heggenauer%22+AND+Augsburg%29&fl%5B%5D=identifier&rows=20&page=1&output=json&sort%5B%5D=identifier+asc": {
       "candidates": [],
-      "day": "2026-12-22",
+      "day": "2026-12-23",
       "page": 1,
       "query": "\"Heggenauer\" AND Augsburg",
       "total": 0
@@ -79,7 +79,7 @@
     },
     "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+%28%22Kilian%22+AND+%22H%C3%A4mmerle%22%29&fl%5B%5D=identifier&rows=20&page=1&output=json&sort%5B%5D=identifier+asc": {
       "candidates": [],
-      "day": "2026-12-22",
+      "day": "2026-12-23",
       "page": 1,
       "query": "\"Kilian\" AND \"Hämmerle\"",
       "total": 0
@@ -93,7 +93,7 @@
     },
     "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+%28%22Kilian%22+AND+%22Wappenbrief%22%29&fl%5B%5D=identifier&rows=20&page=1&output=json&sort%5B%5D=identifier+asc": {
       "candidates": [],
-      "day": "2026-12-22",
+      "day": "2026-12-23",
       "page": 1,
       "query": "\"Kilian\" AND \"Wappenbrief\"",
       "total": 0
@@ -102,7 +102,7 @@
       "candidates": [
         "gov.uscourts.flmd.451728"
       ],
-      "day": "2026-12-22",
+      "day": "2026-12-23",
       "page": 1,
       "query": "\"Killian\" AND \"Orange County\"",
       "total": 1
@@ -166,14 +166,14 @@
     },
     "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+%28%22Vat.lat.8565%22%29&fl%5B%5D=identifier&rows=20&page=1&output=json&sort%5B%5D=identifier+asc": {
       "candidates": [],
-      "day": "2026-12-22",
+      "day": "2026-12-23",
       "page": 1,
       "query": "\"Vat.lat.8565\"",
       "total": 0
     },
     "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+%28%22Vita+Burchardi%22%29&fl%5B%5D=identifier&rows=20&page=1&output=json&sort%5B%5D=identifier+asc": {
       "candidates": [],
-      "day": "2026-12-22",
+      "day": "2026-12-23",
       "page": 1,
       "query": "\"Vita Burchardi\"",
       "total": 0
@@ -191,7 +191,7 @@
     },
     "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+%28%22Werngau%22+AND+W%C3%BCrzburg%29&fl%5B%5D=identifier&rows=20&page=1&output=json&sort%5B%5D=identifier+asc": {
       "candidates": [],
-      "day": "2026-12-22",
+      "day": "2026-12-23",
       "page": 1,
       "query": "\"Werngau\" AND Würzburg",
       "total": 0
@@ -289,7 +289,7 @@
             ]
           ]
         ],
-        "lemmas": 251,
+        "lemmas": 247,
         "readings": 361
       },
       "track": 2
@@ -567,8 +567,8 @@
     "cycle": 0,
     "parent_tick": 2,
     "phase_tick": 2,
-    "utc": "2026-12-23T00:42:34.985305+00:00"
+    "utc": "2026-12-23T06:34:38.319253+00:00"
   },
-  "revision": "7188ab9b46233846eb3bb43d4e75aab2650d167d",
+  "revision": "6e903d761d589334a10de5419666ffd16f7e04b3",
   "schema": "kiliani.scan.v1"
 }
