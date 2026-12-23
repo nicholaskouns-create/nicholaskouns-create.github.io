@@ -1,0 +1,7971 @@
+{
+ "schema": "VERIFIED-PROOFS-1",
+ "date": "23 December 2026",
+ "lean": "4.35.0",
+ "coq": "8.18.0",
+ "run_url": "https://github.com/nicholaskouns-create/Identity/actions/runs/51386607210",
+ "card": "sf-v5-verified-proofs.png",
+ "files": [
+  {
+   "copies": [
+    [
+     "Identity",
+     "docs/aqsft/E47_StandardModel_Derivation.lean"
+    ]
+   ],
+   "sha256": "235a5c80ad1f2df806d3a3b5360b7cc6c99bce36faf574fc2ee9d724b027cf86",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "mem_le_sum"
+    ],
+    [
+     "I_dimV2"
+    ],
+    [
+     "I_dimV5"
+    ],
+    [
+     "I_dimH"
+    ],
+    [
+     "I_V2V2"
+    ],
+    [
+     "I_CG_rule"
+    ],
+    [
+     "I_W_channels"
+    ],
+    [
+     "I_T_channels"
+    ],
+    [
+     "I_dimW"
+    ],
+    [
+     "I_dimT"
+    ],
+    [
+     "I_su2_mult"
+    ],
+    [
+     "I_H_decomp"
+    ],
+    [
+     "I_casimir_selection"
+    ],
+    [
+     "I_C_spectrum"
+    ],
+    [
+     "I_kernel_spins"
+    ],
+    [
+     "I_dimE47"
+    ],
+    [
+     "I_Omega_c"
+    ],
+    [
+     "I_dimAinv"
+    ],
+    [
+     "II_tau_sign_on_VL"
+    ],
+    [
+     "II_tauW"
+    ],
+    [
+     "II_tau_sq"
+    ],
+    [
+     "II_dimU_dimV"
+    ],
+    [
+     "II_trace_tauW"
+    ],
+    [
+     "II_projectors"
+    ],
+    [
+     "II_centralizer_block"
+    ],
+    [
+     "II_dim_Gtau"
+    ],
+    [
+     "II_S3_conjugacy"
+    ],
+    [
+     "II_centralizer_conjugate"
+    ],
+    [
+     "III_hypercharge_line"
+    ],
+    [
+     "III_sixY"
+    ],
+    [
+     "III_Phi_det_exponent"
+    ],
+    [
+     "III_kernel_scalars"
+    ],
+    [
+     "III_kernel_det"
+    ],
+    [
+     "III_kernel_Z6"
+    ],
+    [
+     "III_Lie_dim"
+    ],
+    [
+     "IV_restriction_dim"
+    ],
+    [
+     "IV_dimQ"
+    ],
+    [
+     "IV_no_Q_summand"
+    ],
+    [
+     "IV_hom_vanishes"
+    ],
+    [
+     "V_U_V_quantum_numbers"
+    ],
+    [
+     "V_pieces"
+    ],
+    [
+     "V_F_decomposition"
+    ],
+    [
+     "V_dims_charges"
+    ],
+    [
+     "V_hom_Q_F"
+    ],
+    [
+     "VI_SU3_index"
+    ],
+    [
+     "VI_anomalies_F"
+    ],
+    [
+     "VI_anomalies_rational"
+    ],
+    [
+     "tr_Fn"
+    ],
+    [
+     "len_filter_Fn"
+    ],
+    [
+     "VI_all_n_anomaly_free"
+    ],
+    [
+     "VI_anomaly_not_force_three"
+    ],
+    [
+     "VI_T_indexing"
+    ],
+    [
+     "VII_field_charges"
+    ],
+    [
+     "VII_yukawa_neutral"
+    ],
+    [
+     "VII_yukawa_rational"
+    ],
+    [
+     "VII_yukawa_not_forced"
+    ],
+    [
+     "VII_potential_difference"
+    ],
+    [
+     "VII_potential_distinct"
+    ],
+    [
+     "VII_kernel_lambda_invariant"
+    ],
+    [
+     "E47_StandardModel_main"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/CayleyHeron.lean"
+    ]
+   ],
+   "sha256": "11456b353bd70bab13686dca818a0f9309507e73e15836d08d4722dd1b0e94ba",
+   "pass": true,
+   "evidence": "Lean 4.35.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "sq_sub"
+    ],
+    [
+     "sq_add"
+    ],
+    [
+     "sq_mul_sq"
+    ],
+    [
+     "cayley_heron"
+    ],
+    [
+     "cayley_heron_is_a_square"
+    ],
+    [
+     "instance_seven_three"
+    ],
+    [
+     "instance_numerators"
+    ],
+    [
+     "fixed_point"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/E47BlockCasimir.lean"
+    ]
+   ],
+   "sha256": "ce4032bed0b16ce65dfee2a1b2da82384354be20d8fd9f91dcd2a093c347a42e",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "fiber_lengths_match_blockDim"
+    ],
+    [
+     "sum_blockDims_eq_125"
+    ],
+    [
+     "sum_cubic_ops_eq_27761"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/E47BlockSubalgebra.lean"
+    ]
+   ],
+   "sha256": "812daed10c9c2c3f63552364e4255999e297cfcd208fee13459fc2688f5ba1e4",
+   "pass": true,
+   "evidence": "Lean 4.35.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "map_get_finRange"
+    ],
+    [
+     "foldl_eq_foldl_finRange"
+    ],
+    [
+     "foldl_allTriples_eq_fiber"
+    ],
+    [
+     "toBlock_mul"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/E47Bridge.lean"
+    ]
+   ],
+   "sha256": "bcbf06f079d07eaff9e180f19caf9fdacd465a5efa1015ef204fd543af99b466",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "cg_two"
+    ],
+    [
+     "cg_three"
+    ],
+    [
+     "carrier_125"
+    ],
+    [
+     "kernel_47"
+    ],
+    [
+     "dimension_identity"
+    ],
+    [
+     "kernel_below_carrier"
+    ],
+    [
+     "selected_sectors"
+    ],
+    [
+     "isotypic_split"
+    ],
+    [
+     "omega_c_exact"
+    ],
+    [
+     "omega_wheel_quarter"
+    ],
+    [
+     "wheel_crt_split"
+    ],
+    [
+     "no_bridge"
+    ],
+    [
+     "omega_c_ne_quarter"
+    ],
+    [
+     "wheel_period_four"
+    ],
+    [
+     "wheel_exact_period"
+    ],
+    [
+     "wheel_ten_registers"
+    ],
+    [
+     "wheel_even_degenerates"
+    ],
+    [
+     "wheel_kernel_is_registers"
+    ],
+    [
+     "triality"
+    ],
+    [
+     "marginal_iff_isotropic"
+    ],
+    [
+     "self_dual_iff_isotropic"
+    ],
+    [
+     "spectral_two_blind_to_d"
+    ],
+    [
+     "selection"
+    ],
+    [
+     "multiplet_dimension"
+    ],
+    [
+     "carrier_is_multiplet_cube"
+    ],
+    [
+     "degree_lock"
+    ],
+    [
+     "lambda_lower_bracket"
+    ],
+    [
+     "lambda_upper_bracket"
+    ],
+    [
+     "p_one_negative_exact"
+    ],
+    [
+     "p_two_positive_exact"
+    ],
+    [
+     "rg_fixed_point_unique"
+    ],
+    [
+     "three_tens"
+    ],
+    [
+     "omega_table"
+    ],
+    [
+     "commutant_29"
+    ],
+    [
+     "commutant_carrier_65"
+    ],
+    [
+     "state_geometry_28"
+    ],
+    [
+     "commutant_from_multiplicities"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/E47Bridge.v"
+    ]
+   ],
+   "sha256": "ace08b58bcdeb158ae86f735a09b64c9bf6e39bdb608f7bf6430e9e36761e691",
+   "pass": true,
+   "evidence": "Coq 8.18.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "cg_two"
+    ],
+    [
+     "cg_three"
+    ],
+    [
+     "carrier_125"
+    ],
+    [
+     "kernel_47"
+    ],
+    [
+     "dimension_identity"
+    ],
+    [
+     "kernel_below_carrier"
+    ],
+    [
+     "selected_sectors"
+    ],
+    [
+     "isotypic_split"
+    ],
+    [
+     "omega_c_exact"
+    ],
+    [
+     "omega_wheel_quarter"
+    ],
+    [
+     "wheel_crt_split"
+    ],
+    [
+     "no_bridge"
+    ],
+    [
+     "omega_c_ne_quarter"
+    ],
+    [
+     "omega_c_real"
+    ],
+    [
+     "wheel_period_exactly_four"
+    ],
+    [
+     "wheel_ten_registers"
+    ],
+    [
+     "wheel_kernel_is_registers"
+    ],
+    [
+     "wheel_even_degenerates"
+    ],
+    [
+     "triality"
+    ],
+    [
+     "triality_classical"
+    ],
+    [
+     "marginal_iff_isotropic"
+    ],
+    [
+     "self_dual_iff_isotropic"
+    ],
+    [
+     "spectral_two_blind_to_d"
+    ],
+    [
+     "selection"
+    ],
+    [
+     "retention_square"
+    ],
+    [
+     "retention_square_10"
+    ],
+    [
+     "pow_strict_mono"
+    ],
+    [
+     "pow_inj"
+    ],
+    [
+     "degree_lock"
+    ],
+    [
+     "p_continuous"
+    ],
+    [
+     "p_one_negative"
+    ],
+    [
+     "p_two_positive"
+    ],
+    [
+     "lambda_exists"
+    ],
+    [
+     "lambda_retention"
+    ],
+    [
+     "lambda_lower_bracket"
+    ],
+    [
+     "lambda_upper_bracket"
+    ],
+    [
+     "rg_fixed_point_unique"
+    ],
+    [
+     "rg_contraction"
+    ],
+    [
+     "three_tens"
+    ],
+    [
+     "multiplet_dimension"
+    ],
+    [
+     "carrier_is_multiplet_cube"
+    ],
+    [
+     "omega_table"
+    ],
+    [
+     "commutant_29"
+    ],
+    [
+     "commutant_carrier_65"
+    ],
+    [
+     "state_geometry_28"
+    ],
+    [
+     "commutant_from_multiplicities"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/E47Certificate.lean"
+    ]
+   ],
+   "sha256": "c7c8b977d3a5d6529d7815943986553cfa319c447e20cd8e80ccb6fca131fd79",
+   "pass": true,
+   "evidence": "Lean 4.35.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "carrier_dim"
+    ],
+    [
+     "isotypic_sum"
+    ],
+    [
+     "kernel_dim"
+    ],
+    [
+     "rank_nullity"
+    ],
+    [
+     "occupancy_num"
+    ],
+    [
+     "commutant_dim"
+    ],
+    [
+     "s3_too_small"
+    ],
+    [
+     "kappa_sixteen"
+    ],
+    [
+     "contraction_star"
+    ],
+    [
+     "contraction_rho"
+    ],
+    [
+     "rho_from_kappa"
+    ],
+    [
+     "four_fold_dim"
+    ],
+    [
+     "four_fold_kernel"
+    ],
+    [
+     "not_one_eight_seven"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/E47Certificate.v"
+    ]
+   ],
+   "sha256": "077a868cd31327f63940617e1ba2771809dee9d274493e444749eddbe697b9e2",
+   "pass": true,
+   "evidence": "Coq 8.18.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "carrier_dim"
+    ],
+    [
+     "isotypic_sum"
+    ],
+    [
+     "kernel_dim"
+    ],
+    [
+     "rank_nullity"
+    ],
+    [
+     "commutant_dim"
+    ],
+    [
+     "s3_too_small"
+    ],
+    [
+     "kappa_sixteen"
+    ],
+    [
+     "contraction_star"
+    ],
+    [
+     "contraction_rho"
+    ],
+    [
+     "rho_from_kappa"
+    ],
+    [
+     "four_fold_dim"
+    ],
+    [
+     "four_fold_kernel"
+    ],
+    [
+     "not_one_eight_seven"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/E47Commutant.lean"
+    ]
+   ],
+   "sha256": "4a99115486afe787cfea91d2dd290548620ee8b186564751f374cfec5f642a64",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "basis_size"
+    ],
+    [
+     "multiplicities"
+    ],
+    [
+     "dimension_identity"
+    ],
+    [
+     "retained_spins"
+    ],
+    [
+     "retained_multiplicities"
+    ],
+    [
+     "kernel_dim_value"
+    ],
+    [
+     "kernel_dim_splits"
+    ],
+    [
+     "commutant_dim_value"
+    ],
+    [
+     "commutant_dim_splits"
+    ],
+    [
+     "carrier_commutant_dim_value"
+    ],
+    [
+     "state_geometry_dim_value"
+    ],
+    [
+     "state_geometry_splits"
+    ],
+    [
+     "commutant_exceeds_single_block"
+    ],
+    [
+     "commutant_excess"
+    ],
+    [
+     "state_geometry_exceeds_single_block"
+    ],
+    [
+     "state_geometry_excess"
+    ],
+    [
+     "dropped_block_is_a_qubit"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/E47Commutant.v"
+    ]
+   ],
+   "sha256": "2d75b04afe25a46889e2f4c81dc39236165fc33e4582eeefd92c1f9e7a1047ed",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "basis_size"
+    ],
+    [
+     "multiplicities"
+    ],
+    [
+     "dimension_identity"
+    ],
+    [
+     "retained_spins"
+    ],
+    [
+     "retained_multiplicities"
+    ],
+    [
+     "kernel_dim_value"
+    ],
+    [
+     "kernel_dim_splits"
+    ],
+    [
+     "commutant_dim_value"
+    ],
+    [
+     "commutant_dim_splits"
+    ],
+    [
+     "carrier_commutant_dim_value"
+    ],
+    [
+     "state_geometry_dim_value"
+    ],
+    [
+     "state_geometry_splits"
+    ],
+    [
+     "commutant_exceeds_single_block"
+    ],
+    [
+     "commutant_excess"
+    ],
+    [
+     "state_geometry_exceeds_single_block"
+    ],
+    [
+     "state_geometry_excess"
+    ],
+    [
+     "dropped_block_is_a_qubit"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/E47FourPhase.lean"
+    ]
+   ],
+   "sha256": "7382b5107108adff0b4153940d2efaac643dac68a43ff83360e24d29a4ff3131",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "congruence_residues"
+    ],
+    [
+     "congruence_iff"
+    ],
+    [
+     "alternating_bits"
+    ],
+    [
+     "two_phase_bits"
+    ],
+    [
+     "order_four"
+    ],
+    [
+     "four_phase_projector"
+    ],
+    [
+     "fewer_phases_fail"
+    ],
+    [
+     "four_phases_suffice"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/E47FourPhase.v"
+    ]
+   ],
+   "sha256": "b8f0b8bf098608ea47c7a894cb7bd08928c5dea2a5fd4cb371c8db8b95126438",
+   "pass": true,
+   "evidence": "Coq 8.18.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "congruence_iff"
+    ],
+    [
+     "order_four"
+    ],
+    [
+     "four_phase_projector"
+    ],
+    [
+     "eigenspace_dimensions"
+    ],
+    [
+     "four_is_least"
+    ],
+    [
+     "alternating_bits"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/E47HalfOccupancy.lean"
+    ]
+   ],
+   "sha256": "5453df6d44d819a02d6683c69e8193d2e0a926b157258c7d765649ed6762a5db",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "total_dimension"
+    ],
+    [
+     "spectral_mean"
+    ],
+    [
+     "spectral_variance"
+    ],
+    [
+     "sigma_is_twelve"
+    ],
+    [
+     "roots_are_mean_plus_minus_sigma"
+    ],
+    [
+     "kernel_sectors"
+    ],
+    [
+     "kernel_dimension"
+    ],
+    [
+     "coherence_fraction"
+    ],
+    [
+     "a_spectrum"
+    ],
+    [
+     "condition_number"
+    ],
+    [
+     "minimax_step"
+    ],
+    [
+     "rate_is_fifteen_seventeenths"
+    ],
+    [
+     "equioscillation"
+    ],
+    [
+     "rate_attained_twice"
+    ],
+    [
+     "occ_start"
+    ],
+    [
+     "occ_one"
+    ],
+    [
+     "occ_two"
+    ],
+    [
+     "occ_three"
+    ],
+    [
+     "euclidean_at_step_two"
+    ],
+    [
+     "lorentzian_at_step_three"
+    ],
+    [
+     "transition_at_step_three"
+    ],
+    [
+     "step_two_is_near_critical"
+    ],
+    [
+     "strictly_increasing"
+    ],
+    [
+     "signature_ladder"
+    ],
+    [
+     "critical_point_is_half"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/E47HalfOccupancy.v"
+    ]
+   ],
+   "sha256": "99a3556a3741b23a56ccc0b6e0d1dc75ffe44621c68c95f138d61b54094a9313",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "total_dimension"
+    ],
+    [
+     "spectral_mean"
+    ],
+    [
+     "spectral_variance"
+    ],
+    [
+     "sigma_is_twelve"
+    ],
+    [
+     "roots_are_mean_plus_minus_sigma"
+    ],
+    [
+     "kernel_sectors"
+    ],
+    [
+     "kernel_dimension"
+    ],
+    [
+     "coherence_fraction"
+    ],
+    [
+     "a_spectrum"
+    ],
+    [
+     "condition_number"
+    ],
+    [
+     "minimax_step"
+    ],
+    [
+     "rate_is_fifteen_seventeenths"
+    ],
+    [
+     "equioscillation"
+    ],
+    [
+     "rate_attained_twice"
+    ],
+    [
+     "occ_start"
+    ],
+    [
+     "occ_one"
+    ],
+    [
+     "occ_two"
+    ],
+    [
+     "occ_three"
+    ],
+    [
+     "euclidean_at_step_two"
+    ],
+    [
+     "lorentzian_at_step_three"
+    ],
+    [
+     "transition_at_step_three"
+    ],
+    [
+     "step_two_is_near_critical"
+    ],
+    [
+     "strictly_increasing"
+    ],
+    [
+     "signature_ladder"
+    ],
+    [
+     "critical_point_is_half"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/E47JacobiGeneral.lean"
+    ]
+   ],
+   "sha256": "51c2eca3af6fa485d00f1388b488d91ec637f65ee31eda22a9ef6ad291e5fee3",
+   "pass": true,
+   "evidence": "Lean 4.35.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "upper_entry"
+    ],
+    [
+     "lower_entry"
+    ],
+    [
+     "diagonal_entry"
+    ],
+    [
+     "zero_entry"
+    ],
+    [
+     "jacobi_upper_all"
+    ],
+    [
+     "jacobi_lower_all"
+    ],
+    [
+     "sum_congr"
+    ],
+    [
+     "sum_mul_left"
+    ],
+    [
+     "sum_mul_right"
+    ],
+    [
+     "conj_mul"
+    ],
+    [
+     "conj_sub"
+    ],
+    [
+     "conj_commutator"
+    ],
+    [
+     "conj_jacobi_entry"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/E47JacobiGeneral.v"
+    ]
+   ],
+   "sha256": "2a8c628e49bc997992bb8933ff1430e6cf2bff69717beb2c121a2f67b464d7c6",
+   "pass": true,
+   "evidence": "Coq 8.18.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "upper_entry"
+    ],
+    [
+     "lower_entry"
+    ],
+    [
+     "diagonal_entry"
+    ],
+    [
+     "zero_entry"
+    ],
+    [
+     "jacobi_upper_all"
+    ],
+    [
+     "jacobi_lower_all"
+    ],
+    [
+     "qsum_congr"
+    ],
+    [
+     "qsum_mul_left"
+    ],
+    [
+     "qsum_mul_right"
+    ],
+    [
+     "conj_mul"
+    ],
+    [
+     "conj_sub"
+    ],
+    [
+     "conj_commutator"
+    ],
+    [
+     "conj_jacobi_entry"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/E47Kernel29.lean"
+    ]
+   ],
+   "sha256": "82ddd05d255c8c0ce857fc9c2a70d276d4a16f5e3b91c170cb6c23fb9fa7f53b",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "carrier_eq"
+    ],
+    [
+     "selected_eq"
+    ],
+    [
+     "intertwiner_eq"
+    ],
+    [
+     "qubit_algebra_eq"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/E47Kernel29.v"
+    ]
+   ],
+   "sha256": "dc23529cdbb394c145da1fc64813c2cd465414737594fc3366d4523c70fc6026",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "carrier_eq"
+    ],
+    [
+     "selected_eq"
+    ],
+    [
+     "intertwiner_eq"
+    ],
+    [
+     "qubit_algebra_eq"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/E47Landauer.lean"
+    ]
+   ],
+   "sha256": "5aaa1c05e541196bc8e3676e1b66b959e28a49ca08a5a844881ed2c791b047a4",
+   "pass": true,
+   "evidence": "Lean 4.35.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "rank_nullity"
+    ],
+    [
+     "omega_c_exact"
+    ],
+    [
+     "compression_ratio"
+    ],
+    [
+     "cost_gt_141"
+    ],
+    [
+     "cost_lt_142"
+    ],
+    [
+     "cost_in_bits"
+    ],
+    [
+     "cost_coarse"
+    ],
+    [
+     "scale_invariant_gt"
+    ],
+    [
+     "scale_invariant_lt"
+    ],
+    [
+     "cost_is_not_the_tally"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/E47Landauer.v"
+    ]
+   ],
+   "sha256": "bb6e63c8918d3f4944f29e393dec3b1954f345ac095d3075392d98ab0fd18674",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "rank_nullity"
+    ],
+    [
+     "omega_c_exact"
+    ],
+    [
+     "cost_gt_141"
+    ],
+    [
+     "cost_lt_142"
+    ],
+    [
+     "cost_in_bits"
+    ],
+    [
+     "cost_coarse"
+    ],
+    [
+     "scale_invariant_gt"
+    ],
+    [
+     "scale_invariant_lt"
+    ],
+    [
+     "cost_is_not_the_tally"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/E47LieClosure.lean"
+    ]
+   ],
+   "sha256": "2d80ec3759c631865b532698e6f220ac31a0c46e5bc5187640780fb06898f07b",
+   "pass": true,
+   "evidence": "Lean 4.35.0, workspace run",
+   "native": true,
+   "theorems": [
+    [
+     "independent25_mod101"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/E47LieClosure.v"
+    ]
+   ],
+   "sha256": "14742c1082f8ba6ade0ea2003b9a59b8bf92be5c5cfb73fd0c67dae892bf6faa",
+   "pass": true,
+   "evidence": "Coq 8.18.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "independent25_mod101"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/E47LieWords.lean"
+    ]
+   ],
+   "sha256": "1efcb5513e7dd1bf37349256c420f969f1a3c907fc1f427a785697c7d295c81c",
+   "pass": true,
+   "evidence": "Lean 4.35.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "sum_congr"
+    ],
+    [
+     "sum_zero"
+    ],
+    [
+     "sum_add"
+    ],
+    [
+     "sum_mul_left"
+    ],
+    [
+     "sum_mul_right"
+    ],
+    [
+     "sum_swap"
+    ],
+    [
+     "sum_skip"
+    ],
+    [
+     "sum_delta"
+    ],
+    [
+     "conj_mul"
+    ],
+    [
+     "conj_sub"
+    ],
+    [
+     "conj_commutator"
+    ],
+    [
+     "conj_commutator'"
+    ],
+    [
+     "conj_eval"
+    ],
+    [
+     "delta_row"
+    ],
+    [
+     "spanning_from_inverse"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/E47LieWords.v"
+    ]
+   ],
+   "sha256": "0677aa699943fe014a8b6b7476b57adba00c9845e952d9a5b54fba83160262d2",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "qsum_congr"
+    ],
+    [
+     "qsum_zero"
+    ],
+    [
+     "qsum_add"
+    ],
+    [
+     "qsum_mul_left"
+    ],
+    [
+     "qsum_mul_right"
+    ],
+    [
+     "qsum_swap"
+    ],
+    [
+     "qsum_skip"
+    ],
+    [
+     "qsum_delta"
+    ],
+    [
+     "conj_mul"
+    ],
+    [
+     "conj_sub"
+    ],
+    [
+     "conj_commutator"
+    ],
+    [
+     "matmul_congr"
+    ],
+    [
+     "commutator_congr"
+    ],
+    [
+     "conj_eval"
+    ],
+    [
+     "delta_row"
+    ],
+    [
+     "spanning_from_inverse"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/E47MatrixProjector.v"
+    ]
+   ],
+   "sha256": "6ab1f56d530ba795d127fa711c4a55d29d3adda73fcecd1b490aa08da7671a17",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "Jz3_def"
+    ],
+    [
+     "Jp3_def"
+    ],
+    [
+     "Jm3_def"
+    ],
+    [
+     "C_def"
+    ],
+    [
+     "dims_125"
+    ],
+    [
+     "sl2_zp"
+    ],
+    [
+     "sl2_zm"
+    ],
+    [
+     "sl2_pm"
+    ],
+    [
+     "casimir_symmetric_form"
+    ],
+    [
+     "jz_diagonal_weight_counts"
+    ],
+    [
+     "jz_diagonal_matches_weight_algebra"
+    ],
+    [
+     "jz_is_diagonal"
+    ],
+    [
+     "minimal_polynomial"
+    ],
+    [
+     "A_def"
+    ],
+    [
+     "projector_idempotent"
+    ],
+    [
+     "projector_trace"
+    ],
+    [
+     "projector_kills_K"
+    ],
+    [
+     "projector_expanded"
+    ],
+    [
+     "power_traces_match_weight_algebra"
+    ],
+    [
+     "power_trace_values"
+    ],
+    [
+     "dcoefs"
+    ],
+    [
+     "Dd_is_lcm"
+    ],
+    [
+     "Nlist_def"
+    ],
+    [
+     "spectral_idempotents"
+    ],
+    [
+     "spectral_traces"
+    ],
+    [
+     "spectral_dimensions"
+    ],
+    [
+     "resolution_of_identity"
+    ],
+    [
+     "Dd_divisible"
+    ],
+    [
+     "total_dimension"
+    ],
+    [
+     "projector_from_spectral_idempotents"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/E47OddsContraction.lean"
+    ]
+   ],
+   "sha256": "076bea84e69b521d161833ab5e81be554570783a854161bb4a14b6eb98f8b463",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "ratio_squares"
+    ],
+    [
+     "num_kernel"
+    ],
+    [
+     "num_values"
+    ],
+    [
+     "off_contraction"
+    ],
+    [
+     "off_equality_iff"
+    ],
+    [
+     "off_strict"
+    ],
+    [
+     "abs_ratio_fifteen_seventeenths"
+    ],
+    [
+     "sq_nonneg'"
+    ],
+    [
+     "step_nonneg"
+    ],
+    [
+     "step_in"
+    ],
+    [
+     "step_out"
+    ],
+    [
+     "odds_one_step"
+    ],
+    [
+     "iter_nonneg"
+    ],
+    [
+     "iter_in"
+    ],
+    [
+     "iter_out"
+    ],
+    [
+     "odds_k_steps"
+    ],
+    [
+     "equality_case_12"
+    ],
+    [
+     "equality_case_42"
+    ],
+    [
+     "mEx_nonneg"
+    ],
+    [
+     "naive_bound_fails"
+    ],
+    [
+     "odds_bound_on_example"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/E47OddsContraction.v"
+    ]
+   ],
+   "sha256": "9a41bd33a96c178ec89dda3becf1065a1d565d0ee5c64a659312c4281a6618f8",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "ratio_squares"
+    ],
+    [
+     "num_kernel"
+    ],
+    [
+     "num_values"
+    ],
+    [
+     "off_contraction"
+    ],
+    [
+     "off_equality_iff"
+    ],
+    [
+     "off_strict"
+    ],
+    [
+     "abs_ratio_fifteen_seventeenths"
+    ],
+    [
+     "step_nonneg"
+    ],
+    [
+     "step_in"
+    ],
+    [
+     "step_out"
+    ],
+    [
+     "odds_one_step"
+    ],
+    [
+     "iter_nonneg"
+    ],
+    [
+     "iter_in"
+    ],
+    [
+     "iter_out"
+    ],
+    [
+     "odds_k_steps"
+    ],
+    [
+     "odds_identity"
+    ],
+    [
+     "equality_case_12"
+    ],
+    [
+     "equality_case_42"
+    ],
+    [
+     "m_ex_nonneg"
+    ],
+    [
+     "naive_bound_fails"
+    ],
+    [
+     "odds_bound_on_example"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/E47OddsLink.v"
+    ]
+   ],
+   "sha256": "ca1f7607e2600e24fe735756bb1c0066538d997af4c5c09a3f768fea37727f24",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "is_square_Wf"
+    ],
+    [
+     "dot_comm"
+    ],
+    [
+     "dot_nil_r"
+    ],
+    [
+     "dot_zero_vec"
+    ],
+    [
+     "dot_zero_map"
+    ],
+    [
+     "dot_map_add"
+    ],
+    [
+     "dot_map_mul"
+    ],
+    [
+     "dot_scale"
+    ],
+    [
+     "transpose_len"
+    ],
+    [
+     "transpose_rows"
+    ],
+    [
+     "Wf_transpose"
+    ],
+    [
+     "dot_mv_transpose"
+    ],
+    [
+     "mv_len"
+    ],
+    [
+     "Wf_hd"
+    ],
+    [
+     "mv_mmul125"
+    ],
+    [
+     "dot_mv_adjoint"
+    ],
+    [
+     "zipw_cons"
+    ],
+    [
+     "zipw_nil_l"
+    ],
+    [
+     "zipw_nil_r"
+    ],
+    [
+     "wbil_self_nonneg"
+    ],
+    [
+     "wbil_sym"
+    ],
+    [
+     "wbil_scale"
+    ],
+    [
+     "mv_rowscale"
+    ],
+    [
+     "mv_mscale"
+    ],
+    [
+     "wbil_mv"
+    ],
+    [
+     "leqb_eq"
+    ],
+    [
+     "meqb_eq"
+    ],
+    [
+     "w1_recurrence"
+    ],
+    [
+     "Wmat_def"
+    ],
+    [
+     "W_positive_diagonal"
+    ],
+    [
+     "wts_nonneg"
+    ],
+    [
+     "weight_adjoint_Jm_Jp"
+    ],
+    [
+     "weight_adjoint_Jp_Jm"
+    ],
+    [
+     "weight_adjoint_Jz"
+    ],
+    [
+     "weight_selfadjoint_C"
+    ],
+    [
+     "Elist_def"
+    ],
+    [
+     "E_square"
+    ],
+    [
+     "rowscale_E_square"
+    ],
+    [
+     "E_idempotent"
+    ],
+    [
+     "E_weight_selfadjoint"
+    ],
+    [
+     "rowscale_E_symmetric"
+    ],
+    [
+     "E_resolution"
+    ],
+    [
+     "Gm_def"
+    ],
+    [
+     "Gm_square"
+    ],
+    [
+     "G_on_E"
+    ],
+    [
+     "E_orthogonal_matrices"
+    ],
+    [
+     "lvl_mass_nonneg"
+    ],
+    [
+     "lvl_orthogonal"
+    ],
+    [
+     "length_mvG"
+    ],
+    [
+     "lvl_mass_gamma"
+    ],
+    [
+     "lvl_of_spec"
+    ],
+    [
+     "mass_of_nonneg"
+    ],
+    [
+     "mass_of_gamma"
+    ],
+    [
+     "gpow_len"
+    ],
+    [
+     "mass_of_gpow"
+    ],
+    [
+     "inm_ext"
+    ],
+    [
+     "outm_ext"
+    ],
+    [
+     "inm_mass_of"
+    ],
+    [
+     "outm_mass_of"
+    ],
+    [
+     "in_lvl_gpow_eq"
+    ],
+    [
+     "out_lvl_gpow_eq"
+    ],
+    [
+     "in_gamma"
+    ],
+    [
+     "in_gamma_k"
+    ],
+    [
+     "odds_link_one_step"
+    ],
+    [
+     "odds_link_k_steps"
+    ],
+    [
+     "odds_link_equality_12"
+    ],
+    [
+     "odds_link_equality_42"
+    ],
+    [
+     "x_lengths"
+    ],
+    [
+     "ones_masses"
+    ],
+    [
+     "ones_odds_one_step"
+    ],
+    [
+     "ex_masses"
+    ],
+    [
+     "ex_masses_after_one_step"
+    ],
+    [
+     "ex_odds_equality"
+    ],
+    [
+     "naive_bound_fails_on_integer_vector"
+    ],
+    [
+     "odds_bound_on_integer_vector"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/E47QGNNExchange.lean"
+    ]
+   ],
+   "sha256": "72289f9419a72fad2eff7c551e25b0587a5a69921b051101193e4b7955478381",
+   "pass": true,
+   "evidence": "Lean 4.35.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "diagonal_exact"
+    ],
+    [
+     "gaps_exact"
+    ],
+    [
+     "gaps_distinct"
+    ],
+    [
+     "couplings_nonzero"
+    ],
+    [
+     "denominators_nonzero"
+    ],
+    [
+     "u5_real_dimension"
+    ],
+    [
+     "pu5_real_dimension"
+    ],
+    [
+     "e47_retained_dimension"
+    ],
+    [
+     "exchange_sum_spin2"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/E47QGNNExchange.v"
+    ]
+   ],
+   "sha256": "e1d4e4563aad93481e5ded696ac1a45437c91e4b064c4dcee98f500885476d3b",
+   "pass": true,
+   "evidence": "Coq 8.18.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "diagonal_exact"
+    ],
+    [
+     "gaps_exact"
+    ],
+    [
+     "gaps_distinct"
+    ],
+    [
+     "couplings_nonzero"
+    ],
+    [
+     "denominators_nonzero"
+    ],
+    [
+     "u5_real_dimension"
+    ],
+    [
+     "pu5_real_dimension"
+    ],
+    [
+     "e47_retained_dimension"
+    ],
+    [
+     "exchange_sum_spin2"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/E47RealForm.lean"
+    ]
+   ],
+   "sha256": "b85691222a236bb2f94a0a5c722f2ed960ea08fdbc839e6399c6df727cbee235",
+   "pass": true,
+   "evidence": "Lean 4.35.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "self_neg_zero"
+    ],
+    [
+     "ext"
+    ],
+    [
+     "self_neg_zero"
+    ],
+    [
+     "smulI_skew_isHerm"
+    ],
+    [
+     "herm_skew_zero"
+    ],
+    [
+     "real_form_inter_trivial"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/E47RealForm.v"
+    ]
+   ],
+   "sha256": "e7c8f7f85e220c8ef35cde532fde413dd4ff280c34343d696d31170e7ea9a775",
+   "pass": true,
+   "evidence": "Coq 8.18.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "self_neg_zero"
+    ],
+    [
+     "gq_self_neg_zero"
+    ],
+    [
+     "smulI_skew_isHerm"
+    ],
+    [
+     "herm_skew_zero"
+    ],
+    [
+     "real_form_inter_trivial"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/E47Richardson.lean"
+    ]
+   ],
+   "sha256": "02a047a0c798213973020ff73103a64a4278a72a9ab9f6ae869300d41fbfbb48",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "step_minimax"
+    ],
+    [
+     "stability_window"
+    ],
+    [
+     "slow_sector"
+    ],
+    [
+     "fast_sector"
+    ],
+    [
+     "retained_two"
+    ],
+    [
+     "retained_five"
+    ],
+    [
+     "normalized_identity"
+    ],
+    [
+     "complement_envelope"
+    ],
+    [
+     "complement_bound_attained"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/E47Richardson.v"
+    ]
+   ],
+   "sha256": "de074c03734f57053c093af816ba12d50036b500c84a2a798d8b166545507885",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "step_minimax"
+    ],
+    [
+     "stability_lower"
+    ],
+    [
+     "stability_upper"
+    ],
+    [
+     "slow_sector"
+    ],
+    [
+     "fast_sector"
+    ],
+    [
+     "retained_sector"
+    ],
+    [
+     "normalized_identity"
+    ],
+    [
+     "qle_dec_sound"
+    ],
+    [
+     "complement_envelope"
+    ],
+    [
+     "complement_bound_attained"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/E47Spectral.lean"
+    ]
+   ],
+   "sha256": "93dff06e304fa05746774036cda872452ccc557dd73889a3a7c1eb1dc45f2f5c",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "spin2_triple_multiplicities"
+    ],
+    [
+     "carrier_dimension"
+    ],
+    [
+     "casimir_nodes"
+    ],
+    [
+     "kernel_rank"
+    ],
+    [
+     "kernel_polynomial_vanishes"
+    ],
+    [
+     "kernel_gamma_is_one"
+    ],
+    [
+     "denominator_from_highest_weight"
+    ],
+    [
+     "complement_contracts"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/E47Spectral.v"
+    ]
+   ],
+   "sha256": "2d1ff72dab2734610b46163727db53ce16f8d54195dc8d6d222f059235b95786",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "spin2_triple_multiplicities"
+    ],
+    [
+     "carrier_dimension"
+    ],
+    [
+     "casimir_nodes"
+    ],
+    [
+     "kernel_rank"
+    ],
+    [
+     "kernel_polynomial_vanishes"
+    ],
+    [
+     "kernel_gamma_is_one"
+    ],
+    [
+     "denominator_from_highest_weight"
+    ],
+    [
+     "complement_contracts"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/E47TowerKernel.lean"
+    ]
+   ],
+   "sha256": "e774509f19f212ef70cf307b3214a9d1b416c382d9e4d587647b8d788eb305af",
+   "pass": true,
+   "evidence": "Lean 4.35.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "fib_succ_succ"
+    ],
+    [
+     "luc_succ_succ"
+    ],
+    [
+     "sgn_parity"
+    ],
+    [
+     "invariants"
+    ],
+    [
+     "lucas_fibonacci_odd"
+    ],
+    [
+     "tower_spin_identity"
+    ],
+    [
+     "pair_defect"
+    ],
+    [
+     "fib_luc_shift_odd"
+    ],
+    [
+     "multiplicities"
+    ],
+    [
+     "kernel_blocks_are_spin2_spin5"
+    ],
+    [
+     "kernel_dim_from_blocks"
+    ],
+    [
+     "kernel_rank_from_weights"
+    ],
+    [
+     "fib_5"
+    ],
+    [
+     "luc_5"
+    ],
+    [
+     "fib_3"
+    ],
+    [
+     "luc_3"
+    ],
+    [
+     "tower_spins_n5"
+    ],
+    [
+     "tower_exact_n5"
+    ],
+    [
+     "tower_identity_n5"
+    ],
+    [
+     "tower_casimirs_n5"
+    ],
+    [
+     "thirty_is_five_times_six"
+    ],
+    [
+     "tower_casimirs_are_kernel_roots"
+    ],
+    [
+     "kernel_rank_from_tower"
+    ],
+    [
+     "kernel_rank_split"
+    ],
+    [
+     "D_5"
+    ],
+    [
+     "tower_spins_are_kernel_blocks"
+    ],
+    [
+     "multiplicities_are_fibonacci"
+    ],
+    [
+     "block_dimensions_are_fib_luc"
+    ],
+    [
+     "kernel_dim_is_D5"
+    ],
+    [
+     "kernel_terms_match"
+    ],
+    [
+     "shift_identity_m3"
+    ],
+    [
+     "only_n5_below_31"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/E47TowerKernel.v"
+    ]
+   ],
+   "sha256": "40262dc9ec198fe42055e3312354d15f5e53010f0a858c42a59c972003b6fefd",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "invariants"
+    ],
+    [
+     "lucas_fibonacci_odd"
+    ],
+    [
+     "tower_spin_identity"
+    ],
+    [
+     "pair_defect"
+    ],
+    [
+     "fib_luc_shift_odd"
+    ],
+    [
+     "multiplicities"
+    ],
+    [
+     "kernel_blocks_are_spin2_spin5"
+    ],
+    [
+     "kernel_dim_from_blocks"
+    ],
+    [
+     "kernel_rank_from_weights"
+    ],
+    [
+     "fib_5"
+    ],
+    [
+     "luc_5"
+    ],
+    [
+     "fib_3"
+    ],
+    [
+     "luc_3"
+    ],
+    [
+     "tower_spins_n5"
+    ],
+    [
+     "tower_exact_n5"
+    ],
+    [
+     "tower_identity_n5"
+    ],
+    [
+     "tower_casimirs_n5"
+    ],
+    [
+     "thirty_is_five_times_six"
+    ],
+    [
+     "tower_casimirs_are_kernel_roots"
+    ],
+    [
+     "kernel_rank_from_tower"
+    ],
+    [
+     "kernel_rank_split"
+    ],
+    [
+     "D_5"
+    ],
+    [
+     "tower_spins_are_kernel_blocks"
+    ],
+    [
+     "multiplicities_are_fibonacci"
+    ],
+    [
+     "block_dimensions_are_fib_luc"
+    ],
+    [
+     "kernel_dim_is_D5"
+    ],
+    [
+     "kernel_terms_match"
+    ],
+    [
+     "shift_identity_m3"
+    ],
+    [
+     "only_n5_below_31"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/E47TransportGradient.lean"
+    ]
+   ],
+   "sha256": "bbfafbaed543839e240fd351e1b23986c77c4d89584b3d934ab101e23ae93101",
+   "pass": true,
+   "evidence": "Lean 4.35.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "spin2_triple_dimension"
+    ],
+    [
+     "protected_dimension"
+    ],
+    [
+     "complementary_dimension"
+    ],
+    [
+     "contraction_bound_fraction"
+    ],
+    [
+     "skew_integer_witness"
+    ],
+    [
+     "dissipative_integer_witness"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/E47TransportGradient.v"
+    ]
+   ],
+   "sha256": "a6347cebbdb0f053a295b298b795df8b4fa2530336652d1a115403ab82afab33",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "e47_dimension_census"
+    ],
+    [
+     "e47_protected_dimension"
+    ],
+    [
+     "skew_dot_zero"
+    ],
+    [
+     "two_mode_gradient_nonnegative"
+    ],
+    [
+     "two_mode_norm_identity"
+    ],
+    [
+     "two_mode_gradient_identity"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/E47WeightAlgebra.lean"
+    ]
+   ],
+   "sha256": "3c3e714cb90c61668097be6ac4e386d4af071f0234e16bd2b5ce97a42d0218ba",
+   "pass": true,
+   "evidence": "Lean 4.35.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "basis_size"
+    ],
+    [
+     "weight_counts"
+    ],
+    [
+     "weight_symmetric"
+    ],
+    [
+     "weight_vanishes_outside"
+    ],
+    [
+     "weight_total"
+    ],
+    [
+     "weight_window"
+    ],
+    [
+     "weight_antitone"
+    ],
+    [
+     "multiplicities"
+    ],
+    [
+     "dimension_identity"
+    ],
+    [
+     "multiplicities_reproduce_weights"
+    ],
+    [
+     "casimir_values"
+    ],
+    [
+     "lam_zero_on_range"
+    ],
+    [
+     "casimir_ge_of_ge"
+    ],
+    [
+     "lam_zero_iff"
+    ],
+    [
+     "kernel_rank_from_weights"
+    ],
+    [
+     "kernel_dim_from_blocks"
+    ],
+    [
+     "kernel_blocks_are_spin2_spin5"
+    ],
+    [
+     "top_weight_gives_spin6"
+    ],
+    [
+     "denominator_from_top_spin"
+    ],
+    [
+     "gamma_is_one_on_kernel"
+    ],
+    [
+     "gamma_contracts_off_kernel"
+    ],
+    [
+     "gamma_contraction_extremes"
+    ],
+    [
+     "nodes_are_casimir_values"
+    ],
+    [
+     "pr_on_nodes"
+    ],
+    [
+     "pr_normalizer"
+    ],
+    [
+     "pr_expanded"
+    ],
+    [
+     "pr_degree_six_monic"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/E47WeightAlgebra.v"
+    ]
+   ],
+   "sha256": "15c4a8ddb8b2d11cc84972fe04d512cd89ab127a03d89b7c6f129cb23008dce7",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "forallb_to_Forall"
+    ],
+    [
+     "basis_size"
+    ],
+    [
+     "weight_counts"
+    ],
+    [
+     "weight_symmetric"
+    ],
+    [
+     "weight_vanishes_outside"
+    ],
+    [
+     "weight_total"
+    ],
+    [
+     "weight_window"
+    ],
+    [
+     "weight_antitone"
+    ],
+    [
+     "multiplicities"
+    ],
+    [
+     "dimension_identity"
+    ],
+    [
+     "multiplicities_reproduce_weights"
+    ],
+    [
+     "casimir_values"
+    ],
+    [
+     "lam_zero_on_range"
+    ],
+    [
+     "lam_zero_iff"
+    ],
+    [
+     "kernel_rank_from_weights"
+    ],
+    [
+     "kernel_dim_from_blocks"
+    ],
+    [
+     "kernel_blocks_are_spin2_spin5"
+    ],
+    [
+     "top_weight_gives_spin6"
+    ],
+    [
+     "denominator_from_top_spin"
+    ],
+    [
+     "gamma_is_one_on_kernel"
+    ],
+    [
+     "gamma_contracts_off_kernel"
+    ],
+    [
+     "gamma_contraction_extremes"
+    ],
+    [
+     "nodes_are_casimir_values"
+    ],
+    [
+     "pr_on_nodes"
+    ],
+    [
+     "pr_normalizer"
+    ],
+    [
+     "pr_expanded"
+    ],
+    [
+     "pr_degree_six_monic"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/EinsteinRecovery.lean"
+    ]
+   ],
+   "sha256": "c97e1d5199efefbe767e6b162c3b8e5bba169883f356647630d4aa0d31c71762",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "stationary_recovery"
+    ],
+    [
+     "conserved_source"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/HeronNewtonResidual.lean"
+    ]
+   ],
+   "sha256": "e169f748bb6f1e3e11bed26d214d1c1df1453c206224beaec079305e06174e66",
+   "pass": true,
+   "evidence": "Lean 4.35.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "base_lt_one"
+    ],
+    [
+     "initial_values"
+    ],
+    [
+     "a_square"
+    ],
+    [
+     "den_square"
+    ],
+    [
+     "residual_at_nine"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/KKPRCertaintyCycle.lean"
+    ]
+   ],
+   "sha256": "7ef0088820b14318d7b9251f912c60e396f2ddd904b6e51ef9857ca30cadf084",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "omega_sound"
+    ],
+    [
+     "selected_certified"
+    ],
+    [
+     "cycle_invariant"
+    ],
+    [
+     "cycle_certified"
+    ],
+    [
+     "repeated_invariant"
+    ],
+    [
+     "full_cycle_repeated_invariant"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/KKPRCertaintyCycle.v"
+    ]
+   ],
+   "sha256": "c241d986572806dc99c8e0e0a1ff04f55076ffb6048e47cd6737563a98b258d3",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "omega_sound"
+    ],
+    [
+     "selected_certified"
+    ],
+    [
+     "cycle_invariant"
+    ],
+    [
+     "cycle_certified"
+    ],
+    [
+     "repeated_invariant"
+    ],
+    [
+     "full_cycle_repeated_invariant"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/KKPRGlyphs.lean"
+    ]
+   ],
+   "sha256": "f2f04f49976ede1c09ec82105402a47fa72613e170f3f79ee5a6f6c5ffe9c962",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "six_numerals"
+    ],
+    [
+     "total_is_1734"
+    ],
+    [
+     "carrier"
+    ],
+    [
+     "kernel"
+    ],
+    [
+     "complement"
+    ],
+    [
+     "full_pipeline_expands"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/KKPRGlyphs.v"
+    ]
+   ],
+   "sha256": "dbab82ce9ad2525c128cf14a691109f53e0bba9f2ba8fdb74abf4ca389c9a965",
+   "pass": true,
+   "evidence": "Coq 8.18.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "numeral_total"
+    ],
+    [
+     "carrier_dimension"
+    ],
+    [
+     "kernel_dimension"
+    ],
+    [
+     "complement_dimension"
+    ],
+    [
+     "full_pipeline_expands"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/ProjectorPolynomialLift.lean"
+    ]
+   ],
+   "sha256": "4d2aba1ac61eb5649a69aa42e7d3968bbf9794739f2383d580f3fa5570855eab",
+   "pass": true,
+   "evidence": "Lean 4.35.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "indicator_on_spectrum"
+    ],
+    [
+     "idempotent_on_spectrum"
+    ],
+    [
+     "annihilated_on_spectrum"
+    ],
+    [
+     "kernel_exactly"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/ReciprocalProduct.lean"
+    ]
+   ],
+   "sha256": "e52d9593bbcac05df303125f183be45cd699ab62db20971e7372ab0ed3a03b27",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "composition"
+    ],
+    [
+     "product"
+    ],
+    [
+     "power"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/SigillumWheel.v"
+    ]
+   ],
+   "sha256": "75bfff1d29d29018e626222f4a8ef020040a4b39574a287c642f7de014423a32",
+   "pass": true,
+   "evidence": "Coq 8.18.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "step_injective"
+    ],
+    [
+     "period_four"
+    ],
+    [
+     "no_fixed_station"
+    ],
+    [
+     "no_two_cycle"
+    ],
+    [
+     "ten_registers"
+    ],
+    [
+     "omega_wheel"
+    ],
+    [
+     "even_offset_degenerates"
+    ],
+    [
+     "witness_count"
+    ],
+    [
+     "witness_widths"
+    ],
+    [
+     "witness_total"
+    ],
+    [
+     "witness_covers"
+    ],
+    [
+     "witness_closed"
+    ],
+    [
+     "mod5_fixed_point"
+    ],
+    [
+     "crt_two"
+    ],
+    [
+     "crt_eight"
+    ],
+    [
+     "crt_sums"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/SpinFlowBridge.lean"
+    ]
+   ],
+   "sha256": "bbe99ca9ba933222d3cc9fbd2ee36608a0628b84bcb6ee2c7fded853de755b9c",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "spectral_walk_hausdorff_identity"
+    ],
+    [
+     "spectral_dim_two_forces_z_eq_d"
+    ],
+    [
+     "hausdorff_ten_forces_d_eq_five"
+    ],
+    [
+     "unique_spin_two_unification"
+    ],
+    [
+     "canonicalE47System_valid"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/TowerIdentity.v"
+    ]
+   ],
+   "sha256": "13d745be5ce276afec1762b549ceab1cdc4042739ea3ad7adbe9d7060cee9ab4",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "invariants"
+    ],
+    [
+     "lucas_fibonacci_odd"
+    ],
+    [
+     "tower_spin_identity"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/kernel-certificate/E47KernelCertificate.v"
+    ]
+   ],
+   "sha256": "0bd1345a120a5066cf911b5f582a93f0f0151e76ac457c8b8761f9ca16ee09af",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "zipw_len"
+    ],
+    [
+     "vadd_len"
+    ],
+    [
+     "vscale_len"
+    ],
+    [
+     "dot_vscale_r"
+    ],
+    [
+     "dot_vadd_r"
+    ],
+    [
+     "dot_zipw_add_l"
+    ],
+    [
+     "zipw_map_same"
+    ],
+    [
+     "mv_vscale"
+    ],
+    [
+     "mv_vadd"
+    ],
+    [
+     "mv_madd_F2"
+    ],
+    [
+     "F2_of_rows"
+    ],
+    [
+     "Wf_F2"
+    ],
+    [
+     "mv_madd"
+    ],
+    [
+     "Wf_mscale"
+    ],
+    [
+     "Wf_madd"
+    ],
+    [
+     "Wf_msub"
+    ],
+    [
+     "Wf_mmul"
+    ],
+    [
+     "mv_mmul_rect"
+    ],
+    [
+     "dot_unit"
+    ],
+    [
+     "map_nth_seq_self"
+    ],
+    [
+     "mv_ident"
+    ],
+    [
+     "Wf_ident"
+    ],
+    [
+     "C_Wf"
+    ],
+    [
+     "Wf_factor"
+    ],
+    [
+     "pfac_acc"
+    ],
+    [
+     "pfac_cons"
+    ],
+    [
+     "vscale_vscale"
+    ],
+    [
+     "vscale_1"
+    ],
+    [
+     "vadd_vscale"
+    ],
+    [
+     "mv_msub"
+    ],
+    [
+     "factor_on_eigen"
+    ],
+    [
+     "eigen_poly"
+    ],
+    [
+     "nth_map_seq"
+    ],
+    [
+     "E_formula"
+    ],
+    [
+     "scalar_table"
+    ],
+    [
+     "E_on_eigen"
+    ],
+    [
+     "map_const"
+    ],
+    [
+     "dot_repeat0_r"
+    ],
+    [
+     "dot_repeat0_l"
+    ],
+    [
+     "mv_repeat0"
+    ],
+    [
+     "mv_zmat"
+    ],
+    [
+     "vscale_repeat0"
+    ],
+    [
+     "vscale_zero_inv"
+    ],
+    [
+     "vscale_inj"
+    ],
+    [
+     "vadd_repeat0_l"
+    ],
+    [
+     "vadd_repeat0_r"
+    ],
+    [
+     "vadd_neg_zero"
+    ],
+    [
+     "vadd_neg_self"
+    ],
+    [
+     "nth_mv"
+    ],
+    [
+     "mv_rowsel"
+    ],
+    [
+     "mv_mscale_ident"
+    ],
+    [
+     "mv_len'"
+    ],
+    [
+     "Wfr_of_bool"
+    ],
+    [
+     "mv_Fac"
+    ],
+    [
+     "eig_iff"
+    ],
+    [
+     "cert_shape"
+    ],
+    [
+     "cert_dims"
+    ],
+    [
+     "cert_betas"
+    ],
+    [
+     "cert_c1"
+    ],
+    [
+     "cert_c2"
+    ],
+    [
+     "cert_c3"
+    ],
+    [
+     "cert_EC"
+    ],
+    [
+     "Kc_def"
+    ],
+    [
+     "ker_shape"
+    ],
+    [
+     "ker_piv_len"
+    ],
+    [
+     "ker_beta"
+    ],
+    [
+     "ker_c1"
+    ],
+    [
+     "ker_c2"
+    ],
+    [
+     "ker_c3"
+    ],
+    [
+     "ker_offlevel"
+    ],
+    [
+     "kvals"
+    ],
+    [
+     "in_lev"
+    ],
+    [
+     "Bl_Wfr"
+    ],
+    [
+     "betal_pos"
+    ],
+    [
+     "diml_pos"
+    ],
+    [
+     "E_rows"
+    ],
+    [
+     "Pl_nonempty_rows"
+    ],
+    [
+     "rowsel_rows"
+    ],
+    [
+     "Pl_bounds"
+    ],
+    [
+     "Bl_nonempty"
+    ],
+    [
+     "eigenspace_contains_basis"
+    ],
+    [
+     "eigenspace_basis_injective"
+    ],
+    [
+     "eigenspace_spanned"
+    ],
+    [
+     "eigenspace_dimensions"
+    ],
+    [
+     "Wf_zero125"
+    ],
+    [
+     "Wf_fold_madd"
+    ],
+    [
+     "mv_fold_madd"
+    ],
+    [
+     "Elist_len"
+    ],
+    [
+     "list7"
+    ],
+    [
+     "Elist_expand"
+    ],
+    [
+     "vscale0"
+    ],
+    [
+     "Ex_len"
+    ],
+    [
+     "resolution_on_vectors"
+    ],
+    [
+     "K_Wf"
+    ],
+    [
+     "BK_Wfr"
+    ],
+    [
+     "offlevel_killed"
+    ],
+    [
+     "kernel_contains_basis"
+    ],
+    [
+     "kernel_basis_injective"
+    ],
+    [
+     "kernel_spanned"
+    ],
+    [
+     "kernel_dimension_47"
+    ],
+    [
+     "omega_c"
+    ],
+    [
+     "cert_CE"
+    ],
+    [
+     "E_range_eigen"
+    ],
+    [
+     "E_orthogonal_on_vectors"
+    ],
+    [
+     "spectral_decomposition"
+    ],
+    [
+     "vscale_eq_ne"
+    ],
+    [
+     "Dd_nonzero"
+    ],
+    [
+     "eigenvalues_complete"
+    ],
+    [
+     "wts_len"
+    ],
+    [
+     "zipw_mul_vadd"
+    ],
+    [
+     "wbil_vadd_l"
+    ],
+    [
+     "wbil_vadd_r"
+    ],
+    [
+     "wbil_repeat0_r"
+    ],
+    [
+     "wbil_repeat0_l"
+    ],
+    [
+     "vsum_len"
+    ],
+    [
+     "wbil_vsum_r"
+    ],
+    [
+     "gram"
+    ],
+    [
+     "mass_additivity"
+    ],
+    [
+     "npow_Zpow"
+    ],
+    [
+     "rate_identity"
+    ],
+    [
+     "E_on_G"
+    ],
+    [
+     "E_on_gpow"
+    ],
+    [
+     "mv_EK"
+    ],
+    [
+     "E_on_EK"
+    ],
+    [
+     "num_values"
+    ],
+    [
+     "num_node2"
+    ],
+    [
+     "num_node5"
+    ],
+    [
+     "len125_vscale"
+    ],
+    [
+     "inner_simplify"
+    ],
+    [
+     "inK_num"
+    ],
+    [
+     "E_on_vn"
+    ],
+    [
+     "vn_len"
+    ],
+    [
+     "lvl_mass_vn"
+    ],
+    [
+     "coef_off"
+    ],
+    [
+     "contraction_identity"
+    ],
+    [
+     "npow_sq_le"
+    ],
+    [
+     "contraction_bound"
+    ],
+    [
+     "xstar_len"
+    ],
+    [
+     "xstar_eigen"
+    ],
+    [
+     "xstar_nonzero"
+    ],
+    [
+     "xstar_other_levels"
+    ],
+    [
+     "contraction_sharp"
+    ],
+    [
+     "operator_norm_rate"
+    ],
+    [
+     "K_on_eigen"
+    ],
+    [
+     "K2_on_eigen"
+    ],
+    [
+     "K2_spectrum"
+    ],
+    [
+     "optimal_step"
+    ],
+    [
+     "EK_projects_onto_kernel"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/kernel-certificate/E47KernelCertificateData.v"
+    ]
+   ],
+   "sha256": "216fa14eb6382a0bf2fab61e2d726dbcc43f2922f00a520a60f25cfd0e387af0",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": []
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/lawful/E47Lawful.lean"
+    ]
+   ],
+   "sha256": "94698b543bb0146f7f72b72878a99940741050009f3efa7b543de57182e5d5f5",
+   "pass": true,
+   "evidence": "Lean 4.35.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "S_idempotent"
+    ],
+    [
+     "Pc_idempotent"
+    ],
+    [
+     "Sc_not_idempotent"
+    ],
+    [
+     "sector_dims_sum"
+    ],
+    [
+     "kernel_dim"
+    ],
+    [
+     "complement_dim"
+    ],
+    [
+     "carrier_split"
+    ],
+    [
+     "omega_cross"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/lawful/E47Lawful.v"
+    ]
+   ],
+   "sha256": "c46d7120412c5eac6ec1650b37457a95f6018e89ed5f1c87d11bc17b35cb3845",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "S_idempotent"
+    ],
+    [
+     "Pc_idempotent"
+    ],
+    [
+     "Sc_not_idempotent"
+    ],
+    [
+     "sector_dims_sum"
+    ],
+    [
+     "kernel_dim"
+    ],
+    [
+     "complement_dim"
+    ],
+    [
+     "carrier_split"
+    ],
+    [
+     "omega_cross"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/native-residual/NativeResidualCertificate.v"
+    ]
+   ],
+   "sha256": "390cf74b7cac19d3f395e9fe3b3405d2e5ade65cee5d458ba1004c0c738a8fea",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "dot_vadd_l"
+    ],
+    [
+     "dot_vscale_l"
+    ],
+    [
+     "dot_vcomb"
+    ],
+    [
+     "mv_mmul"
+    ],
+    [
+     "mv_madd"
+    ],
+    [
+     "dot_vscale_r"
+    ],
+    [
+     "mv_mscale"
+    ],
+    [
+     "dot_unit"
+    ],
+    [
+     "map_nth_seq_self"
+    ],
+    [
+     "mv_ident"
+    ],
+    [
+     "map_const"
+    ],
+    [
+     "dot_repeat0_r"
+    ],
+    [
+     "dot_repeat0_l"
+    ],
+    [
+     "mv_repeat0"
+    ],
+    [
+     "mv_zmat"
+    ],
+    [
+     "vadd_repeat0_l"
+    ],
+    [
+     "nth_mv"
+    ],
+    [
+     "mv_rowsel"
+    ],
+    [
+     "vscale_zero_inv"
+    ],
+    [
+     "vscale_vscale"
+    ],
+    [
+     "leqb_eq"
+    ],
+    [
+     "meqb_eq"
+    ],
+    [
+     "native_certificate"
+    ],
+    [
+     "Cas_def"
+    ],
+    [
+     "e47_K_def"
+    ],
+    [
+     "e47_minpoly"
+    ],
+    [
+     "e47_check"
+    ],
+    [
+     "e47_rank"
+    ],
+    [
+     "e47_kernel_dimension"
+    ],
+    [
+     "Lcube_def"
+    ],
+    [
+     "cube_K_def"
+    ],
+    [
+     "cube_minpoly"
+    ],
+    [
+     "cube_check"
+    ],
+    [
+     "cube_rank"
+    ],
+    [
+     "cube_golden_cluster_dimension"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/native-residual/NativeResidualRandomInstance.v"
+    ]
+   ],
+   "sha256": "e4290526ae0db404ad79360e2a0fafeb8bc51e867654131cf29fadc31193bc4c",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "rnd_K_def"
+    ],
+    [
+     "rnd_minpoly"
+    ],
+    [
+     "rnd_check"
+    ],
+    [
+     "rnd_rank"
+    ],
+    [
+     "rnd_kernel_dimension"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/optimal/MC88OptimalStep.lean"
+    ]
+   ],
+   "sha256": "9b6778e2cbc049dfdf30c7eb1a947e4d3d09d73924bef2aed093944a8fb594ed",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "denominator_identity"
+    ],
+    [
+     "admissible_step"
+    ],
+    [
+     "endpoint_equioscillation"
+    ],
+    [
+     "five_modes_within_sharp_bound"
+    ],
+    [
+     "rational_minimax_lower_bound"
+    ],
+    [
+     "rational_sharp_step_unique"
+    ],
+    [
+     "rational_no_strict_endpoint_improvement"
+    ],
+    [
+     "rational_sharp_endpoints_iff"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/optimal/MC88OptimalStep.v"
+    ]
+   ],
+   "sha256": "8ebaa46c917af49d9e55a693d80d426aaf3d84300d34236deed6685a2d9ea117",
+   "pass": true,
+   "evidence": "Coq 8.18.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "denominator_identity"
+    ],
+    [
+     "admissible_step"
+    ],
+    [
+     "endpoint_equioscillation"
+    ],
+    [
+     "five_modes_within_sharp_bound"
+    ],
+    [
+     "rational_minimax_lower_bound"
+    ],
+    [
+     "rational_sharp_step_unique"
+    ],
+    [
+     "rational_no_strict_endpoint_improvement"
+    ],
+    [
+     "rational_sharp_endpoints_iff"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/projector-equality/E47ProjectorEquality.lean"
+    ]
+   ],
+   "sha256": "1c57e9279bdf77b9cec4566765958271eba436412b03ea547adb832b7d5c09a5",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "seven_sectors"
+    ],
+    [
+     "all_125"
+    ],
+    [
+     "full_projector_equality"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/projector-equality/E47ProjectorEquality.v"
+    ]
+   ],
+   "sha256": "079768ccea2d27c187a6f7c411cccd7cd04320c7926710bf7ec973ec185573e4",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "seven_sectors"
+    ],
+    [
+     "spin_bound"
+    ],
+    [
+     "all_125"
+    ],
+    [
+     "full_projector_equality"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/third-turn/E47ThirdTurnGF.lean"
+    ]
+   ],
+   "sha256": "fec1d78e799008cf854b2aec06d35f828fe40fd77016941c9ada305aeaf56ef8",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "generating_function_coefficients_unique"
+    ],
+    [
+     "chi_period_three"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/third-turn/E47ThirdTurnGF.v"
+    ]
+   ],
+   "sha256": "963555723d1fdfdbb8e021ab00118e43f2902d73d694e10180c7a27200ee6d9b",
+   "pass": true,
+   "evidence": "Coq 8.18.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "generating_function_coefficients_unique"
+    ],
+    [
+     "chi_period_three"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/unified/CasimirSyzygies.lean"
+    ]
+   ],
+   "sha256": "c27087d7efc4ab43d60e38f0151ccee0985c48219e3c634e0a3161c2b2c1e74e",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "words3_cardinality"
+    ],
+    [
+     "casimir_Z_syzygy"
+    ],
+    [
+     "casimir_U_syzygy"
+    ],
+    [
+     "casimir_D_syzygy"
+    ],
+    [
+     "mutated_U_syzygy_rejected"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/unified/CasimirSyzygies.v"
+    ]
+   ],
+   "sha256": "d48b83f3146c7a6aa627e3c6fd57b90f08f8c6596c53b3b446b405fcc74d4506",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "words3_cardinality"
+    ],
+    [
+     "casimir_Z_syzygy"
+    ],
+    [
+     "casimir_U_syzygy"
+    ],
+    [
+     "casimir_D_syzygy"
+    ],
+    [
+     "mutated_U_syzygy_rejected"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/unified/Clock.lean"
+    ]
+   ],
+   "sha256": "7045c17a91afe9498c18cf32f6fb75dee6e8a694ab631659e0adde05032056de",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "surrogate_rate_positive"
+    ],
+    [
+     "sample_rate"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/unified/Clock.v"
+    ]
+   ],
+   "sha256": "c6e10002a171aeb8af39c8fcb4a20ab1d44f6b45157ac589ef54970ad18972e0",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "surrogate_positive"
+    ],
+    [
+     "sample_rate"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/unified/ConcreteMomentInversion.lean"
+    ]
+   ],
+   "sha256": "6b71ea7d651ce52d39dbbac9cb2c3122bf0b38f47c428aa638ea6e9b7c729e75",
+   "pass": true,
+   "evidence": "Lean 4.35.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "lagrange_left_inverse"
+    ],
+    [
+     "candidate_moment_vector"
+    ],
+    [
+     "exact_multiplicity_recovery"
+    ],
+    [
+     "mutant_moment_rejected"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/unified/ConcreteMomentInversion.v"
+    ]
+   ],
+   "sha256": "58a21f360eac63016805490be783a8829a50c034fde23cde03da5d0628450bc3",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "lagrange_left_inverse"
+    ],
+    [
+     "candidate_moment_vector"
+    ],
+    [
+     "exact_multiplicity_recovery"
+    ],
+    [
+     "mutant_moment_rejected"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/unified/ConcreteProjectorPolynomial.lean"
+    ]
+   ],
+   "sha256": "5e784ae7cc9481185c513b03eaf7e3d5222784c43abb68c6e762713ff12348d7",
+   "pass": true,
+   "evidence": "Lean 4.35.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "exact_values"
+    ],
+    [
+     "idempotent_values"
+    ],
+    [
+     "annihilation_values"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/unified/ConcreteProjectorPolynomial.v"
+    ]
+   ],
+   "sha256": "f495dcae0f6b68a647e9bcd8e35ae93814c08f00ec1e862b6e19c7432d1729fc",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "exact_values"
+    ],
+    [
+     "idempotent_values"
+    ],
+    [
+     "annihilation_values"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/unified/ConcreteWeight3Casimir.v"
+    ]
+   ],
+   "sha256": "0dc6dcd06b271e2829d7c9e28aa740ffa45c522744317f1788a9c2da8bbfa4d6",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "complete_weight3_set"
+    ],
+    [
+     "concrete_entries"
+    ],
+    [
+     "block_column_invariance"
+    ],
+    [
+     "model_diagonalization"
+    ],
+    [
+     "left_inverse_scaled"
+    ],
+    [
+     "right_inverse_scaled"
+    ],
+    [
+     "concrete_equals_model_in_block"
+    ],
+    [
+     "mul10_ext"
+    ],
+    [
+     "quarticResidual_ext"
+    ],
+    [
+     "model_quartic_annihilator"
+    ],
+    [
+     "concrete_quartic_annihilator"
+    ],
+    [
+     "mutant_rejected"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/unified/ConcreteWeight4Casimir.v"
+    ]
+   ],
+   "sha256": "b85d17d88447a366413739cfb29af06bb14f1ec001cf2dd5942637689d643863",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "complete_weight4_set"
+    ],
+    [
+     "concrete_entries"
+    ],
+    [
+     "block_column_invariance"
+    ],
+    [
+     "model_diagonalization"
+    ],
+    [
+     "left_inverse_scaled"
+    ],
+    [
+     "right_inverse_scaled"
+    ],
+    [
+     "concrete_cubic_annihilator"
+    ],
+    [
+     "mutant_rejected"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/unified/Core47.lean"
+    ]
+   ],
+   "sha256": "addca3a4b02d6746b812ca654ad22cd7dd300ae91f816a9aba3e3da8af2cd460",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "dimension_identity"
+    ],
+    [
+     "ratio_cross_multiplication"
+    ],
+    [
+     "kernel_below_carrier"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/unified/Core47.v"
+    ]
+   ],
+   "sha256": "368c35b2b3843686232bfe7169a3b2c6cf0d2c0f18f7bb7ba57592e2a3c34ade",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "dimension_identity"
+    ],
+    [
+     "kernel_below_carrier"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/unified/E47Bridge.v"
+    ]
+   ],
+   "sha256": "0c1075345beb719b51a98bae149813acce40a40792b295b51900a6a33ee3d679",
+   "pass": true,
+   "evidence": "Coq 8.18.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "concrete_weights_match_coupling"
+    ],
+    [
+     "multiplicities_are"
+    ],
+    [
+     "drop_add_keep"
+    ],
+    [
+     "rank_nullity"
+    ],
+    [
+     "block_count_from_matrix"
+    ],
+    [
+     "carrier_from_matrix"
+    ],
+    [
+     "kernel_from_matrix"
+    ],
+    [
+     "rank_from_matrix"
+    ],
+    [
+     "dimension_identity_from_matrix"
+    ],
+    [
+     "trace_Z_from_blocks"
+    ],
+    [
+     "trace_Z_squared_from_blocks"
+    ],
+    [
+     "trace_casimir_from_blocks"
+    ],
+    [
+     "blocks_agree"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/unified/EncodedOracle.v"
+    ]
+   ],
+   "sha256": "71b83cb89252451695c256da251119f2815798453ce8321420260391531693a4",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "gate_involution"
+    ],
+    [
+     "gate_flips_member"
+    ],
+    [
+     "gate_fixes_nonmember"
+    ],
+    [
+     "encoded_basis_count"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/unified/MonographCore.lean"
+    ]
+   ],
+   "sha256": "5fe9f3e0feaac8ad59ed5c2164367027fcf222d44cd236bd398b51d96845ab0d",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "carrier_dimension"
+    ],
+    [
+     "kernel_dimension"
+    ],
+    [
+     "complement_dimension"
+    ],
+    [
+     "casimir_spectrum"
+    ],
+    [
+     "projector_sector_values"
+    ],
+    [
+     "kernel_roots"
+    ],
+    [
+     "squared_syndrome_spectrum"
+    ],
+    [
+     "minimax_step"
+    ],
+    [
+     "minimax_radius"
+    ],
+    [
+     "off_kernel_bound"
+    ],
+    [
+     "matched_syndrome"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/unified/MonographCore.v"
+    ]
+   ],
+   "sha256": "ab31c8a6db8b06f71944f4a51eecbe1ea653847401ec435e2fc976329c5e19cf",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "carrier_dimension"
+    ],
+    [
+     "kernel_dimension"
+    ],
+    [
+     "complement_dimension"
+    ],
+    [
+     "casimir_spectrum"
+    ],
+    [
+     "projector_sector_values"
+    ],
+    [
+     "kernel_roots"
+    ],
+    [
+     "squared_syndrome_spectrum"
+    ],
+    [
+     "minimax_step"
+    ],
+    [
+     "minimax_radius"
+    ],
+    [
+     "off_kernel_bound"
+    ],
+    [
+     "matched_syndrome"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/unified/ProjectorPolynomialCongruences.v"
+    ]
+   ],
+   "sha256": "d361fc79bbc084538a212cee4e7cea6345925d6a93383f12a90799c5009a44d2",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "numerator_coefficients"
+    ],
+    [
+     "annihilator_coefficients"
+    ],
+    [
+     "idempotence_polynomial_divisibility"
+    ],
+    [
+     "kernel_polynomial_divisibility"
+    ],
+    [
+     "negative_control_rejected"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/unified/RGFixed.lean"
+    ]
+   ],
+   "sha256": "06652dd53be8d8355722b3692d4137d0384197747331684de21706c9d7fc2690",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "coherence_fixed_scaled"
+    ],
+    [
+     "dimension_fixed"
+    ],
+    [
+     "positive_fixed_rational"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/unified/RGFixed.v"
+    ]
+   ],
+   "sha256": "73431fe18a039230bf0f1ce98d6ca4279dfcf15f39cbd50e8286ffb95a0dab4c",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "zero_fixed"
+    ],
+    [
+     "positive_fixed_scaled"
+    ],
+    [
+     "dimension_fixed"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/unified/RankNullity47.lean"
+    ]
+   ],
+   "sha256": "250a23086f9653d6f2f4b2977571954770b2dab6a38de6a97fc096f96d2b7d24",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "drop_add_keep"
+    ],
+    [
+     "rank_nullity"
+    ],
+    [
+     "block_count"
+    ],
+    [
+     "annihilated_spins"
+    ],
+    [
+     "carrier_eq"
+    ],
+    [
+     "kernel_eq"
+    ],
+    [
+     "rank_eq"
+    ],
+    [
+     "dimension_identity"
+    ],
+    [
+     "dimension_identity_numeric"
+    ],
+    [
+     "agrees_with_core001"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/unified/RankNullity47.v"
+    ]
+   ],
+   "sha256": "426a35e8418ec98ba5595bda23526897f736c25a1b490a5457f51fd7a371a982",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "drop_add_keep"
+    ],
+    [
+     "rank_nullity"
+    ],
+    [
+     "block_count"
+    ],
+    [
+     "annihilated_spins"
+    ],
+    [
+     "carrier_eq"
+    ],
+    [
+     "kernel_eq"
+    ],
+    [
+     "rank_eq"
+    ],
+    [
+     "dimension_identity"
+    ],
+    [
+     "dimension_identity_numeric"
+    ],
+    [
+     "agrees_with_core001"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/unified/Retention.v"
+    ]
+   ],
+   "sha256": "27858275eecb27e87c43bae9a2cf5f4e696743731e0b5426a221904ce4ec60b3",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "at_one"
+    ],
+    [
+     "at_two"
+    ],
+    [
+     "degree_ten_sample"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/unified/SpectralMask128.v"
+    ]
+   ],
+   "sha256": "1737992be59077e0b03b6f3fd99f45f06e55cc2d709cbb47f7548b950c77d26c",
+   "pass": true,
+   "evidence": "Coq 8.18.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "all_128_selector_zero_patterns"
+    ],
+    [
+     "all_128_selector_dimensions"
+    ],
+    [
+     "empty_selector_dimension"
+    ],
+    [
+     "full_selector_dimension"
+    ],
+    [
+     "e47_selector_dimension"
+    ],
+    [
+     "maximal_quadratic_selector_dimension"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/unified/Spin2Generators.lean"
+    ]
+   ],
+   "sha256": "4d6165564bbebb5e7aea2e704db455fa24b45c7ebf26f9b08ff0cdda4b54c481",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "commutator_z_up"
+    ],
+    [
+     "commutator_z_down"
+    ],
+    [
+     "commutator_up_down"
+    ],
+    [
+     "spin2_casimir_scalar"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/unified/Spin2Generators.v"
+    ]
+   ],
+   "sha256": "0eed5bc59c6ad4e010ebd02bb25c07bd6d2958a79233861e8ddd7a4f4b0735ff",
+   "pass": true,
+   "evidence": "Coq 8.18.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "commutator_z_up"
+    ],
+    [
+     "commutator_z_down"
+    ],
+    [
+     "commutator_up_down"
+    ],
+    [
+     "spin2_casimir_scalar"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/unified/Tensor125.v"
+    ]
+   ],
+   "sha256": "866e2fba9db707b7857646aa4588f24f9174f252203359d99bf45be088be3596",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "highest_weight"
+    ],
+    [
+     "lowest_weight"
+    ],
+    [
+     "highest_raising_zero"
+    ],
+    [
+     "lowest_lowering_zero"
+    ],
+    [
+     "diagonal_weight_counts"
+    ],
+    [
+     "spin_multiplicities_from_diagonal"
+    ],
+    [
+     "dimension_from_diagonal"
+    ],
+    [
+     "selected_block_dimension_from_diagonal"
+    ],
+    [
+     "totalZ_trace"
+    ],
+    [
+     "totalZ_diagonal_square_trace"
+    ],
+    [
+     "highest_raising_zero_all"
+    ],
+    [
+     "lowest_lowering_zero_all"
+    ],
+    [
+     "totalZ_up_bracket_entries"
+    ],
+    [
+     "totalZ_down_bracket_entries"
+    ],
+    [
+     "totalUp_down_bracket_diagonal"
+    ],
+    [
+     "concrete_casimir_trace"
+    ],
+    [
+     "sector_dimensions_from_diagonal"
+    ],
+    [
+     "every_single_sector_at_most_28"
+    ],
+    [
+     "every_distinct_pair_at_most_55"
+    ],
+    [
+     "unique_maximal_quadratic_pair"
+    ],
+    [
+     "canonical_e47_pair_dimension"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/etns/ETNSOperators.lean"
+    ]
+   ],
+   "sha256": "895e151a2238b9f74ecfeb8e0d6777f30c259744c09a73fc743cf46cdba2a202",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "etns_idem"
+    ],
+    [
+     "etns_herm"
+    ],
+    [
+     "proj_mul_etns"
+    ],
+    [
+     "etns_mul_proj"
+    ],
+    [
+     "proj_add_etns"
+    ],
+    [
+     "trace_conj_idem"
+    ],
+    [
+     "eq_conj_of_etns_mul_eq_zero"
+    ],
+    [
+     "leakage_eq_zero_iff"
+    ],
+    [
+     "kernel_iff"
+    ],
+    [
+     "mul_kernel_of_kernel_mul"
+    ],
+    [
+     "recover_trace"
+    ],
+    [
+     "leakage_recover"
+    ],
+    [
+     "leakage_iterate"
+    ],
+    [
+     "recover_posSemidef"
+    ],
+    [
+     "recover_fixed_iff"
+    ],
+    [
+     "kraus_completeness"
+    ],
+    [
+     "dissipator_kernel_block"
+    ],
+    [
+     "dissipator_cross_block"
+    ],
+    [
+     "window"
+    ],
+    [
+     "accordant_condition"
+    ],
+    [
+     "optimal_step_ratio"
+    ],
+    [
+     "optimal_step_ratio_attained"
+    ],
+    [
+     "unique_recovery_iff"
+    ],
+    [
+     "disjoint_iff_finrank_map_eq"
+    ],
+    [
+     "rank_criterion"
+    ],
+    [
+     "heron_root_lt_omega_c"
+    ],
+    [
+     "heron_root_ne_omega_c"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/history/persian_e47/PersianCubic.v"
+    ]
+   ],
+   "sha256": "45481b11be63513bc6a44d145c52355e3aa6deb639cfb95cb745cd816a7674aa",
+   "pass": true,
+   "evidence": "Coq 8.18.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "critical_value"
+    ],
+    [
+     "critical_factor"
+    ],
+    [
+     "fixed_root"
+    ],
+    [
+     "error_identity"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/mathlib-project/E47Mathlib.lean"
+    ]
+   ],
+   "sha256": "14bcc53144f9580724ffd719866327eda93068f30e7fbace4d2dba5db39b8f3b",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": []
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/p27/P27.v"
+    ]
+   ],
+   "sha256": "b12baee36100c1a5617c005d04cc56f7e41eb9ac7813214f3373aa9601177501",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "projector_extension"
+    ],
+    [
+     "dimensions"
+    ],
+    [
+     "contraction_denominator"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/p27/P27Concrete.lean"
+    ]
+   ],
+   "sha256": "a2913220d5a95ee437af953883e4956d6bbf1ee1f8ac54beeaca46beaee94776",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "p27_boolean"
+    ],
+    [
+     "p27_idempotent"
+    ],
+    [
+     "q27_idempotent"
+    ],
+    [
+     "p27_orthogonal"
+    ],
+    [
+     "halmos_involution"
+    ],
+    [
+     "contraction_denominator"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/p27/P27Concrete.v"
+    ]
+   ],
+   "sha256": "efcd352f48aa46f504f17a2de4999247092d67a8c7e7a3f0397baa24b65d1c85",
+   "pass": true,
+   "evidence": "Coq 8.18.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "p27_boolean"
+    ],
+    [
+     "p27_idempotent"
+    ],
+    [
+     "q27_idempotent"
+    ],
+    [
+     "p27_orthogonal"
+    ],
+    [
+     "halmos_involution"
+    ],
+    [
+     "contraction_denominator"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/superconductivity/EinsteinModeSpectral.v"
+    ]
+   ],
+   "sha256": "6a497acc708a5c5fed8f48175f68ee15be1c09e60cb4f440151e56264a69eafc",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "alpha2F_peak"
+    ],
+    [
+     "omega_log_eq_omegaE"
+    ],
+    [
+     "omega2_eq_omegaE"
+    ],
+    [
+     "f2_eq_one"
+    ],
+    [
+     "einstein_spectral_closure"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "kkpr-g47/KKPR_G47_Dynamics.v"
+    ]
+   ],
+   "sha256": "d8e5a5ad4071d3b4fee1ee196ea5ef2a1dfa875554135886d17f4bcca744b9da",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "stationary_error"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "leri/apotheosis/tail-of-truth/InvariantTruth.lean"
+    ]
+   ],
+   "sha256": "a2a4a6eec90f01d5c0adbe65555b39982bc3aef8cdfe6b9360e5efb917a28fb8",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "invariant_iterate"
+    ],
+    [
+     "retract_idempotent"
+    ],
+    [
+     "transport_kernel"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "leri/apotheosis/tail-of-truth/InvariantTruth.v"
+    ]
+   ],
+   "sha256": "e65abbf68626b9fb2fa73a0aaad8b78a0bcca367f17b729cdc193482776a4708",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "invariant_iterate"
+    ],
+    [
+     "retract_idempotent"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "leri/formal/LERI_Exact.lean"
+    ]
+   ],
+   "sha256": "f96f53bce4e2956f19a2b44bc2c9ffb7bbe77f264927ee57430e8b1baaeaa4c6",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "dimension_split"
+    ],
+    [
+     "canonical_inside_e47"
+    ],
+    [
+     "symmetric_sector_dimension"
+    ],
+    [
+     "total_joint_sector_dimension"
+    ],
+    [
+     "canonical_zero_multiplicity"
+    ],
+    [
+     "adjoint_multipoles"
+    ],
+    [
+     "density_affine_dimension"
+    ],
+    [
+     "spectral_midpoint"
+    ],
+    [
+     "low_endpoint_factor"
+    ],
+    [
+     "high_endpoint_factor"
+    ],
+    [
+     "zero_sector"
+    ],
+    [
+     "gap_strict"
+    ],
+    [
+     "max_exceeds_gap"
+    ],
+    [
+     "exact_omega"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "leri/formal/LERI_Exact.v"
+    ]
+   ],
+   "sha256": "4874f6b50c7067a4d152479c2726d02488293b9d70d61bc319240e77104077ca",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "dimension_split"
+    ],
+    [
+     "canonical_inside_e47"
+    ],
+    [
+     "symmetric_sector_dimension"
+    ],
+    [
+     "total_joint_sector_dimension"
+    ],
+    [
+     "canonical_zero_multiplicity"
+    ],
+    [
+     "adjoint_multipoles"
+    ],
+    [
+     "density_affine_dimension"
+    ],
+    [
+     "spectral_midpoint"
+    ],
+    [
+     "low_endpoint_factor"
+    ],
+    [
+     "high_endpoint_factor"
+    ],
+    [
+     "gap_strict"
+    ],
+    [
+     "max_exceeds_gap"
+    ],
+    [
+     "exact_omega"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "leri/universal-invariant/formal/NestedInvariant47to5.v"
+    ]
+   ],
+   "sha256": "3a1439835e297197cb82dc0248b79d9e4827dabb11bae8794eba66f253f6f133",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "nested_factor"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "leri/universal-invariant/formal/UniversalInvariant.v"
+    ]
+   ],
+   "sha256": "68503ec3ad18df94ffa9f9e26c9d1ad8c6349cf538379f7aa4e0ff96988b4344",
+   "pass": true,
+   "evidence": "Coq 8.18.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "universal_factor"
+    ],
+    [
+     "invariant_factor"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "murmuration/graph/evolution/Triad.lean"
+    ]
+   ],
+   "sha256": "8368abfa427b3976ce3249a6f000486be7fdeb6e72f2bb8e1d90a4609606160b",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "ghz_minor"
+    ],
+    [
+     "seed_zero"
+    ],
+    [
+     "seed_minus_one"
+    ],
+    [
+     "seed_minus_two"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "murmuration/graph/evolution/Triad.v"
+    ]
+   ],
+   "sha256": "ee3647e928dc400cfd2e1176529c97394f9aa9b9a501e5d0636b78ae20523181",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "ghz_minor"
+    ],
+    [
+     "seed_zero"
+    ],
+    [
+     "seed_minus_one"
+    ],
+    [
+     "seed_minus_two"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "murmuration/graph/evolution/quantum-protocol/Protocol.v"
+    ]
+   ],
+   "sha256": "bc407b1e713d56d4ffb144ac5388542e5b1c0053e2f8c597c0acfcfc1346b8b2",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "partition"
+    ],
+    [
+     "kraus_completeness"
+    ],
+    [
+     "leakage_scaled"
+    ],
+    [
+     "phase_feedback"
+    ],
+    [
+     "branch_recombine"
+    ],
+    [
+     "tag_count"
+    ],
+    [
+     "tag_bound"
+    ],
+    [
+     "carrier_capacity"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "proofs/kkp-entropy-audit/KKPEntropy.v"
+    ]
+   ],
+   "sha256": "9dd017dde2a34b0abc36dd06fb6b740b38bfa134b3ad9b1aa189488be486adfb",
+   "pass": true,
+   "evidence": "Coq 8.18.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "ratio_exact"
+    ],
+    [
+     "gl_case_a"
+    ],
+    [
+     "gl_case_b"
+    ],
+    [
+     "distinct_minima"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "proofs/kkp-r-heron/Heron.v"
+    ]
+   ],
+   "sha256": "2683758a7bbaf27a973d2257b5e87489a5eeae40b256447ff41bdbd2219b6c66",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "same_orbit"
+    ],
+    [
+     "error_identity"
+    ],
+    [
+     "step_bounds"
+    ],
+    [
+     "tail_bound"
+    ],
+    [
+     "converges"
+    ],
+    [
+     "fixed_iff"
+    ],
+    [
+     "golden"
+    ],
+    [
+     "targets"
+    ],
+    [
+     "both_limits"
+    ],
+    [
+     "scaling"
+    ],
+    [
+     "energy_constant"
+    ],
+    [
+     "scaled_step"
+    ],
+    [
+     "geometric_exponent"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "research/e47-quantum-energy/Variational.v"
+    ]
+   ],
+   "sha256": "1e56c4d65b851a14901ee2e2bcc7ce1096d40f6e29f93bfbcab71fc4a3b3c048",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "variational_bound"
+    ],
+    [
+     "variational_unique"
+    ],
+    [
+     "minimum_value"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "site/proof/dynamic-continuity/DynamicContinuity.lean"
+    ]
+   ],
+   "sha256": "687b92f8cc93dd26225f8f284fe36e69477ae4e6eea64aee17395c4897adcaef",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "transport"
+    ],
+    [
+     "moving_idempotent"
+    ],
+    [
+     "moving_intertwining"
+    ],
+    [
+     "fixed_iter"
+    ],
+    [
+     "protected_transport"
+    ],
+    [
+     "protected_observable"
+    ],
+    [
+     "census"
+    ],
+    [
+     "radius_identity"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "site/proof/dynamic-continuity/DynamicContinuity.v"
+    ]
+   ],
+   "sha256": "ff3c2a4d37a7e521e6d5d749b8955645f8104ea1eb99cde0b70a1ce58e491654",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "transport"
+    ],
+    [
+     "moving_idempotent"
+    ],
+    [
+     "moving_intertwining"
+    ],
+    [
+     "fixed_iter"
+    ],
+    [
+     "protected_transport"
+    ],
+    [
+     "protected_observable"
+    ],
+    [
+     "leakage_bound"
+    ],
+    [
+     "geometric_envelope"
+    ],
+    [
+     "e47_radius"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/consolidated/drive/PQC_NTT_SHOE.v"
+    ]
+   ],
+   "sha256": "01bedb0b533fd02f2c228d54121137578579ba0055112856256af4e50f8667f2",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "mlkem_256_valid"
+    ],
+    [
+     "ntt_1024_valid"
+    ],
+    [
+     "reject_1024_3329_remainder"
+    ],
+    [
+     "no_primitive_1024_root_mod_3329"
+    ],
+    [
+     "shoe_release_iff"
+    ],
+    [
+     "shoe_fail_closed_zeroizes"
+    ],
+    [
+     "shoe_exact_kernel_passes"
+    ],
+    [
+     "bus_framing_exact"
+    ],
+    [
+     "registered_10stage_latency_exceeds_3333ps"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/consolidated/kartekeya/KKPSpectralBridge.lean"
+    ]
+   ],
+   "sha256": "d9d3d8df15be6d503f66a04cc12c20b20a76ce359bb79c0c72117836733f59b6",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "five_cycle_ratio"
+    ],
+    [
+     "alpha_radical"
+    ],
+    [
+     "alpha_from_cycle"
+    ],
+    [
+     "normalized_trace_identity"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/consolidated/kartekeya/KKPSpectralBridge.v"
+    ]
+   ],
+   "sha256": "48c30d2e634d941a9f51853179dd743ffad69d089e821627aa6e6d24576dc46f",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "five_cycle_ratio"
+    ],
+    [
+     "alpha_radical"
+    ],
+    [
+     "alpha_from_cycle"
+    ],
+    [
+     "normalized_trace_identity"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/consolidated/kartekeya/U5Closure.v"
+    ]
+   ],
+   "sha256": "f8b53762b6ab32986e1dd93fc19b85f9b6d7338cbfd00ff5d8e3659ab9a92ddc",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "fold_shift"
+    ],
+    [
+     "sum_S"
+    ],
+    [
+     "sum_0"
+    ],
+    [
+     "sum_ext"
+    ],
+    [
+     "sum_zero"
+    ],
+    [
+     "sum_scal"
+    ],
+    [
+     "sum_plus"
+    ],
+    [
+     "sum_swap"
+    ],
+    [
+     "sum_delta"
+    ],
+    [
+     "mvec_assoc"
+    ],
+    [
+     "provenance"
+    ],
+    [
+     "M_ADJ"
+    ],
+    [
+     "ADJ_M"
+    ],
+    [
+     "DET_nonzero"
+    ],
+    [
+     "chk_pt"
+    ],
+    [
+     "words_independent"
+    ],
+    [
+     "words_span"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/consolidated/kartekeya/kernel-residual/Witness.lean"
+    ]
+   ],
+   "sha256": "b5476ce752ea1bb88833d5499086f82141d76ee1444d0ad631b7d6d495a1e0cf",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": []
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/consolidated/time/E47BlockCasimir.lean"
+    ]
+   ],
+   "sha256": "6c1cf2a45102a1af682362a2a67b809a4a121812e944be6a74b66e73e225cd80",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": []
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/consolidated/time/SpinFlowBridge.lean"
+    ]
+   ],
+   "sha256": "3d2145ba9b81eb3c825446a71e9c39c3e8d998e1589d4aa80bb1d873016e62cc",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "spin_lock"
+    ],
+    [
+     "walk_identity"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Identity",
+     "formal/e47/consolidated/time/SpinFlowBridge.v"
+    ]
+   ],
+   "sha256": "f4ef01e40779fc9fbda44c1c416f39e03321ca4d389d67c7b6f99e0d9f020c5d",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "spin_lock"
+    ],
+    [
+     "walk_identity"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "E47-Electroweak-Identities",
+     "proofs/kkp-r-heron/Heron.v"
+    ]
+   ],
+   "sha256": "2683758a7bbaf27a973d2257b5e87489a5eeae40b256447ff41bdbd2219b6c66",
+   "pass": true,
+   "evidence": "Coq 8.18.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "same_orbit"
+    ],
+    [
+     "error_identity"
+    ],
+    [
+     "step_bounds"
+    ],
+    [
+     "tail_bound"
+    ],
+    [
+     "converges"
+    ],
+    [
+     "fixed_iff"
+    ],
+    [
+     "golden"
+    ],
+    [
+     "targets"
+    ],
+    [
+     "both_limits"
+    ],
+    [
+     "scaling"
+    ],
+    [
+     "energy_constant"
+    ],
+    [
+     "scaled_step"
+    ],
+    [
+     "geometric_exponent"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "E47-Electroweak-Identities",
+     "research/e47-quantum-energy/Variational.v"
+    ]
+   ],
+   "sha256": "1e56c4d65b851a14901ee2e2bcc7ce1096d40f6e29f93bfbcab71fc4a3b3c048",
+   "pass": true,
+   "evidence": "Coq 8.18.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "variational_bound"
+    ],
+    [
+     "variational_unique"
+    ],
+    [
+     "minimum_value"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "E47-Kartekeya",
+     "docs/emergent-spacetime/HalfOccupancy.lean"
+    ]
+   ],
+   "sha256": "33de3d099339932a0ba5da1af8a8ed36373ab9a6e604d35c8e9e6f5b03c3da47",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "total_dimension"
+    ],
+    [
+     "spectral_mean"
+    ],
+    [
+     "spectral_variance"
+    ],
+    [
+     "sigma_is_twelve"
+    ],
+    [
+     "roots_are_mean_plus_minus_sigma"
+    ],
+    [
+     "kernel_sectors"
+    ],
+    [
+     "kernel_dimension"
+    ],
+    [
+     "coherence_fraction"
+    ],
+    [
+     "a_spectrum"
+    ],
+    [
+     "condition_number"
+    ],
+    [
+     "minimax_step"
+    ],
+    [
+     "rate_is_fifteen_seventeenths"
+    ],
+    [
+     "equioscillation"
+    ],
+    [
+     "rate_attained_twice"
+    ],
+    [
+     "occ_start"
+    ],
+    [
+     "occ_one"
+    ],
+    [
+     "occ_two"
+    ],
+    [
+     "occ_three"
+    ],
+    [
+     "euclidean_at_step_two"
+    ],
+    [
+     "lorentzian_at_step_three"
+    ],
+    [
+     "transition_at_step_three"
+    ],
+    [
+     "step_two_is_near_critical"
+    ],
+    [
+     "strictly_increasing"
+    ],
+    [
+     "signature_ladder"
+    ],
+    [
+     "critical_point_is_half"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "E47-Kartekeya",
+     "docs/emergent-spacetime/HalfOccupancy.v"
+    ]
+   ],
+   "sha256": "559150dd4e44abc628129a60899b6ef19b80652d09da50d2c9dda9191a32e766",
+   "pass": true,
+   "evidence": "Coq 8.18.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "total_dimension"
+    ],
+    [
+     "spectral_mean"
+    ],
+    [
+     "spectral_variance"
+    ],
+    [
+     "sigma_is_twelve"
+    ],
+    [
+     "roots_are_mean_plus_minus_sigma"
+    ],
+    [
+     "kernel_sectors"
+    ],
+    [
+     "kernel_dimension"
+    ],
+    [
+     "coherence_fraction"
+    ],
+    [
+     "a_spectrum"
+    ],
+    [
+     "condition_number"
+    ],
+    [
+     "minimax_step"
+    ],
+    [
+     "rate_is_fifteen_seventeenths"
+    ],
+    [
+     "equioscillation"
+    ],
+    [
+     "rate_attained_twice"
+    ],
+    [
+     "occ_start"
+    ],
+    [
+     "occ_one"
+    ],
+    [
+     "occ_two"
+    ],
+    [
+     "occ_three"
+    ],
+    [
+     "euclidean_at_step_two"
+    ],
+    [
+     "lorentzian_at_step_three"
+    ],
+    [
+     "transition_at_step_three"
+    ],
+    [
+     "step_two_is_near_critical"
+    ],
+    [
+     "strictly_increasing"
+    ],
+    [
+     "signature_ladder"
+    ],
+    [
+     "critical_point_is_half"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "E47-Kartekeya",
+     "docs/fun-with-einstein/EinsteinRecovery.v"
+    ]
+   ],
+   "sha256": "c6d8226c5240151bfe2ba757bbfafa05ce87b5b9f9b71221974b0b10bba89662",
+   "pass": true,
+   "evidence": "Coq 8.18.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "stationary_recovery"
+    ],
+    [
+     "conserved_source"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "E47-Kartekeya",
+     "docs/fun-with-einstein/KKPSpectralBridge.v"
+    ]
+   ],
+   "sha256": "48c30d2e634d941a9f51853179dd743ffad69d089e821627aa6e6d24576dc46f",
+   "pass": true,
+   "evidence": "Coq 8.18.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "five_cycle_ratio"
+    ],
+    [
+     "alpha_radical"
+    ],
+    [
+     "alpha_from_cycle"
+    ],
+    [
+     "normalized_trace_identity"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "E47-Kartekeya",
+     "docs/governance/E47UnverifiedSuite.lean"
+    ]
+   ],
+   "sha256": "be85217aecf555a3fbb64e7f8f1c872138c390d88592c608a767cef3ee04f1f0",
+   "pass": true,
+   "evidence": "Lean 4.35.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "sig_does_not_derive_invoke"
+    ],
+    [
+     "invoke_requires_active_subject"
+    ],
+    [
+     "p27_carrier_partition"
+    ],
+    [
+     "p27_inside_e47"
+    ],
+    [
+     "omega_c_complement_unity"
+    ],
+    [
+     "omega_c_squared_exact"
+    ],
+    [
+     "foundry_generator_preserves_e47"
+    ],
+    [
+     "q5_index_injective"
+    ],
+    [
+     "unitary_dilation_orthogonality"
+    ],
+    [
+     "gamma_contraction_bound_15_17"
+    ],
+    [
+     "splitLayer_commutes_with_P"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "E47-Kartekeya",
+     "docs/governance/E47UnverifiedSuite.v"
+    ]
+   ],
+   "sha256": "3922c9ebc84b514c827cc3efbfa1cbf5462c93163cf8c52f012b10545a01a632",
+   "pass": true,
+   "evidence": "Coq 8.18.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "sig_does_not_derive_invoke"
+    ],
+    [
+     "invoke_requires_active_subject"
+    ],
+    [
+     "p27_carrier_partition"
+    ],
+    [
+     "p27_inside_e47"
+    ],
+    [
+     "omega_c_complement_unity"
+    ],
+    [
+     "omega_c_squared_exact"
+    ],
+    [
+     "foundry_generator_preserves_e47"
+    ],
+    [
+     "q5_index_injective"
+    ],
+    [
+     "unitary_dilation_orthogonality"
+    ],
+    [
+     "gamma_contraction_bound_15_17"
+    ],
+    [
+     "splitLayer_commutes_with_P"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "E47-Kartekeya",
+     "research/e47-qgnn/lie-closure/coq/U5Closure.v"
+    ]
+   ],
+   "sha256": "f8b53762b6ab32986e1dd93fc19b85f9b6d7338cbfd00ff5d8e3659ab9a92ddc",
+   "pass": true,
+   "evidence": "Coq 8.18.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "fold_shift"
+    ],
+    [
+     "sum_S"
+    ],
+    [
+     "sum_0"
+    ],
+    [
+     "sum_ext"
+    ],
+    [
+     "sum_zero"
+    ],
+    [
+     "sum_scal"
+    ],
+    [
+     "sum_plus"
+    ],
+    [
+     "sum_swap"
+    ],
+    [
+     "sum_delta"
+    ],
+    [
+     "mvec_assoc"
+    ],
+    [
+     "provenance"
+    ],
+    [
+     "M_ADJ"
+    ],
+    [
+     "ADJ_M"
+    ],
+    [
+     "DET_nonzero"
+    ],
+    [
+     "chk_pt"
+    ],
+    [
+     "words_independent"
+    ],
+    [
+     "words_span"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "E47-Kartekeya",
+     "research/e47-rest-balance/formal/E47RestBalance.v"
+    ]
+   ],
+   "sha256": "cd7ef4d205370245c03aec6e18cd2d579f1676f37eef4e0a63314d252f5dc77b",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "moments"
+    ],
+    [
+     "mu_sigma"
+    ],
+    [
+     "trace_K_zero"
+    ],
+    [
+     "gauss_nodes"
+    ],
+    [
+     "balance"
+    ],
+    [
+     "second_flock"
+    ],
+    [
+     "selector_at_rest"
+    ],
+    [
+     "flock_unique"
+    ],
+    [
+     "eta_law"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "E47-Kartekeya",
+     "research/e47/alpha-omega-spectral/AlphaVariational.v"
+    ]
+   ],
+   "sha256": "c2129f4bd92115eb3ef980538affd7e8b9099d014af98b6a9079b378da7f31e7",
+   "pass": true,
+   "evidence": "Coq 8.18.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "two_sector_count_R"
+    ],
+    [
+     "two_sector_count"
+    ],
+    [
+     "E_sk_derivative"
+    ],
+    [
+     "skyrme_radius"
+    ],
+    [
+     "skyrme_radius_value"
+    ],
+    [
+     "E_cal_derivative"
+    ],
+    [
+     "stationary_iff"
+    ],
+    [
+     "radius_from_stationarity"
+    ],
+    [
+     "stationary_radius"
+    ],
+    [
+     "coupling_at_stationary_point"
+    ],
+    [
+     "coupling_volume_reading"
+    ],
+    [
+     "coupling_above_125"
+    ],
+    [
+     "coupling_decreasing"
+    ],
+    [
+     "coupling_increasing"
+    ],
+    [
+     "exactly_one_backreaction"
+    ],
+    [
+     "backreaction_sign"
+    ],
+    [
+     "chi_normalization"
+    ],
+    [
+     "reference_length_tradeoff"
+    ],
+    [
+     "dressing_equivalences"
+    ],
+    [
+     "dressing_ef"
+    ],
+    [
+     "coupling_trace_start"
+    ],
+    [
+     "cv_const"
+    ],
+    [
+     "cv_geometric"
+    ],
+    [
+     "levels_vanish"
+    ],
+    [
+     "coupling_trace_attractor"
+    ],
+    [
+     "gauge_normalization_free"
+    ],
+    [
+     "PI_gt_3135"
+    ],
+    [
+     "codata_bracket"
+    ],
+    [
+     "codata_signs"
+    ],
+    [
+     "codata_volume_reading"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "E47-Kartekeya",
+     "research/e47/alpha-omega-spectral/TopologicalConstant.lean"
+    ]
+   ],
+   "sha256": "52376b5791fe3a06c43e013519805366f047335b3be592f9a73472ea41246f98",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": true,
+   "theorems": [
+    [
+     "per_state"
+    ],
+    [
+     "base"
+    ],
+    [
+     "winding_two"
+    ],
+    [
+     "winding_three"
+    ],
+    [
+     "winding_four"
+    ],
+    [
+     "winding_five"
+    ],
+    [
+     "winding_six"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "E47-Kartekeya",
+     "research/e47/alpha-omega-spectral/TopologicalConstant.v"
+    ]
+   ],
+   "sha256": "d3683671c37c2d0f1324c0bb2671424f923a6bd10aa78cae96475fade5faa13a",
+   "pass": true,
+   "evidence": "Coq 8.18.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "per_state"
+    ],
+    [
+     "base"
+    ],
+    [
+     "winding_2"
+    ],
+    [
+     "winding_3"
+    ],
+    [
+     "winding_4"
+    ],
+    [
+     "winding_5"
+    ],
+    [
+     "winding_6"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "E47-Kartekeya",
+     "research/e47/exact_projector/E47VariationalAndProjector.lean"
+    ]
+   ],
+   "sha256": "682c90bb942cdd3834c0bcd2509e649c3165fcf38975115f141e63a7c0ce7d3c",
+   "pass": true,
+   "evidence": "Lean 4.35.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "variational_bound"
+    ],
+    [
+     "variational_unique"
+    ],
+    [
+     "minimum_value"
+    ],
+    [
+     "normalizer_eq"
+    ],
+    [
+     "projector_complement_coefficients"
+    ],
+    [
+     "ker_K_implies_im_P"
+    ],
+    [
+     "projector_spectrum_idempotent"
+    ],
+    [
+     "normalization_at_6"
+    ],
+    [
+     "normalization_at_30"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "E47-Kartekeya",
+     "research/e47/exact_projector/E47VariationalAndProjector.v"
+    ]
+   ],
+   "sha256": "17335d49064b6a43adb65441d6aa68f25b87587852ff518f8cc203df6a61deff",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "variational_bound"
+    ],
+    [
+     "variational_unique"
+    ],
+    [
+     "minimum_value"
+    ],
+    [
+     "normalizer_eq"
+    ],
+    [
+     "projector_complement_division"
+    ],
+    [
+     "ker_K_implies_im_P"
+    ],
+    [
+     "projector_spectrum_idempotent"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "E47-Kartekeya",
+     "research/e47/invariant-truth/InvariantTruth.v"
+    ]
+   ],
+   "sha256": "e65abbf68626b9fb2fa73a0aaad8b78a0bcca367f17b729cdc193482776a4708",
+   "pass": true,
+   "evidence": "Coq 8.18.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "invariant_iterate"
+    ],
+    [
+     "retract_idempotent"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "E47-Kartekeya",
+     "research/omega-a5-2026-11-03/coq/A5Contraction.v"
+    ]
+   ],
+   "sha256": "ed2fd8f5729e5e503d6b217b90e9f595357ac20d1d6f926fe3bc4004ddb443f3",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": []
+  },
+  {
+   "copies": [
+    [
+     "E47-Kartekeya",
+     "research/omega-a5-2026-11-03/lean/A5Contraction.lean"
+    ]
+   ],
+   "sha256": "12adf406357f71aa6c01411716ca9cef0a1d0127ae1d673d8770cb4d107f3358",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": []
+  },
+  {
+   "copies": [
+    [
+     "E47-Kartekeya",
+     "research/reciprocal-contraction/formal/ReciprocalContraction.v"
+    ]
+   ],
+   "sha256": "12d2ffb5f00b7e7de763418d0f28aecdf8369bccf86ab514d9dce0132065abde",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "contract_mul"
+    ],
+    [
+     "contract_reciprocal"
+    ],
+    [
+     "contract_pow"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "E47-Kartekeya",
+     "website/interfaces/city-edge/brouncker/Brouncker.lean"
+    ]
+   ],
+   "sha256": "570771d79c5bf2366b4c9a4b4e93c35d06b64d1c7fa38077bed94b1d70c757dc",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "step_ratio"
+    ],
+    [
+     "step_det"
+    ],
+    [
+     "invariant"
+    ],
+    [
+     "positive"
+    ],
+    [
+     "telescoping"
+    ],
+    [
+     "quantum_readout"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "E47-Kartekeya",
+     "website/interfaces/city-edge/brouncker/Brouncker.v"
+    ]
+   ],
+   "sha256": "65b17402714f86e240d7bca854205499233ff701e18cb584985305eec9f3538f",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "step_ratio"
+    ],
+    [
+     "step_det"
+    ],
+    [
+     "invariant"
+    ],
+    [
+     "positive"
+    ],
+    [
+     "telescoping"
+    ],
+    [
+     "quantum_readout"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "E47-Kartekeya",
+     "website/interfaces/city-edge/brouncker/advantage/QuinaryPi.lean"
+    ]
+   ],
+   "sha256": "ed2561a01b9fd24633fc65e7aa5eb00242c31bc760032a02dcfd9f7a847a118b",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "den_pos"
+    ],
+    [
+     "r_pos"
+    ],
+    [
+     "r_lt_half"
+    ],
+    [
+     "r_mul_den"
+    ],
+    [
+     "t_pos"
+    ],
+    [
+     "t_ratio"
+    ],
+    [
+     "t_closed"
+    ],
+    [
+     "width"
+    ],
+    [
+     "L_step"
+    ],
+    [
+     "U_step"
+    ],
+    [
+     "L_lt_U"
+    ],
+    [
+     "nested"
+    ],
+    [
+     "bracket"
+    ],
+    [
+     "tail"
+    ],
+    [
+     "pow_pos"
+    ],
+    [
+     "t_le_pow"
+    ],
+    [
+     "width_le"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "E47-Kartekeya",
+     "website/interfaces/city-edge/brouncker/advantage/QuinaryPi.v"
+    ]
+   ],
+   "sha256": "0d22e364eecb97079f4316feeb65b9524b87afd6403569d2f9eeaa8adb002582",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "qn_nonneg"
+    ],
+    [
+     "den_pos"
+    ],
+    [
+     "r_pos"
+    ],
+    [
+     "r_lt_half"
+    ],
+    [
+     "r_mul_den"
+    ],
+    [
+     "t_pos"
+    ],
+    [
+     "t_ratio"
+    ],
+    [
+     "t_closed"
+    ],
+    [
+     "width"
+    ],
+    [
+     "L_step"
+    ],
+    [
+     "U_step"
+    ],
+    [
+     "L_lt_U"
+    ],
+    [
+     "nested"
+    ],
+    [
+     "bracket"
+    ],
+    [
+     "tail"
+    ],
+    [
+     "pow2_pos"
+    ],
+    [
+     "t_le_pow"
+    ],
+    [
+     "width_le"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "E47-Kartekeya",
+     "website/interfaces/city-edge/predictive-oracle/memory/Memory.lean"
+    ]
+   ],
+   "sha256": "67f8667cd565eb630a1e14ad29b652b0c3b27e161d91f2ec627f141f01e3cac3",
+   "pass": true,
+   "evidence": "Lean 4.35.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "commute"
+    ],
+    [
+     "memory_annihilator"
+    ],
+    [
+     "det_oracle"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "E47-Kartekeya",
+     "website/interfaces/city-edge/predictive-oracle/memory/Memory.v"
+    ]
+   ],
+   "sha256": "236b56d7521bc28bf56ce3eef10a767e4eedaedb7ff7e2f02edb70302c7aa773",
+   "pass": true,
+   "evidence": "Coq 8.18.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "commute"
+    ],
+    [
+     "memory_annihilator"
+    ],
+    [
+     "det_oracle"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "E47-Kartekeya",
+     "website/interfaces/e47-certification/bundle/coherence/E47FiveStageFilter.v"
+    ]
+   ],
+   "sha256": "3144d80d2aeb395e3230aeb1c0ec4f7f22fa7d436b90f2dea9dc8d3ad5c70b2b",
+   "pass": true,
+   "evidence": "Coq 8.18.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "K_values"
+    ],
+    [
+     "K2_values"
+    ],
+    [
+     "K_negative_at_12_and_20"
+    ],
+    [
+     "kernel_vanishes"
+    ],
+    [
+     "lambdas_are_offkernel_K2"
+    ],
+    [
+     "lambdas_positive"
+    ],
+    [
+     "dims_from_spin_blocks"
+    ],
+    [
+     "dim_values"
+    ],
+    [
+     "dim_total"
+    ],
+    [
+     "dim_kernel"
+    ],
+    [
+     "q_at_zero"
+    ],
+    [
+     "q_kills_each_lambda"
+    ],
+    [
+     "p_on_kernel"
+    ],
+    [
+     "p_off_kernel"
+    ],
+    [
+     "p_is_kernel_indicator"
+    ],
+    [
+     "Qle_bool_elim"
+    ],
+    [
+     "inject_Z_le"
+    ],
+    [
+     "factor_bounds"
+    ],
+    [
+     "qabs_le_1_of_bounds"
+    ],
+    [
+     "factor_abs_le_1"
+    ],
+    [
+     "K2_nonneg"
+    ],
+    [
+     "restricted_stage_factors_abs_le_1"
+    ],
+    [
+     "restricted_stage_via_general_bound"
+    ],
+    [
+     "prefix_products_abs_le_1"
+    ],
+    [
+     "prefix_five_is_p"
+    ],
+    [
+     "unrestricted_factor_J6_max"
+    ],
+    [
+     "unrestricted_factor_J0_max"
+    ],
+    [
+     "unrestricted_factor_J4_max"
+    ],
+    [
+     "unrestricted_factor_J1_max"
+    ],
+    [
+     "unrestricted_factor_J3_max"
+    ],
+    [
+     "unrestricted_later_factors_exceed_two_lambda"
+    ],
+    [
+     "five_stage_is_spectral_projector"
+    ],
+    [
+     "five_stage_block_action"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "E47-Kartekeya",
+     "website/interfaces/grid-stability/formal/ConcreteE47.lean"
+    ]
+   ],
+   "sha256": "e1e57172500ca142409b0420a9f2fd56c80b404fd59432ecf31790321d2bddb6",
+   "pass": true,
+   "evidence": "Lean 4.35.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "block0_verified"
+    ],
+    [
+     "block1_verified"
+    ],
+    [
+     "block2_verified"
+    ],
+    [
+     "block3_verified"
+    ],
+    [
+     "block4_verified"
+    ],
+    [
+     "block5_verified"
+    ],
+    [
+     "block6_verified"
+    ],
+    [
+     "block7_verified"
+    ],
+    [
+     "block8_verified"
+    ],
+    [
+     "block9_verified"
+    ],
+    [
+     "block10_verified"
+    ],
+    [
+     "block11_verified"
+    ],
+    [
+     "block12_verified"
+    ],
+    [
+     "census"
+    ],
+    [
+     "carrier_dimension"
+    ],
+    [
+     "protected_rank"
+    ],
+    [
+     "complementary_rank"
+    ],
+    [
+     "basis_partition"
+    ],
+    [
+     "exact_factors"
+    ],
+    [
+     "minimax_endpoint_balance"
+    ],
+    [
+     "concrete_factor_bound"
+    ],
+    [
+     "energy_nonnegative"
+    ],
+    [
+     "step_bound"
+    ],
+    [
+     "valid_step"
+    ],
+    [
+     "valid_orbit"
+    ],
+    [
+     "squared_operator_bound"
+    ],
+    [
+     "residual_energy_limit"
+    ],
+    [
+     "uniform_operator_limit"
+    ],
+    [
+     "sharp_endpoint"
+    ],
+    [
+     "optimal_minimax"
+    ],
+    [
+     "all_mode_factors"
+    ],
+    [
+     "factors_from_certificate"
+    ],
+    [
+     "coordinates_valid"
+    ],
+    [
+     "concrete_squared_operator_bound"
+    ],
+    [
+     "concrete_uniform_operator_limit"
+    ],
+    [
+     "projector_identities"
+    ],
+    [
+     "extremal_sector_present"
+    ],
+    [
+     "grid_filter_step"
+    ],
+    [
+     "concrete_nonlinear_grid_bridge"
+    ],
+    [
+     "concrete_nonlinear_energy_bridge"
+    ],
+    [
+     "coordinates_euler"
+    ],
+    [
+     "energy_euler_map"
+    ],
+    [
+     "grid_euler_energy_le"
+    ],
+    [
+     "protectedStage_preserves"
+    ],
+    [
+     "explicit_euler_grid_bridge"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "E47-Kartekeya",
+     "website/interfaces/grid-stability/formal/ConcreteE47.v"
+    ]
+   ],
+   "sha256": "77e4343feba72aed478e8214ee9312be7ed84d02dc231efec3116c64315ad1cf",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "block0_verified"
+    ],
+    [
+     "block1_verified"
+    ],
+    [
+     "block2_verified"
+    ],
+    [
+     "block3_verified"
+    ],
+    [
+     "block4_verified"
+    ],
+    [
+     "block5_verified"
+    ],
+    [
+     "block6_verified"
+    ],
+    [
+     "block7_verified"
+    ],
+    [
+     "block8_verified"
+    ],
+    [
+     "block9_verified"
+    ],
+    [
+     "block10_verified"
+    ],
+    [
+     "block11_verified"
+    ],
+    [
+     "block12_verified"
+    ],
+    [
+     "census"
+    ],
+    [
+     "carrier_dimension"
+    ],
+    [
+     "protected_rank"
+    ],
+    [
+     "complementary_rank"
+    ],
+    [
+     "basis_partition"
+    ],
+    [
+     "exact_factors"
+    ],
+    [
+     "minimax_endpoint_balance"
+    ],
+    [
+     "concrete_factor_bound"
+    ],
+    [
+     "energy_nonnegative"
+    ],
+    [
+     "step_bound"
+    ],
+    [
+     "valid_step"
+    ],
+    [
+     "valid_orbit"
+    ],
+    [
+     "squared_operator_bound"
+    ],
+    [
+     "residual_energy_limit"
+    ],
+    [
+     "uniform_operator_limit"
+    ],
+    [
+     "sharp_endpoint"
+    ],
+    [
+     "optimal_minimax"
+    ],
+    [
+     "all_mode_factors"
+    ],
+    [
+     "factors_from_certificate"
+    ],
+    [
+     "coordinates_valid"
+    ],
+    [
+     "concrete_squared_operator_bound"
+    ],
+    [
+     "concrete_uniform_operator_limit"
+    ],
+    [
+     "projector_identities"
+    ],
+    [
+     "extremal_sector_present"
+    ],
+    [
+     "grid_filter_step"
+    ],
+    [
+     "concrete_nonlinear_grid_bridge"
+    ],
+    [
+     "concrete_nonlinear_energy_bridge"
+    ],
+    [
+     "coordinates_euler"
+    ],
+    [
+     "energy_euler_map"
+    ],
+    [
+     "grid_euler_energy_le"
+    ],
+    [
+     "protectedStage_preserves"
+    ],
+    [
+     "explicit_euler_grid_bridge"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "E47-Kartekeya",
+     "website/interfaces/grid-stability/formal/GridBounds.lean"
+    ]
+   ],
+   "sha256": "21dc81070329d7bf156e9ea993a48541f0a746b8a1f15c86b04ebac2807638b3",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "abs_le_iff'"
+    ],
+    [
+     "abs_lt_iff'"
+    ],
+    [
+     "le_abs_self'"
+    ],
+    [
+     "neg_le_abs_self'"
+    ],
+    [
+     "mul_nonneg_of_nonpos"
+    ],
+    [
+     "mul_nonpos_of_nonneg_of_nonpos"
+    ],
+    [
+     "abs_mul'"
+    ],
+    [
+     "abs_add_le'"
+    ],
+    [
+     "mul_sq_nonneg'"
+    ],
+    [
+     "le_div_iff_pos"
+    ],
+    [
+     "div_le_iff_pos"
+    ],
+    [
+     "eq_of_mul_eq_mul_right'"
+    ],
+    [
+     "abs_div'"
+    ],
+    [
+     "one_add_mul_le_pow"
+    ],
+    [
+     "exists_nat_gt"
+    ],
+    [
+     "rocof"
+    ],
+    [
+     "steady_state"
+    ],
+    [
+     "steady_state_not_nadir"
+    ],
+    [
+     "sq_le_sq_of_abs_le"
+    ],
+    [
+     "kinetic"
+    ],
+    [
+     "lyapunov_step"
+    ],
+    [
+     "antitone_of_succ_le"
+    ],
+    [
+     "le_of_antitone_succ"
+    ],
+    [
+     "lyapunov_chain"
+    ],
+    [
+     "lyapunov_limit_bounds"
+    ],
+    [
+     "clearing"
+    ],
+    [
+     "ratio_bound"
+    ],
+    [
+     "lemma6"
+    ],
+    [
+     "lemma6prime"
+    ],
+    [
+     "n1_flow"
+    ],
+    [
+     "n1_flow_magnitude"
+    ],
+    [
+     "heff_rmax"
+    ],
+    [
+     "strict_step"
+    ],
+    [
+     "step_of_scaled"
+    ],
+    [
+     "geometric_bound"
+    ],
+    [
+     "pow_mul_inv_pow"
+    ],
+    [
+     "pow_seq_lim_zero"
+    ],
+    [
+     "geometric_limit"
+    ],
+    [
+     "geometric_bound_omega"
+    ],
+    [
+     "zero_add"
+    ],
+    [
+     "add_right_cancel"
+    ],
+    [
+     "mul_zero"
+    ],
+    [
+     "zero_mul"
+    ],
+    [
+     "neg_neg"
+    ],
+    [
+     "smul_zero"
+    ],
+    [
+     "neg_mul"
+    ],
+    [
+     "mul_neg"
+    ],
+    [
+     "sub_mul"
+    ],
+    [
+     "mul_sub"
+    ],
+    [
+     "sub_zero"
+    ],
+    [
+     "Gam_mul"
+    ],
+    [
+     "mul_Gam"
+    ],
+    [
+     "Gam_mul_P"
+    ],
+    [
+     "P_mul_Gam"
+    ],
+    [
+     "Q_Gam"
+    ],
+    [
+     "Gam_Q"
+    ],
+    [
+     "iter_succ"
+    ],
+    [
+     "P_iter"
+    ],
+    [
+     "sub_add_cancel"
+    ],
+    [
+     "add_right_cancel'"
+    ],
+    [
+     "residual_eq_Q_iter"
+    ],
+    [
+     "Q_iter_succ"
+    ],
+    [
+     "spectral_factor_lt_one"
+    ],
+    [
+     "spectral_q_lt_one"
+    ],
+    [
+     "e47_residual_bound"
+    ],
+    [
+     "e47_residual_limit"
+    ],
+    [
+     "Lambda_in_E47"
+    ],
+    [
+     "rank_ratio_not_q"
+    ],
+    [
+     "grid_physical_bounds"
+    ],
+    [
+     "nonlinear_casimir_energy_bridge"
+    ],
+    [
+     "nonnegative_le_of_square_le"
+    ],
+    [
+     "nonlinear_casimir_norm_bridge"
+    ],
+    [
+     "nonlinear_casimir_lagrangian_bridge"
+    ],
+    [
+     "q_ne_omega_c"
+    ],
+    [
+     "euler_factor_nonexpansive"
+    ],
+    [
+     "clipGain_bounds"
+    ],
+    [
+     "nonlinearEuler_abs_le"
+    ],
+    [
+     "nonlinearEuler_energy_le"
+    ],
+    [
+     "euler_lyapunov_implies_e47_contraction"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "E47-Kartekeya",
+     "website/interfaces/grid-stability/formal/GridBounds.v"
+    ]
+   ],
+   "sha256": "3d1e87ed0bd60d4bdb332609c59e3e30bed74c79671ac6507ebd89efa48e7a72",
+   "pass": true,
+   "evidence": "Coq 8.18.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "abs_interval"
+    ],
+    [
+     "rocof"
+    ],
+    [
+     "steady_state"
+    ],
+    [
+     "steady_state_not_nadir"
+    ],
+    [
+     "kinetic"
+    ],
+    [
+     "lyapunov_step"
+    ],
+    [
+     "antitone_le"
+    ],
+    [
+     "lyapunov_chain"
+    ],
+    [
+     "lyapunov_limit"
+    ],
+    [
+     "clearing"
+    ],
+    [
+     "ratio_bound"
+    ],
+    [
+     "lemma6"
+    ],
+    [
+     "lemma6prime"
+    ],
+    [
+     "post_of_relation"
+    ],
+    [
+     "n1_flow"
+    ],
+    [
+     "n1_flow_magnitude"
+    ],
+    [
+     "heff_rmax"
+    ],
+    [
+     "strict_step"
+    ],
+    [
+     "step_of_scaled"
+    ],
+    [
+     "geometric_bound"
+    ],
+    [
+     "pow_cv_0"
+    ],
+    [
+     "geometric_limit"
+    ],
+    [
+     "geometric_bound_omega"
+    ],
+    [
+     "zero_add"
+    ],
+    [
+     "add_right_cancel"
+    ],
+    [
+     "mul_zero"
+    ],
+    [
+     "zero_mul"
+    ],
+    [
+     "smul_zero"
+    ],
+    [
+     "neg_mul"
+    ],
+    [
+     "mul_neg"
+    ],
+    [
+     "sub_mul"
+    ],
+    [
+     "mul_sub"
+    ],
+    [
+     "sub_zero"
+    ],
+    [
+     "Gam_mul"
+    ],
+    [
+     "mul_Gam"
+    ],
+    [
+     "Gam_mul_P"
+    ],
+    [
+     "P_mul_Gam"
+    ],
+    [
+     "Q_Gam"
+    ],
+    [
+     "Gam_Q"
+    ],
+    [
+     "P_iter"
+    ],
+    [
+     "residual_eq_Q_iter"
+    ],
+    [
+     "Q_iter_succ"
+    ],
+    [
+     "Lambda_in_E47"
+    ],
+    [
+     "spectral_factor_lt_one"
+    ],
+    [
+     "spectral_q_lt_one"
+    ],
+    [
+     "e47_residual_bound"
+    ],
+    [
+     "e47_residual_limit"
+    ],
+    [
+     "rank_ratio_not_q"
+    ],
+    [
+     "grid_physical_bounds"
+    ],
+    [
+     "nonlinear_casimir_energy_bridge"
+    ],
+    [
+     "nonlinear_casimir_norm_bridge"
+    ],
+    [
+     "nonlinear_casimir_lagrangian_bridge"
+    ],
+    [
+     "q_ne_omega_c"
+    ],
+    [
+     "euler_factor_nonexpansive"
+    ],
+    [
+     "clipGain_bounds"
+    ],
+    [
+     "nonlinearEuler_abs_le"
+    ],
+    [
+     "nonlinearEuler_energy_le"
+    ],
+    [
+     "euler_lyapunov_implies_e47_contraction"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "E47-Kartekeya",
+     "website/interfaces/grid-stability/formal/cg/CGCascade.lean"
+    ]
+   ],
+   "sha256": "5d35b88f2d6060e52eecd7e5db84d67dfb18c112e6ddf2c730e64817532f4214",
+   "pass": true,
+   "evidence": "Lean 4.35.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "cg_multiplicities"
+    ],
+    [
+     "cg_matches_concrete_census"
+    ],
+    [
+     "exact_five_step_mask"
+    ],
+    [
+     "nonzero_denominator"
+    ],
+    [
+     "condition_number"
+    ],
+    [
+     "scaled_step_identity"
+    ],
+    [
+     "descending_active_spectrum"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "E47-Kartekeya",
+     "website/interfaces/grid-stability/formal/cg/CGCascade.v"
+    ]
+   ],
+   "sha256": "928978d8ef24bd45f0fdc82ee5ee2d23dd7a0435e101707c9557b4f620e7780b",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "cg_multiplicities"
+    ],
+    [
+     "cg_matches_concrete_census"
+    ],
+    [
+     "exact_five_step_mask"
+    ],
+    [
+     "nonzero_denominator"
+    ],
+    [
+     "condition_number"
+    ],
+    [
+     "scaled_step_identity"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "E47-Kartekeya",
+     "website/interfaces/grid-stability/formal/cohomology/CohomologyE47.v"
+    ]
+   ],
+   "sha256": "94b7a9e1f44d6d2550c334ed609e5897bc3ab3761b93abbc186c099d9f5ad46b",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "sector0"
+    ],
+    [
+     "sector1"
+    ],
+    [
+     "sector2"
+    ],
+    [
+     "sector3"
+    ],
+    [
+     "sector4"
+    ],
+    [
+     "sector5"
+    ],
+    [
+     "sector6"
+    ],
+    [
+     "sector7"
+    ],
+    [
+     "sector8"
+    ],
+    [
+     "sector9"
+    ],
+    [
+     "sector10"
+    ],
+    [
+     "weyl_census"
+    ],
+    [
+     "weyl_concrete_match"
+    ],
+    [
+     "end_census"
+    ],
+    [
+     "end_dimension"
+    ],
+    [
+     "commutant_dimension"
+    ],
+    [
+     "closed_cochain_exact_coordinate"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "E47-Kartekeya",
+     "website/interfaces/grid-stability/formal/su3/SU3E47.lean"
+    ]
+   ],
+   "sha256": "474d81726b7363915717bf719e2d52745622b38947ed2bab1b3ca3b0740816be",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "principal_sl2"
+    ],
+    [
+     "compact_so3"
+    ],
+    [
+     "trace_free_basis"
+    ],
+    [
+     "independent_basis_certificate"
+    ],
+    [
+     "spin2_intertwiner"
+    ],
+    [
+     "compact_adjoint_casimir"
+    ],
+    [
+     "tensor_census"
+    ],
+    [
+     "rank47"
+    ],
+    [
+     "rank78"
+    ],
+    [
+     "exact_spectrum"
+    ],
+    [
+     "minimax_balance"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "E47-Kartekeya",
+     "website/interfaces/grid-stability/formal/su3/SU3E47.v"
+    ]
+   ],
+   "sha256": "3cda1c736b9370388d80273f663c1399b52c6d543cde839bf069e5cfd8c6a087",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "principal_sl2"
+    ],
+    [
+     "compact_so3"
+    ],
+    [
+     "trace_free_basis"
+    ],
+    [
+     "independent_basis_certificate"
+    ],
+    [
+     "spin2_intertwiner"
+    ],
+    [
+     "compact_adjoint_casimir"
+    ],
+    [
+     "tensor_census"
+    ],
+    [
+     "rank47"
+    ],
+    [
+     "rank78"
+    ],
+    [
+     "exact_spectrum"
+    ],
+    [
+     "minimax_balance"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "Genesis",
+     "results/moment-selector/algebra/M.v"
+    ]
+   ],
+   "sha256": "ccd565434c314e34233225a556e4a0baa0fb475da5626ea720e24283822eb549",
+   "pass": true,
+   "evidence": "Coq 8.18.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "census"
+    ],
+    [
+     "carrier"
+    ],
+    [
+     "mean"
+    ],
+    [
+     "variance"
+    ],
+    [
+     "selected"
+    ],
+    [
+     "dim47"
+    ],
+    [
+     "faithful"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "nicholaskouns-create.github.io",
+     "latent/DynamicContinuity.lean"
+    ]
+   ],
+   "sha256": "d6dfcc7c6ff68461e2a6edaef6eaf0919e2a440fe1475aba7dcc18040485d1e5",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "transport"
+    ],
+    [
+     "moving_idempotent"
+    ],
+    [
+     "moving_intertwining"
+    ],
+    [
+     "fixed_iter"
+    ],
+    [
+     "protected_transport"
+    ],
+    [
+     "protected_observable"
+    ],
+    [
+     "census"
+    ],
+    [
+     "radius_identity"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "nicholaskouns-create.github.io",
+     "latent/ProjectorPreservation.lean"
+    ]
+   ],
+   "sha256": "0e08dd5f9baf12a10bda5ef8caee33e6afa46ae468ca7f96afa0f0203ef0e05f",
+   "pass": true,
+   "evidence": "GitHub Actions run 51386607210",
+   "native": false,
+   "theorems": [
+    [
+     "projector_step"
+    ],
+    [
+     "projector_iterate"
+    ],
+    [
+     "census"
+    ]
+   ]
+  },
+  {
+   "copies": [
+    [
+     "nicholaskouns-create.github.io",
+     "latent/ProjectorPreservation.v"
+    ]
+   ],
+   "sha256": "70cfa4bbd9c2ad99f31dc3ce428a3f8301a60b21e3c4fb7f3746986a9ff761fd",
+   "pass": true,
+   "evidence": "Coq 8.18.0, workspace run",
+   "native": false,
+   "theorems": [
+    [
+     "projector_step"
+    ],
+    [
+     "projector_iterate"
+    ],
+    [
+     "census"
+    ]
+   ]
+  }
+ ]
+}
