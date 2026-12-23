@@ -1,0 +1,211 @@
+{
+ "open": [
+  {
+   "id": "goldbach",
+   "t": "Goldbach’s conjecture",
+   "y": "1742",
+   "p": "Every even number from 4 upward is the sum of two primes.",
+   "f": "Checks every even number from 4 to 30.",
+   "coq": [
+    "Require Import Arith List Bool.\nDefinition is_prime (p : nat) : Prop := 2 <= p /\\ forall d, Nat.divide d p -> d = 1 \\/ d = p.\n",
+    "Theorem goldbach : forall n, 2 <= n -> exists p q, is_prime p /\\ is_prime q /\\ p + q = 2 * n."
+   ],
+   "lean": [
+    "def IsPrime (p : Nat) : Prop := 2 ≤ p ∧ ∀ d, d ∣ p → d = 1 ∨ d = p\n",
+    "theorem goldbach : ∀ n, 2 ≤ n → ∃ p q, IsPrime p ∧ IsPrime q ∧ p + q = 2 * n"
+   ],
+   "cw": "Fixpoint nodiv (n d : nat) : bool := match d with\n  | S (S _ as e) => andb (negb (Nat.eqb (n mod d) 0)) (nodiv n e) | _ => true end.\nDefinition isp (n : nat) : bool := andb (Nat.leb 2 n) (nodiv n (n - 1)).\nExample goldbach_to_30 :\n  forallb (fun n => existsb (fun p => andb (isp p) (isp (2*n - p))) (seq 2 (n - 1))) (seq 2 14) = true.\nProof. vm_compute. reflexivity. Qed.",
+   "lw": "def nodiv (n : Nat) : Nat → Bool\n  | 0 => true\n  | 1 => true\n  | (d+2) => (n % (d+2) != 0) && nodiv n (d+1)\ndef isp (n : Nat) : Bool := decide (2 ≤ n) && nodiv n (n-1)\ndef goldbachAt (n : Nat) : Nat → Bool\n  | 0 => false\n  | p+1 => (isp (p+1) && isp (2*n - (p+1))) || goldbachAt n p\ndef goldbachTo : Nat → Bool\n  | 0 => true\n  | n+1 => (decide (n+1 < 2) || goldbachAt (n+1) (n+1)) && goldbachTo n\ntheorem goldbach_to_30 : goldbachTo 15 = true := by rfl"
+  },
+  {
+   "id": "twin_primes",
+   "t": "The twin prime conjecture",
+   "y": "1849",
+   "p": "There is no last pair of primes that differ by 2, like 11 and 13.",
+   "f": "Finds the first five pairs, up to 31.",
+   "coq": [
+    "Require Import Arith List Bool.\nDefinition is_prime (p : nat) : Prop := 2 <= p /\\ forall d, Nat.divide d p -> d = 1 \\/ d = p.\n",
+    "Theorem twin_primes : forall n, exists p, n <= p /\\ is_prime p /\\ is_prime (p + 2)."
+   ],
+   "lean": [
+    "def IsPrime (p : Nat) : Prop := 2 ≤ p ∧ ∀ d, d ∣ p → d = 1 ∨ d = p\n",
+    "theorem twin_primes : ∀ n, ∃ p, n ≤ p ∧ IsPrime p ∧ IsPrime (p + 2)"
+   ],
+   "cw": "Fixpoint nodiv (n d : nat) : bool := match d with\n  | S (S _ as e) => andb (negb (Nat.eqb (n mod d) 0)) (nodiv n e) | _ => true end.\nDefinition isp (n : nat) : bool := andb (Nat.leb 2 n) (nodiv n (n - 1)).\nExample twins_to_31 :\n  filter (fun p => andb (isp p) (isp (p + 2))) (seq 2 28) = 3::5::11::17::29::nil.\nProof. vm_compute. reflexivity. Qed.",
+   "lw": "def nodiv (n : Nat) : Nat → Bool\n  | 0 => true\n  | 1 => true\n  | (d+2) => (n % (d+2) != 0) && nodiv n (d+1)\ndef isp (n : Nat) : Bool := decide (2 ≤ n) && nodiv n (n-1)\ndef firstFive (p : Nat) : Bool := p == 3 || p == 5 || p == 11 || p == 17 || p == 29\ndef twinsTo : Nat → Bool\n  | 0 => true\n  | n+1 => ((isp n && isp (n+2)) == firstFive n) && twinsTo n\ntheorem twins_to_31 : twinsTo 30 = true := by rfl"
+  },
+  {
+   "id": "legendre",
+   "t": "Legendre’s conjecture",
+   "y": "about 1800",
+   "p": "Between any two neighboring squares there is a prime.",
+   "f": "Checks the first five gaps, from 1 up to 36.",
+   "coq": [
+    "Require Import Arith List Bool.\nDefinition is_prime (p : nat) : Prop := 2 <= p /\\ forall d, Nat.divide d p -> d = 1 \\/ d = p.\n",
+    "Theorem legendre : forall n, 1 <= n -> exists p, is_prime p /\\ n * n < p /\\ p < (n + 1) * (n + 1)."
+   ],
+   "lean": [
+    "def IsPrime (p : Nat) : Prop := 2 ≤ p ∧ ∀ d, d ∣ p → d = 1 ∨ d = p\n",
+    "theorem legendre : ∀ n, 1 ≤ n → ∃ p, IsPrime p ∧ n * n < p ∧ p < (n + 1) * (n + 1)"
+   ],
+   "cw": "Fixpoint nodiv (n d : nat) : bool := match d with\n  | S (S _ as e) => andb (negb (Nat.eqb (n mod d) 0)) (nodiv n e) | _ => true end.\nDefinition isp (n : nat) : bool := andb (Nat.leb 2 n) (nodiv n (n - 1)).\nExample legendre_to_5 :\n  forallb (fun n => existsb isp (seq (n*n + 1) (2*n))) (seq 1 5) = true.\nProof. vm_compute. reflexivity. Qed.",
+   "lw": "def nodiv (n : Nat) : Nat → Bool\n  | 0 => true\n  | 1 => true\n  | (d+2) => (n % (d+2) != 0) && nodiv n (d+1)\ndef isp (n : Nat) : Bool := decide (2 ≤ n) && nodiv n (n-1)\ndef primeIn (a : Nat) : Nat → Bool\n  | 0 => false\n  | k+1 => isp (a + (k+1)) || primeIn a k\ndef legendreTo : Nat → Bool\n  | 0 => true\n  | n+1 => primeIn ((n+1)*(n+1)) (2*(n+1)) && legendreTo n\ntheorem legendre_to_5 : legendreTo 5 = true := by rfl"
+  },
+  {
+   "id": "collatz",
+   "t": "The Collatz conjecture",
+   "y": "1937",
+   "p": "Halve an even number; triple an odd one and add 1. Keep going, and you always reach 1.",
+   "f": "Follows every number up to 20 all the way down to 1.",
+   "coq": [
+    "Require Import Arith List Bool.\nDefinition collatz_step (n : nat) : nat := if Nat.even n then Nat.div2 n else 3 * n + 1.\n",
+    "Theorem collatz : forall n, 1 <= n -> exists k, Nat.iter k collatz_step n = 1."
+   ],
+   "lean": [
+    "def collatzStep (n : Nat) : Nat := if n % 2 = 0 then n / 2 else 3 * n + 1\ndef iter (f : Nat → Nat) : Nat → Nat → Nat\n  | 0, n => n\n  | k+1, n => iter f k (f n)\n",
+    "theorem collatz : ∀ n, 1 ≤ n → ∃ k, iter collatzStep k n = 1"
+   ],
+   "cw": "Require Import NArith.\nDefinition stepN (n : N) : N := if N.even n then N.div2 n else (3 * n + 1)%N.\nFixpoint reach (k : nat) (n : N) : bool := orb (N.eqb n 1) (match k with O => false | S k' => reach k' (stepN n) end).\nExample collatz_to_20 : forallb (fun n => reach 20 (N.of_nat n)) (seq 1 20) = true.\nProof. vm_compute. reflexivity. Qed.",
+   "lw": "def reach : Nat → Nat → Bool\n  | 0, n => n == 1\n  | k+1, n => n == 1 || reach k (if n % 2 == 0 then n / 2 else 3 * n + 1)\ndef collatzTo : Nat → Bool\n  | 0 => true\n  | n+1 => reach 20 (n+1) && collatzTo n\ntheorem collatz_to_20 : collatzTo 20 = true := by rfl"
+  },
+  {
+   "id": "lock_47",
+   "t": "The lock at 47",
+   "y": "2026, from Nick’s primes",
+   "p": "The number 47 · 5ᵏ − 2 is prime when k = 1 and again when k = 17. Is it prime for endlessly many k?",
+   "f": "Shows that nothing from 2 to 15 divides 47 · 5 − 2 = 233, which makes it prime.",
+   "coq": [
+    "Require Import Arith List Bool.\nDefinition is_prime (p : nat) : Prop := 2 <= p /\\ forall d, Nat.divide d p -> d = 1 \\/ d = p.\n",
+    "Theorem lock_47 : forall n, exists k, n <= k /\\ is_prime (47 * 5 ^ k - 2)."
+   ],
+   "lean": [
+    "def IsPrime (p : Nat) : Prop := 2 ≤ p ∧ ∀ d, d ∣ p → d = 1 ∨ d = p\n",
+    "theorem lock_47 : ∀ n, ∃ k, n ≤ k ∧ IsPrime (47 * 5 ^ k - 2)"
+   ],
+   "cw": "Require Import NArith.\nExample lock_first :\n  forallb (fun d => negb (N.eqb (N.modulo (47 * 5 ^ 1 - 2)%N (N.of_nat d)) 0)) (seq 2 14) = true.\nProof. vm_compute. reflexivity. Qed.",
+   "lw": "def noneUpTo (n : Nat) : Nat → Bool\n  | 0 => true\n  | 1 => true\n  | (d+2) => (n % (d+2) != 0) && noneUpTo n (d+1)\ntheorem lock_first : noneUpTo (47 * 5 ^ 1 - 2) 15 = true := by rfl"
+  }
+ ],
+ "coq": [
+  {
+   "id": "putnam_1971_b1",
+   "t": "A strange multiplication",
+   "y": "Putnam 1971, B1",
+   "p": "In a system where x·x = x and (x·y)·z = (y·z)·x, show that order and grouping never matter.",
+   "coq": [
+    "Require Import Ensembles RelationClasses.\n",
+    "Theorem putnam_1971_b1\n    (S : Type)\n    (op : S -> S -> S)\n    (hself : forall x : S, op x x = x)\n    (h2 : forall x y z : S, op (op x y) z = op (op y z) x)\n    : (forall x y z : S, op (op x y) z = op x (op y z)) /\\ (forall x y : S, op x y = op y x)."
+   ]
+  },
+  {
+   "id": "putnam_2001_a1",
+   "t": "Undoing on the other side",
+   "y": "Putnam 2001, A1",
+   "p": "If (a·b)·a = b for every a and b, show that a·(b·a) = b too.",
+   "coq": [
+    "Require Import Ensembles RelationClasses.\n",
+    "Theorem putnam_2001_a1\n    (A : Type)\n    (op : A->A->A)\n    (hop : forall (a b: A), op (op a b) a = b)\n    : forall (a b: A), op a (op b a) = b."
+   ]
+  },
+  {
+   "id": "putnam_1972_a2",
+   "t": "Order without grouping",
+   "y": "Putnam 1972, A2",
+   "p": "Two cancelling rules force x·y = y·x. Show that, and find a system where grouping still matters.",
+   "coq": [
+    "Require Import Ensembles Reals FinFun.\n",
+    "Theorem putnam_1972_a2\n    : (forall (S : Type) (Smul : S -> S -> S), (forall x y : S, (Smul x (Smul x y) = y /\\ Smul (Smul y x) x = y)) -> (forall x y : S, Smul x y = Smul y x)) /\\\n        (exists (S : Type) (Smul : S -> S -> S), (forall x y : S, (Smul x (Smul x y) = y /\\ Smul (Smul y x) x = y)) /\\ ~(forall x y z : S, Smul x (Smul y z) = Smul (Smul x y) z))."
+   ]
+  },
+  {
+   "id": "putnam_1994_b6",
+   "t": "No two pairs alike",
+   "y": "Putnam 1994, B6",
+   "p": "For a from 0 to 99, take 101a − 100·2ᵃ. Show that two different pairs never have the same sum modulo 10100.",
+   "coq": [
+    "Require Import ZArith.\nOpen Scope Z_scope.\n",
+    "Theorem putnam_1994_b6\n    (n : Z -> Z := fun a => 101 * a - 100 * 2^a)\n    : forall a b c d : Z, 0 <= a <= 99 /\\ 0 <= b <= 99 /\\ 0 <= c <= 99 /\\ 0 <= d <= 99 /\\ \n    (n a + n b) mod 10100 = (n c + n d) mod 10100 -> (a = c /\\ b = d) \\/ (a = d /\\ b = c)."
+   ]
+  },
+  {
+   "id": "putnam_2000_a2",
+   "t": "Three in a row",
+   "y": "Putnam 2000, A2",
+   "p": "Find endlessly many runs of three neighbors, each a sum of two squares.",
+   "coq": [
+    "Require Import Reals.\nOpen Scope Z.\n",
+    "Theorem putnam_2000_a2\n    : forall (m: Z), exists (n: Z), n >= m /\\ \n    exists (a1 a2 b1 b2 c1 c2: Z), n = a1*a1 + a2*a2 /\\ n+1 = b1*b1 + b2*b2 /\\ n+2 = c1*c1 + c2*c2."
+   ]
+  },
+  {
+   "id": "putnam_1998_b6",
+   "t": "Never always a square",
+   "y": "Putnam 1998, B6",
+   "p": "For any whole a, b and c, find a positive n where n³ + an² + bn + c is not a square.",
+   "coq": [
+    "Require Import Reals.\nOpen Scope Z.\n",
+    "Theorem putnam_1998_b6\n    (a b c : Z)\n    : exists (n: Z), n > 0 /\\ (forall (m : Z), n * n * n + a * n * n + b * n + c <> m * m)."
+   ]
+  },
+  {
+   "id": "putnam_1988_b6",
+   "t": "Triangular numbers",
+   "y": "Putnam 1988, B6",
+   "p": "Find endlessly many pairs (a, b) for which m is triangular exactly when am + b is.",
+   "coq": [
+    "Require Import Ensembles Finite_sets ZArith.\nOpen Scope Z.\n",
+    "Theorem putnam_1988_b6\n    (triangular : Z -> Prop := fun n => exists (m: Z), m >= 0 /\\ n = (m * (m + 1)) / 2)\n    (E: Ensemble (Z*Z) := fun '(a, b) => forall (m: Z), m > 0 -> (triangular m <-> triangular (Z.mul a m + b)))\n    : ~ exists (n: nat), cardinal (Z*Z) E n."
+   ]
+  },
+  {
+   "id": "putnam_1991_b1",
+   "t": "When the sequence stops",
+   "y": "Putnam 1991, B1",
+   "p": "Add to each number its distance above the last square. It settles down exactly when you start at a square.",
+   "coq": [
+    "Require Import Nat.\nOpen Scope nat_scope.\nDefinition putnam_1991_b1_solution (A: nat) := exists (m: nat), A = pow m 2.\n",
+    "Theorem putnam_1991_b1\n    (eS : nat -> nat := fun n => sub n (pow (sqrt n) 2))\n    (a_seq := fix a (A k: nat) :=\n        match k with\n        | O => A\n        | S k' => a A k' + eS (a A k')\n    end)\n    (A : nat)\n    (hA : gt A 0)\n    : (exists K c : nat, forall k : nat, k >= K -> a_seq A k = c) <-> putnam_1991_b1_solution A."
+   ]
+  },
+  {
+   "id": "putnam_1985_b3",
+   "t": "A crowded table",
+   "y": "Putnam 1985, B3",
+   "p": "Fill an endless table so that each positive number appears exactly 8 times. Some entry must exceed its row times its column.",
+   "coq": [
+    "Require Import Nat Ensembles Finite_sets.\n",
+    "Theorem putnam_1985_b3\n    (a : nat -> nat -> nat)\n    (apos : forall m n : nat, a m n > 0)\n    (ha : forall k : nat, k > 0 -> cardinal (nat * nat) (fun t => let (m, n) := t in m > 0 /\\ n > 0 /\\ a m n = k) 8)\n    : exists m n : nat, m > 0 /\\ n > 0 /\\ a m n > m * n."
+   ]
+  },
+  {
+   "id": "putnam_1992_a5",
+   "t": "No triple echo",
+   "y": "Putnam 1992, A5",
+   "p": "Mark each number by whether it has an even or odd count of 1s in binary. No block ever repeats three times in a row.",
+   "coq": [
+    "Require Import BinPos Nat ZArith.\n",
+    "Theorem putnam_1992_a5\n    (k := fix count_ones (n : positive) : nat :=\n        match n with\n        | xH => 1\n        | xO n' => count_ones n'\n        | xI n' => 1 + count_ones n'\n    end)\n    (a : positive -> nat := fun n => (k n) mod 2)\n    : ~ exists (k m: nat), gt k 0 /\\ gt m 0 /\\ forall (j: nat), j <= m - 1 -> a (Pos.of_nat (k + j)) = a (Pos.of_nat (k + m + j)) /\\ a (Pos.of_nat (k + m + j)) = a (Pos.of_nat (k + 2 * m + j))."
+   ]
+  },
+  {
+   "id": "putnam_1997_b5",
+   "t": "Towers that agree",
+   "y": "Putnam 1997, B5",
+   "p": "Stack 2s into a tower of powers, n high. Show that dividing it by n leaves the same remainder as the tower one 2 shorter.",
+   "coq": [
+    "Require Import Nat.\n",
+    "Theorem putnam_1997_b5\n    (tetration := fix tetration' (b m: nat) : nat :=\n      match m with\n      | O => 1\n      | S m' => b ^ (tetration' b m')\n    end)\n    (n : nat)\n    (hn : n >= 2)\n    : (tetration 2 n) mod n = (tetration 2 (n-1)) mod n."
+   ]
+  },
+  {
+   "id": "putnam_2010_a4",
+   "t": "A tower that is never prime",
+   "y": "Putnam 2010, A4",
+   "p": "For every positive n, show that 10^(10^(10ⁿ)) + 10^(10ⁿ) + 10ⁿ − 1 is not prime.",
+   "coq": [
+    "Require Import Reals Znumtheory.\nOpen Scope Z.\n",
+    "Theorem putnam_2010_a4\n    : forall (n: Z), n > 0 -> ~ prime (10^(10^(10^n)) + 10^(10^n) + 10^n - 1)."
+   ]
+  }
+ ]
+}
