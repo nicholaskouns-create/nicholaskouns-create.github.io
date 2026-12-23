@@ -5,6 +5,7 @@ import re,sys
 from pathlib import Path
 R='https://nicholaskouns-create.github.io/'
 STOPS=[('start','Start here','One question, one theorem, one proof',R+'start/'),
+('paper','The Paper','Published with a DOI on Zenodo','https://doi.org/10.5281/zenodo.25579297'),
 ('proofs','The Verified Proofs','101 works by title, in Lean and Coq',R+'verified-proofs/'),
 ('browser','Proof Browser','Read the Lean and Coq source',R+'Identity/site/proof/lean-coq/'),
 ('campaign','100-Stage Campaign','20 documents, five checks each',R+'Identity/site/proof/research-campaign/'),
