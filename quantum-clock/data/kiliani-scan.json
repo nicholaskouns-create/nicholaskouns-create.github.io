@@ -9,14 +9,14 @@
     },
     "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+%28%22Die+Urkunden+Arnolfs%22%29&fl%5B%5D=identifier&rows=20&page=1&output=json&sort%5B%5D=identifier+asc": {
       "candidates": [],
-      "day": "2026-12-22",
+      "day": "2026-12-23",
       "page": 1,
       "query": "\"Die Urkunden Arnolfs\"",
       "total": 0
     },
     "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+%28%22Dragon%22+AND+%22Philadelphia%22+AND+%221749%22%29&fl%5B%5D=identifier&rows=20&page=1&output=json&sort%5B%5D=identifier+asc": {
       "candidates": [],
-      "day": "2026-12-22",
+      "day": "2026-12-23",
       "page": 1,
       "query": "\"Dragon\" AND \"Philadelphia\" AND \"1749\"",
       "total": 0
@@ -72,7 +72,7 @@
     },
     "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+%28%22Kilian%22+AND+%22Augsburger+Kupferstecher%22%29&fl%5B%5D=identifier&rows=20&page=1&output=json&sort%5B%5D=identifier+asc": {
       "candidates": [],
-      "day": "2026-12-22",
+      "day": "2026-12-23",
       "page": 1,
       "query": "\"Kilian\" AND \"Augsburger Kupferstecher\"",
       "total": 0
@@ -86,7 +86,7 @@
     },
     "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+%28%22Kilian%22+AND+%22Reichsadelsakten%22%29&fl%5B%5D=identifier&rows=20&page=1&output=json&sort%5B%5D=identifier+asc": {
       "candidates": [],
-      "day": "2026-12-22",
+      "day": "2026-12-23",
       "page": 1,
       "query": "\"Kilian\" AND \"Reichsadelsakten\"",
       "total": 0
@@ -129,7 +129,7 @@
         "passionesvitaequesanctorum4",
         "passionesvitaequesanctorum5"
       ],
-      "day": "2026-12-22",
+      "day": "2026-12-23",
       "page": 1,
       "query": "\"Passiones vitaeque sanctorum\"",
       "total": 5
@@ -152,14 +152,14 @@
     },
     "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+%28%22Pflegschaftsb%C3%BCcher%22+AND+Augsburg%29&fl%5B%5D=identifier&rows=20&page=1&output=json&sort%5B%5D=identifier+asc": {
       "candidates": [],
-      "day": "2026-12-22",
+      "day": "2026-12-23",
       "page": 1,
       "query": "\"Pflegschaftsbücher\" AND Augsburg",
       "total": 0
     },
     "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+%28%22Sanctorum+certamina%22+AND+Kiliani%29&fl%5B%5D=identifier&rows=20&page=1&output=json&sort%5B%5D=identifier+asc": {
       "candidates": [],
-      "day": "2026-12-22",
+      "day": "2026-12-23",
       "page": 1,
       "query": "\"Sanctorum certamina\" AND Kiliani",
       "total": 0
@@ -184,7 +184,7 @@
         "IA41543527_0160",
         "orthodoxy-in-the-german-lands-by-matthew-hartley-2023"
       ],
-      "day": "2026-12-22",
+      "day": "2026-12-23",
       "page": 1,
       "query": "\"Würzburg\" AND \"Burchard\"",
       "total": 3
@@ -567,8 +567,8 @@
     "cycle": 0,
     "parent_tick": 2,
     "phase_tick": 2,
-    "utc": "2026-12-23T06:34:38.319253+00:00"
+    "utc": "2026-12-23T14:15:40.901601+00:00"
   },
-  "revision": "6e903d761d589334a10de5419666ffd16f7e04b3",
+  "revision": "b208ccda90ad3d9e05cee8543f8e6203b0d15e58",
   "schema": "kiliani.scan.v1"
 }
