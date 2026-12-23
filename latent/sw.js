@@ -1,4 +1,4 @@
-const R='latent-runtime-c1aa054879d7-v1', S='latent-shell-v4', base=new URL('./',self.location.href);
+const R='latent-runtime-c1aa054879d7-v1', S='latent-shell-v5', base=new URL('./',self.location.href);
 self.addEventListener('install',e=>e.waitUntil((async()=>{await (await caches.open(S)).addAll(['./','index.html','runtime-install.js','latent-coq.html','DynamicContinuity.lean','DynamicContinuity.v','ProjectorPreservation.lean','ProjectorPreservation.v','circuit.mjs'].map(p=>new URL(p,base).href));await self.skipWaiting();})()));
 self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));
 function isolate(r,head){const h=new Headers(r.headers);h.set('Cross-Origin-Opener-Policy','same-origin');h.set('Cross-Origin-Embedder-Policy','require-corp');h.set('Cross-Origin-Resource-Policy','same-origin');return new Response(head?null:r.body,{status:r.status,statusText:r.statusText,headers:h});}

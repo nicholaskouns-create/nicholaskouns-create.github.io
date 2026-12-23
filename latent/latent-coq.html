@@ -22,12 +22,18 @@ async function wait(fn,ms,label){const t=performance.now();while(performance.now
 window.addEventListener('message',async e=>{
  if(e.origin!==location.origin||e.source!==parent||e.data?.type!=='latent-run'||started)return;
  started=true;const {id,code}=e.data;let result,m=null,error=null,count=0,last=null,stage='startup';const messages=[],issues=[];
+ function pp(x){return typeof x==='string'?x:!Array.isArray(x)?'':x[0]==='Pp_string'?x[1]:x[0]==='Pp_print_break'||x[0]==='Pp_force_newline'?' ':x.slice(typeof x[0]==='string'?1:0).map(pp).join('');}
  function snapshot(){const s=m?.doc?.sentences?.at(-1);return {stage,processedSteps:count,statement:s?.text?.trim().slice(0,300)||null,phase:s?.phase||null,loadedPackages:m?.packages?.loaded_pkgs||[],recentIssues:issues.slice(-8)};}
  function progress(next){stage=next;const p=snapshot();status.textContent=JSON.stringify(p,null,2);parent.postMessage({type:'latent-progress',id,progress:p},location.origin);}
  window.addEventListener('unhandledrejection',e=>{issues.push('Promise: '+String(e.reason));console.error('jsCoq promise:',e.reason);});
  window.addEventListener('error',e=>{issues.push('Window: '+String(e.message));});
  try{
- const sentinel='Check True.';document.querySelector('#coq-code').value=code+'\n'+sentinel+'\n';
+ // Proofs run first. Assumption audits run after them, under their own deadline, because
+ // jsCoq can hang while tracing assumptions through the real library.
+ // `Fail Show.` errors if a proof is still open, so an unfinished proof is rejected.
+ const audits=[],body=code.replace(/^[ \t]*Print[ \t]+Assumptions[ \t]+[\w.']*[\w'][ \t]*\.[ \t]*$/gm,l=>{audits.push(l.trim());return '';});
+ const sentinel='Definition latent_end_'+crypto.randomUUID().replaceAll('-','')+' : True := I.';
+ document.querySelector('#coq-code').value=body+'\nFail Show.\n'+sentinel+'\n'+audits.join('\n')+'\n';
  // Preload the standard real library and its manifest-declared dependencies for analytic proofs.
  // The package loader normally resolves Require lazily; the previous job timed out without a statement receipt.
  const real=/\b(Reals|Rbasic_fun|Lra|Psatz|Ranalysis|Rtrigo|Rpower|Floats)\b/.test(code);
@@ -46,12 +52,22 @@ window.addEventListener('message',async e=>{
   if(error||m.error?.length)break;
   const more=m.goNext(false);if(!more)break;
   progress('statement '+(count+1));
-  await wait(()=>error||m.error?.length||m.doc.sentences.slice(1).every(s=>s.flags?.is_comment||s.phase==='processed'||s.phase==='error'),(/\bPrint\s+Assumptions\b/.test(m.doc.sentences.at(-1)?.text||'')?240000:90000),'statement '+(count+1));
-  last=m.doc.sentences.at(-1);if(last?.phase==='error')break;
+  await wait(()=>error||m.error?.length||m.doc.sentences.slice(1).every(s=>s.flags?.is_comment||s.phase==='processed'||s.phase==='error'),90000,'statement '+(count+1));
+  last=m.doc.sentences.at(-1);if(last?.phase==='error'||last?.text.trim()===sentinel)break;
  }
  const rejected=!!(error||m.error?.length||last?.phase==='error');
  const completed=last?.phase==='processed'&&last.text.trim()===sentinel&&count<10000;
- result={outcome:rejected?'rejected':completed?'accepted':'error',processedSteps:count,diagnostic:error||(!completed&&!rejected?'End sentinel not processed':null),version:m.version_info||null,loadedPackages:loaded,feedback:messages,finalProgress:snapshot()};
+ const audit=[];
+ if(completed&&!rejected)for(const command of audits){
+  const from=messages.length;error=null;
+  try{if(!m.goNext(false))throw Error('Audit command not reached');progress('audit '+command);
+   await wait(()=>error||m.error?.length||m.doc.sentences.at(-1)?.phase==='processed'||m.doc.sentences.at(-1)?.phase==='error',20000,command);await sleep(120);
+   audit.push({command,result:error?'error':'returned',text:error||messages.slice(from).map(x=>pp(x.msg)).join('\n').trim()});if(error)break;
+  }catch(e){audit.push({command,result:'not returned',text:'No answer within 20 s in the browser. The proof is already accepted; run this command in desktop Coq.'});break;}
+ }
+ for(const command of audits.slice(audit.length))audit.push({command,result:'not run',text:completed&&!rejected?'Skipped after the previous audit stopped.':'Proof not accepted.'});
+ if(completed&&!rejected)error=null;
+ result={audit,outcome:rejected?'rejected':completed?'accepted':'error',processedSteps:count,diagnostic:error||(!completed&&!rejected?'End sentinel not processed':null),version:m.version_info||null,loadedPackages:loaded,feedback:messages,finalProgress:snapshot()};
  }catch(e){result={outcome:'error',diagnostic:String(e),version:m?.version_info||null,finalProgress:snapshot(),feedback:messages};}
  status.textContent=JSON.stringify(result,null,2);parent.postMessage({type:'latent-result',id,result},location.origin);
 });
