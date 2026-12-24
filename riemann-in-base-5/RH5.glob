@@ -1,0 +1,489 @@
+DIGEST 0b110bb364413fda25db4e056ff82e0c
+FRH5
+R206:211 Coq.ZArith.ZArith <> <> lib
+R213:216 Coq.Lists.List <> <> lib
+R218:221 Coq.Bool.Bool <> <> lib
+R231:243 Coq.Lists.List ListNotations <> mod
+def 566:567 <> F5
+R571:574 Coq.Init.Datatypes <> list ind
+R576:576 Coq.Numbers.BinNums <> Z ind
+R581:581 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R583:583 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R585:585 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R587:587 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R589:589 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R591:591 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+def 605:610 <> points
+R619:619 Coq.Numbers.BinNums <> Z ind
+binder 613:613 <> a:1
+binder 615:615 <> b:2
+R624:624 Coq.Numbers.BinNums <> Z ind
+R632:634 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R635:642 Coq.ZArith.BinInt Z of_nat def
+R645:650 Coq.Init.Datatypes <> length def
+R653:658 Coq.Lists.List <> filter def
+R769:777 Coq.Lists.List <> list_prod def
+R782:783 RH5 <> F5 def
+R779:780 RH5 <> F5 def
+binder 673:674 <> xy:3
+R679:683 Coq.ZArith.BinInt Z eqb def
+R686:686 Coq.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R748:753 Coq.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R702:705 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R747:747 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R693:695 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R687:689 Coq.Init.Datatypes <> snd def
+R691:692 RH5 <> xy:3 var
+R696:698 Coq.Init.Datatypes <> snd def
+R700:701 RH5 <> xy:3 var
+R743:745 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R730:732 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R721:723 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R712:714 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R706:708 Coq.Init.Datatypes <> fst def
+R710:711 RH5 <> xy:3 var
+R715:717 Coq.Init.Datatypes <> fst def
+R719:720 RH5 <> xy:3 var
+R724:726 Coq.Init.Datatypes <> fst def
+R728:729 RH5 <> xy:3 var
+R734:736 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R733:733 RH5 <> a:1 var
+R737:739 Coq.Init.Datatypes <> fst def
+R741:742 RH5 <> xy:3 var
+R746:746 RH5 <> b:2 var
+def 800:805 <> smooth
+R814:814 Coq.Numbers.BinNums <> Z ind
+binder 808:808 <> a:4
+binder 810:810 <> b:5
+R819:822 Coq.Init.Datatypes <> bool ind
+R827:830 Coq.Init.Datatypes <> negb def
+R833:837 Coq.ZArith.BinInt Z eqb def
+R840:840 Coq.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R857:862 Coq.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R848:850 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R846:846 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R844:844 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R842:842 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R843:843 RH5 <> a:4 var
+R845:845 RH5 <> a:4 var
+R847:847 RH5 <> a:4 var
+R855:855 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R853:853 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R854:854 RH5 <> b:5 var
+R856:856 RH5 <> b:5 var
+def 881:896 <> on_critical_line
+R905:905 Coq.Numbers.BinNums <> Z ind
+binder 899:899 <> a:6
+binder 901:901 <> b:7
+R910:913 Coq.Init.Datatypes <> bool ind
+R930:932 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R933:938 RH5 <> points def
+R940:940 RH5 <> a:6 var
+R942:942 RH5 <> b:7 var
+binder 924:924 <> t:8
+R952:956 Coq.ZArith.BinInt <> ::Z_scope:x_'<=?'_x not
+R948:950 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R947:947 RH5 <> t:8 var
+R951:951 RH5 <> t:8 var
+R958:960 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+prf 973:996 <> riemann_hypothesis_base5
+R1087:1089 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R1002:1008 Coq.Lists.List <> forallb def
+R1085:1086 RH5 <> F5 def
+binder 1015:1015 <> a:9
+R1020:1026 Coq.Lists.List <> forallb def
+R1081:1082 RH5 <> F5 def
+binder 1033:1033 <> b:10
+R1038:1042 Coq.Init.Datatypes <> implb def
+R1058:1073 RH5 <> on_critical_line def
+R1075:1075 RH5 <> a:9 var
+R1077:1077 RH5 <> b:10 var
+R1045:1050 RH5 <> smooth def
+R1052:1052 RH5 <> a:9 var
+R1054:1054 RH5 <> b:10 var
+R1090:1093 Coq.Init.Datatypes <> true constr
+prf 1142:1154 <> twenty_curves
+R1230:1232 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R1160:1165 Coq.Init.Datatypes <> length def
+R1168:1173 Coq.Lists.List <> filter def
+R1213:1221 Coq.Lists.List <> list_prod def
+R1226:1227 RH5 <> F5 def
+R1223:1224 RH5 <> F5 def
+binder 1180:1181 <> ab:11
+R1186:1191 RH5 <> smooth def
+R1194:1196 Coq.Init.Datatypes <> fst def
+R1198:1199 RH5 <> ab:11 var
+R1203:1205 Coq.Init.Datatypes <> snd def
+R1207:1208 RH5 <> ab:11 var
+def 1622:1629 <> le_sqrt5
+R1638:1638 Coq.Numbers.BinNums <> Z ind
+binder 1632:1632 <> v:12
+binder 1634:1634 <> w:13
+R1643:1646 Coq.Init.Datatypes <> bool ind
+R1684:1688 Coq.ZArith.BinInt <> ::Z_scope:x_'<=?'_x not
+R1683:1683 RH5 <> v:12 var
+R1739:1742 Coq.Init.Datatypes <> andb def
+R1764:1768 Coq.ZArith.BinInt <> ::Z_scope:x_'<=?'_x not
+R1760:1762 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1756:1758 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1759:1759 RH5 <> v:12 var
+R1763:1763 RH5 <> v:12 var
+R1770:1772 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1769:1769 RH5 <> w:13 var
+R1773:1773 RH5 <> w:13 var
+R1746:1750 Coq.ZArith.BinInt <> ::Z_scope:x_'<=?'_x not
+R1751:1751 RH5 <> w:13 var
+R1696:1698 Coq.Init.Datatypes <> orb def
+R1716:1720 Coq.ZArith.BinInt <> ::Z_scope:x_'<=?'_x not
+R1712:1714 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1711:1711 RH5 <> w:13 var
+R1715:1715 RH5 <> w:13 var
+R1726:1728 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1722:1724 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1725:1725 RH5 <> v:12 var
+R1729:1729 RH5 <> v:12 var
+R1702:1706 Coq.ZArith.BinInt <> ::Z_scope:x_'<=?'_x not
+R1707:1707 RH5 <> w:13 var
+def 1788:1790 <> dot
+R1804:1806 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R1800:1802 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R1799:1799 Coq.Numbers.BinNums <> Z ind
+R1803:1803 Coq.Numbers.BinNums <> Z ind
+R1807:1807 Coq.Numbers.BinNums <> Z ind
+binder 1793:1793 <> x:14
+binder 1795:1795 <> s:15
+R1812:1812 Coq.Numbers.BinNums <> Z ind
+R1837:1837 RH5 <> x:14 var
+R1824:1824 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R1826:1827 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R1829:1830 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R1832:1832 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R1860:1860 RH5 <> s:15 var
+R1847:1847 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R1849:1850 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R1852:1853 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R1855:1855 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R1865:1865 Coq.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1881:1886 Coq.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1875:1877 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1869:1871 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1867:1867 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1873:1873 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1879:1879 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+def 1901:1909 <> twice_eig
+R1919:1922 Coq.Init.Datatypes <> list ind
+R1930:1932 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R1926:1928 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R1925:1925 Coq.Numbers.BinNums <> Z ind
+R1929:1929 Coq.Numbers.BinNums <> Z ind
+R1933:1933 Coq.Numbers.BinNums <> Z ind
+binder 1912:1915 <> gens:18
+R1947:1949 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R1943:1945 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R1942:1942 Coq.Numbers.BinNums <> Z ind
+R1946:1946 Coq.Numbers.BinNums <> Z ind
+R1950:1950 Coq.Numbers.BinNums <> Z ind
+binder 1938:1938 <> x:19
+R1956:1958 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R1955:1955 Coq.Numbers.BinNums <> Z ind
+R1959:1959 Coq.Numbers.BinNums <> Z ind
+R1966:1974 Coq.Lists.List <> fold_left def
+R2142:2142 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2144:2145 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2147:2147 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2137:2140 RH5 <> gens:18 var
+binder 1981:1982 <> uv:20
+binder 1984:1984 <> s:21
+R2004:2005 RH5 <> uv:20 var
+R1994:1994 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R1996:1997 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R1999:1999 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2019:2021 RH5 <> dot def
+R2023:2023 RH5 <> x:19 var
+R2025:2025 RH5 <> s:21 var
+binder 2014:2014 <> r:23
+R2040:2043 Coq.ZArith.BinInt <> ::Z_scope:x_'=?'_x not
+R2039:2039 RH5 <> r:23 var
+R2070:2072 Coq.Init.Datatypes <> orb def
+R2085:2088 Coq.ZArith.BinInt <> ::Z_scope:x_'=?'_x not
+R2084:2084 RH5 <> r:23 var
+R2076:2079 Coq.ZArith.BinInt <> ::Z_scope:x_'=?'_x not
+R2075:2075 RH5 <> r:23 var
+R2117:2117 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2123:2124 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2130:2130 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2119:2121 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R2126:2128 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R2097:2097 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2103:2104 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2110:2110 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2099:2101 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R2106:2108 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2051:2051 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2057:2058 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2060:2060 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2053:2055 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+def 2230:2235 <> within
+R2245:2248 Coq.Init.Datatypes <> list ind
+R2256:2258 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R2252:2254 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R2251:2251 Coq.Numbers.BinNums <> Z ind
+R2255:2255 Coq.Numbers.BinNums <> Z ind
+R2259:2259 Coq.Numbers.BinNums <> Z ind
+binder 2238:2241 <> gens:24
+R2270:2270 Coq.Numbers.BinNums <> Z ind
+binder 2264:2264 <> k:25
+binder 2266:2266 <> m:26
+R2283:2285 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R2279:2281 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R2278:2278 Coq.Numbers.BinNums <> Z ind
+R2282:2282 Coq.Numbers.BinNums <> Z ind
+R2286:2286 Coq.Numbers.BinNums <> Z ind
+binder 2274:2274 <> x:27
+R2291:2294 Coq.Init.Datatypes <> bool ind
+R2316:2324 RH5 <> twice_eig def
+R2326:2329 RH5 <> gens:24 var
+R2331:2331 RH5 <> x:27 var
+R2306:2306 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2308:2309 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2311:2311 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2338:2341 Coq.Init.Datatypes <> andb def
+R2375:2382 RH5 <> le_sqrt5 def
+R2388:2390 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R2385:2386 Coq.ZArith.BinInt <> ::Z_scope:'-'_x not
+R2392:2392 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R2393:2393 RH5 <> k:25 var
+R2398:2400 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2402:2402 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R2403:2403 RH5 <> m:26 var
+R2344:2351 RH5 <> le_sqrt5 def
+R2355:2357 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R2359:2359 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R2360:2360 RH5 <> k:25 var
+R2367:2369 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R2365:2365 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R2366:2366 RH5 <> m:26 var
+def 2419:2424 <> states
+R2428:2431 Coq.Init.Datatypes <> list ind
+R2439:2441 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R2435:2437 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R2434:2434 Coq.Numbers.BinNums <> Z ind
+R2438:2438 Coq.Numbers.BinNums <> Z ind
+R2442:2442 Coq.Numbers.BinNums <> Z ind
+R2450:2457 Coq.Lists.List <> flat_map def
+R2521:2522 RH5 <> F5 def
+binder 2464:2464 <> a:28
+R2469:2476 Coq.Lists.List <> flat_map def
+R2517:2518 RH5 <> F5 def
+binder 2483:2483 <> b:29
+R2488:2490 Coq.Lists.List <> map def
+R2513:2514 RH5 <> F5 def
+binder 2497:2497 <> c:30
+R2502:2502 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2504:2505 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2507:2508 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2510:2510 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2503:2503 RH5 <> a:28 var
+R2506:2506 RH5 <> b:29 var
+R2509:2509 RH5 <> c:30 var
+def 2536:2542 <> nonzero
+R2554:2556 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R2550:2552 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R2549:2549 Coq.Numbers.BinNums <> Z ind
+R2553:2553 Coq.Numbers.BinNums <> Z ind
+R2557:2557 Coq.Numbers.BinNums <> Z ind
+binder 2545:2545 <> x:31
+R2562:2565 Coq.Init.Datatypes <> bool ind
+R2588:2588 RH5 <> x:31 var
+R2575:2575 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2577:2578 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2580:2581 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2583:2583 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2593:2596 Coq.Init.Datatypes <> negb def
+R2599:2602 Coq.Init.Datatypes <> andb def
+R2614:2617 Coq.Init.Datatypes <> andb def
+R2630:2633 Coq.ZArith.BinInt <> ::Z_scope:x_'=?'_x not
+R2621:2624 Coq.ZArith.BinInt <> ::Z_scope:x_'=?'_x not
+R2606:2609 Coq.ZArith.BinInt <> ::Z_scope:x_'=?'_x not
+def 2737:2740 <> cube
+R2744:2747 Coq.Init.Datatypes <> list ind
+R2755:2757 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R2751:2753 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R2750:2750 Coq.Numbers.BinNums <> Z ind
+R2754:2754 Coq.Numbers.BinNums <> Z ind
+R2758:2758 Coq.Numbers.BinNums <> Z ind
+R2764:2764 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R2772:2773 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R2781:2782 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R2790:2790 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R2765:2765 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2767:2767 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2769:2769 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2771:2771 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2774:2774 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2776:2776 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2778:2778 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2780:2780 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2783:2783 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2785:2785 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2787:2787 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2789:2789 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+prf 2801:2811 <> cube_misses
+R2838:2840 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R2815:2820 RH5 <> within def
+R2822:2825 RH5 <> cube def
+R2831:2831 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2833:2833 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2835:2835 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2837:2837 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2841:2845 Coq.Init.Datatypes <> false constr
+def 2986:2988 <> ten
+R2992:2995 Coq.Init.Datatypes <> list ind
+R3003:3005 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R2999:3001 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R2998:2998 Coq.Numbers.BinNums <> Z ind
+R3002:3002 Coq.Numbers.BinNums <> Z ind
+R3006:3006 Coq.Numbers.BinNums <> Z ind
+R3012:3012 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R3020:3021 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R3029:3030 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R3038:3039 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R3047:3048 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R3056:3056 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R3013:3013 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3015:3015 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3017:3017 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3019:3019 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3022:3022 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3024:3024 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3026:3026 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3028:3028 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3031:3031 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3033:3033 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3035:3035 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3037:3037 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3040:3040 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3042:3042 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3044:3044 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3046:3046 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3049:3049 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3051:3051 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3053:3053 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3055:3055 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+prf 3067:3082 <> ten_is_ramanujan
+R3148:3150 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R3086:3092 Coq.Lists.List <> forallb def
+R3142:3147 RH5 <> states def
+binder 3099:3099 <> x:33
+R3104:3108 Coq.Init.Datatypes <> implb def
+R3123:3128 RH5 <> within def
+R3130:3132 RH5 <> ten def
+R3138:3138 RH5 <> x:33 var
+R3111:3117 RH5 <> nonzero def
+R3119:3119 RH5 <> x:33 var
+R3151:3154 Coq.Init.Datatypes <> true constr
+def 3570:3577 <> lcm_upto
+R3584:3586 Coq.Init.Datatypes <> nat ind
+binder 3580:3580 <> m:34
+R3591:3593 Coq.Init.Datatypes <> nat ind
+R3604:3604 RH5 <> m:34 var
+R3611:3611 Coq.Init.Datatypes <> O constr
+R3624:3624 Coq.Init.Datatypes <> S constr
+R3631:3637 Coq.Arith.PeanoNat Nat lcm def
+R3640:3640 Coq.Init.Datatypes <> S constr
+R3646:3653 RH5 <> lcm_upto:35 def
+def 3672:3676 <> delta
+R3683:3685 Coq.Init.Datatypes <> nat ind
+binder 3679:3679 <> x:37
+R3690:3692 Coq.Init.Datatypes <> nat ind
+R3703:3703 RH5 <> x:37 var
+R3710:3710 Coq.Init.Datatypes <> O constr
+R3723:3723 Coq.Init.Datatypes <> S constr
+R3741:3743 Coq.Init.Peano <> ::nat_scope:x_'*'_x not
+R3731:3738 RH5 <> lcm_upto def
+R3744:3748 RH5 <> delta:38 def
+def 3771:3774 <> harm
+R3781:3783 Coq.Init.Datatypes <> nat ind
+binder 3777:3777 <> m:40
+R3789:3791 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R3788:3788 Coq.Numbers.BinNums <> Z ind
+R3792:3792 Coq.Numbers.BinNums <> Z ind
+R3805:3805 RH5 <> m:40 var
+R3812:3812 Coq.Init.Datatypes <> O constr
+R3817:3817 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3819:3820 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3822:3822 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3826:3826 Coq.Init.Datatypes <> S constr
+R3848:3851 RH5 <> harm:41 def
+R3838:3838 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3840:3841 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3843:3843 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3858:3858 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3881:3882 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3901:3901 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3877:3879 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3860:3862 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R3863:3870 Coq.ZArith.BinInt Z of_nat def
+R3873:3873 Coq.Init.Datatypes <> S constr
+R3884:3886 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R3887:3894 Coq.ZArith.BinInt Z of_nat def
+R3897:3897 Coq.Init.Datatypes <> S constr
+def 3919:3921 <> dmr
+R3928:3930 Coq.Init.Datatypes <> nat ind
+binder 3924:3924 <> n:43
+R3935:3938 Coq.Init.Datatypes <> bool ind
+R3960:3963 RH5 <> harm def
+R3966:3970 RH5 <> delta def
+R3972:3972 RH5 <> n:43 var
+R3950:3950 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3952:3953 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3955:3955 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3987:3994 Coq.ZArith.BinInt Z of_nat def
+R3996:3996 RH5 <> n:43 var
+binder 3982:3982 <> z:44
+R4032:4035 Coq.ZArith.BinInt <> ::Z_scope:x_'<?'_x not
+R4003:4003 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R4015:4019 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R4031:4031 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R4007:4009 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4005:4005 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R4013:4013 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R4011:4011 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R4010:4010 RH5 <> z:44 var
+R4012:4012 RH5 <> z:44 var
+R4023:4025 Coq.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4021:4021 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R4029:4029 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R4027:4027 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R4026:4026 RH5 <> z:44 var
+R4028:4028 RH5 <> z:44 var
+R4051:4051 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R4047:4049 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R4045:4045 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R4043:4043 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R4039:4041 Coq.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R4042:4042 RH5 <> z:44 var
+R4044:4044 RH5 <> z:44 var
+R4046:4046 RH5 <> z:44 var
+prf 4064:4073 <> first_five
+R4104:4106 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R4077:4083 Coq.Lists.List <> forallb def
+R4089:4089 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R4091:4091 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R4093:4093 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R4095:4095 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R4097:4097 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R4099:4099 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R4085:4087 RH5 <> dmr def
+R4107:4110 Coq.Init.Datatypes <> true constr
+def 4254:4271 <> riemann_hypothesis
+R4294:4296 Coq.Init.Datatypes <> nat ind
+binder 4290:4290 <> n:45
+R4311:4314 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R4301:4304 Coq.Init.Peano <> ::nat_scope:x_'<='_x not
+R4305:4305 RH5 <> n:45 var
+R4320:4322 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R4315:4317 RH5 <> dmr def
+R4319:4319 RH5 <> n:45 var
+R4323:4326 Coq.Init.Datatypes <> true constr
+R4348:4363 RH5 <> ten_is_ramanujan thm
