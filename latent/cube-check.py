@@ -56,4 +56,14 @@ ok('kernel modulo 2, 3, 5, 7 is 125, 89, 58, 62; from 11 to 47 it is 47',
    [ker(p) for p in (2, 3, 5, 7)] == [125, 89, 58, 62] and all(ker(p) == 47 for p in (11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47)))
 ok('1,814,400 = 2^7 3^4 5^2 7', 2**7 * 3**4 * 5**2 * 7 == 1814400)
 A = np.array([[2, 1], [1, 1]]); ok('plait traces 3, 7, 18, 47', [int(np.trace(np.linalg.matrix_power(A, k))) for k in range(1, 5)] == [3, 7, 18, 47])
+# The theorem behind the page
+from fractions import Fraction as Fr
+lv = [0, 2, 6, 12, 20, 30, 42]
+ok('P = C(C-2)(C-12)(C-20)(C-31)(C-42)/1814400 equals the Lagrange projector on every level',
+   all(sum(math.prod(Fr(l - m, r - m) for m in lv if m != r) for r in (6, 30)) == Fr(l*(l-2)*(l-12)*(l-20)*(l-31)*(l-42), 1814400) for l in lv))
+kk = [((l-6)*(l-30))**2 for l in lv if l not in (6, 30)]
+ok('a = 11664, b = 186624, 2/(a+b) = 1/99144, q = 15/17', (min(kk), max(kk)) == (11664, 186624) and (min(kk) + max(kk)) == 2*99144)
+ok('Gamma on the other levels: 103/153, 10825/12393, 15/17, 9943/12393, -15/17',
+   [1 - Fr(x, 99144) for x in kk] == [Fr(103, 153), Fr(10825, 12393), Fr(15, 17), Fr(9943, 12393), Fr(-15, 17)])
+ok('order of a tensor product can be below the lcm: (-I) x (-I) = I', np.allclose(np.kron(-np.eye(2), -np.eye(2)), np.eye(4)))
 print(n, 'checks passed')
