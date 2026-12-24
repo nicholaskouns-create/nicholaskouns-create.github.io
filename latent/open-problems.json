@@ -69,6 +69,23 @@
    "lw": "def reach : Nat → Nat → Bool\n  | 0, n => n == 1\n  | k+1, n => n == 1 || reach k (if n % 2 == 0 then n / 2 else 3 * n + 1)\ndef collatzTo : Nat → Bool\n  | 0 => true\n  | n+1 => reach 20 (n+1) && collatzTo n\ntheorem collatz_to_20 : collatzTo 20 = true := by rfl"
   },
   {
+   "id": "riemann",
+   "t": "The Riemann hypothesis",
+   "y": "1859",
+   "p": "Every nontrivial zero of the zeta function sits on the line with real part ½. Davis, Matiyasevich and Robinson turned it into one test on whole numbers that must pass for every n.",
+   "f": "Checks the whole-number test for n = 1 to 4.",
+   "coq": [
+    "Require Import ZArith List Bool.\nImport ListNotations.\nOpen Scope Z_scope.\nFixpoint lcm_upto (m : nat) : nat := match m with O => 1%nat | S k => Nat.lcm (S k) (lcm_upto k) end.\nFixpoint delta (x : nat) : nat := match x with O => 1%nat | S k => (lcm_upto k * delta k)%nat end.\nFixpoint harm (m : nat) : Z * Z :=\n  match m with O => (0, 1) | S k => let '(p, q) := harm k in (p * Z.of_nat (S k) + q, q * Z.of_nat (S k)) end.\nDefinition dmr (n : nat) : bool :=\n  let '(p, q) := harm (delta n) in let z := Z.of_nat n in\n  (2*p - z*z*q) * (2*p - z*z*q) <? 144 * z*z*z * q*q.\n\n",
+    "Theorem riemann_hypothesis : forall n : nat, (1 <= n)%nat -> dmr n = true."
+   ],
+   "lean": [
+    "def lcmUpto : Nat → Nat\n  | 0 => 1\n  | k + 1 => Nat.lcm (k + 1) (lcmUpto k)\ndef delta : Nat → Nat\n  | 0 => 1\n  | k + 1 => lcmUpto k * delta k\ndef harm : Nat → Int × Int\n  | 0 => (0, 1)\n  | k + 1 => let pq := harm k; (pq.1 * (k + 1 : Nat) + pq.2, pq.2 * (k + 1 : Nat))\ndef dmr (n : Nat) : Bool :=\n  let pq := harm (delta n); let z : Int := n\n  decide ((2 * pq.1 - z * z * pq.2) * (2 * pq.1 - z * z * pq.2) < 144 * z * z * z * pq.2 * pq.2)\n\n",
+    "theorem riemann_hypothesis : ∀ n : Nat, 1 ≤ n → dmr n = true"
+   ],
+   "cw": "Example first_four : forallb dmr [1;2;3;4]%nat = true.\nProof. vm_compute. reflexivity. Qed.",
+   "lw": "set_option maxRecDepth 100000 in\ntheorem first_four : [1, 2, 3, 4].all dmr = true := by decide"
+  },
+  {
    "id": "lock_47",
    "t": "The lock at 47",
    "y": "2026, from Nick’s primes",
