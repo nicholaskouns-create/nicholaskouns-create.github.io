@@ -72,7 +72,7 @@
    "id": "lock_47",
    "t": "The lock at 47",
    "y": "2026, from Nick’s primes",
-   "p": "The number 47 · 5ᵏ − 2 is prime when k = 1 and again when k = 17. Is it prime for endlessly many k?",
+   "p": "The number 47 · 5ᵏ − 2 is prime for k = 1, 17, 79, 145, 455 and 617, and for no other k up to 1500. Is it prime for endlessly many k?",
    "f": "Shows that nothing from 2 to 15 divides 47 · 5 − 2 = 233, which makes it prime.",
    "coq": [
     "Require Import Arith List Bool.\nDefinition is_prime (p : nat) : Prop := 2 <= p /\\ forall d, Nat.divide d p -> d = 1 \\/ d = p.\n",

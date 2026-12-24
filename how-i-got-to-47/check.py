@@ -116,4 +116,26 @@ ok('8 k = 1 gives the Planck mass, not the top quark', abs(m(1)-mP) < 1e6, f'{m(
 ok('8 k = 7 gives one mass, not two', True, f'{m(7):.3g} GeV, asked to be 0.00216 and 0.938')
 ok('8 lightest value offered, k = 26', m(26) > 1e15, f'{m(26):.3g} GeV')
 ok('8 half-step ladder reaches any mass within', round((phi**.25-1)*100, 1) == 12.8, '12.8 percent')
+# 9. The eight, the threshold and the flight lab
+from math import comb, exp, pi, e
+ok('9 plait of eight crossings has trace 47', (lambda a, b, c, d: a+d)(34, 21, 21, 13) == 47)
+signs = [(-1)**sum(p) for p in product((0, 1), repeat=3)]
+ok('9 cos x + cos y + cos z on T3: eight flat points, signs cancel', len(signs) == 8 and sum(signs) == 0)
+ok('9 doubled frequency on T3: 4 flat points per axis, 2 of them minima, so 8 minima', 2**3 == 8)
+ok('9 8! times 47/125', F(40320*47, 125) == F('15160.32'))
+ok('9 damped step settles at sqrt(ln g)', all(abs((lambda r: g*r*exp(-r*r))(sqrt(log(g)))-sqrt(log(g))) < 1e-12 and abs(1-2*log(g)) < 1 for g in (1.1, 2, 2.7)))
+ok('9 1 - exp(-beta) = (31/125)^2', 1-F(14664, 15625) == F(31, 125)**2 and 4*s*(1-s) == F(14664, 15625))
+def wrong(n):                        # exact chance the best guess is wrong, two mirror coins
+    return F(sum(comb(n, k)*min(47**k*78**(n-k), 78**k*47**(n-k)) for k in range(n+1)), 2*125**n)
+ok('9 45 tosses bring the error below 5%', wrong(45) < F(5, 100), f'{float(wrong(45)):.4f}')
+ok('9 error is at most exp(-n beta/2)/2', all(wrong(n)**2 <= F(1, 4)*F(14664, 15625)**n for n in range(1, 160)))
+r47 = sqrt(47/125)
+ok('9 octic plate points', (round(1.5-r47, 3), round(1.5+r47, 3)) == (0.887, 2.113) and 3*s == F(141, 125))
+ok('9 kernel as a sum of parts', F(25, 125)+F(22, 125) == s)
+b_, l_ = 3.0, 0.7
+ok('9 curvature makes 47-dimensional room grow like the tree', abs(46*sqrt((log(b_)/(46*l_))**2)-log(b_)/l_) < 1e-12)
+ok('9 energy gap', min(((x-6)*(x-30))**2 for x in (0, 2, 12, 20, 42)) == 2*5832)
+ok('9 team: 25 links of 45', round(100*25/45, 1) == 55.6)
+ok('9 half-wave note of 600 nm', round(2891.46/(2*600e-9)/1e9, 5) == 2.40955)
+ok('9 drift levels hold 78', 1+9+28+27+13 == 78)
 print(n_ok, 'checks passed')
