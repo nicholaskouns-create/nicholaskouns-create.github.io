@@ -2,7 +2,7 @@
   "catalogue": {
     "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+%28%22Bonifatius%22+AND+%22Kilian%22%29&fl%5B%5D=identifier&rows=20&page=1&output=json&sort%5B%5D=identifier+asc": {
       "candidates": [],
-      "day": "2026-12-25",
+      "day": "2026-12-26",
       "page": 1,
       "query": "\"Bonifatius\" AND \"Kilian\"",
       "total": 0
@@ -33,14 +33,14 @@
         "00077217bsb",
         "11429440bsb"
       ],
-      "day": "2026-12-25",
+      "day": "2026-12-26",
       "page": 1,
       "query": "\"Georg Christoph Kilian\"",
       "total": 2
     },
     "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+%28%22Gollachgau%22+AND+W%C3%BCrzburg%29&fl%5B%5D=identifier&rows=20&page=1&output=json&sort%5B%5D=identifier+asc": {
       "candidates": [],
-      "day": "2026-12-25",
+      "day": "2026-12-26",
       "page": 1,
       "query": "\"Gollachgau\" AND Würzburg",
       "total": 0
@@ -51,7 +51,7 @@
         "eigentlicheabbil00heck",
         "impcaescarolivsa00kili"
       ],
-      "day": "2026-12-25",
+      "day": "2026-12-26",
       "page": 1,
       "query": "\"Heckenauer\" AND Augsburg",
       "total": 3
@@ -65,7 +65,7 @@
     },
     "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+%28%22Johann+Kilian%22+AND+Wappen%29&fl%5B%5D=identifier&rows=20&page=1&output=json&sort%5B%5D=identifier+asc": {
       "candidates": [],
-      "day": "2026-12-25",
+      "day": "2026-12-26",
       "page": 1,
       "query": "\"Johann Kilian\" AND Wappen",
       "total": 0
@@ -109,14 +109,14 @@
     },
     "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+%28%22Passio+Kiliani%22%29&fl%5B%5D=identifier&rows=20&page=1&output=json&sort%5B%5D=identifier+asc": {
       "candidates": [],
-      "day": "2026-12-25",
+      "day": "2026-12-26",
       "page": 1,
       "query": "\"Passio Kiliani\"",
       "total": 0
     },
     "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+%28%22Passio+maior%22+AND+Kilian%29&fl%5B%5D=identifier&rows=20&page=1&output=json&sort%5B%5D=identifier+asc": {
       "candidates": [],
-      "day": "2026-12-25",
+      "day": "2026-12-26",
       "page": 1,
       "query": "\"Passio maior\" AND Kilian",
       "total": 0
@@ -145,7 +145,7 @@
         "pennsylvaniagerm43stra",
         "pennsylvaniagerm44stra"
       ],
-      "day": "2026-12-25",
+      "day": "2026-12-26",
       "page": 1,
       "query": "\"Pennsylvania German Pioneers\"",
       "total": 8
@@ -567,8 +567,8 @@
     "cycle": 0,
     "parent_tick": 2,
     "phase_tick": 2,
-    "utc": "2026-12-25T22:01:25.324432+00:00"
+    "utc": "2026-12-26T02:11:23.555652+00:00"
   },
-  "revision": "7799ebdd0e829372f6f179d3449308680a60c976",
+  "revision": "e0ad72376c7d8358ae4f90ce44bc2ea69003d8dc",
   "schema": "kiliani.scan.v1"
 }
