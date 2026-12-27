@@ -363,12 +363,14 @@
           324,
           332,
           392,
-          396
+          396,
+          614
         ],
         "register": {
           "OR017": "Herzog August Bibliothek A 11019",
           "OR018": "Herzog August Bibliothek A 26392 / I 5763.1",
-          "OR024": "Austrian State Archives, Reichsadelsakten 221.19; 221.20"
+          "OR024": "Austrian State Archives, Reichsadelsakten 221.19; 221.20",
+          "OR045": "Bierl, catalogue 169 (2016), no. 1027"
         }
       },
       "track": 6
@@ -567,8 +569,8 @@
     "cycle": 0,
     "parent_tick": 2,
     "phase_tick": 2,
-    "utc": "2026-12-27T20:00:41.335099+00:00"
+    "utc": "2026-12-27T23:38:25.922674+00:00"
   },
-  "revision": "1563a4c9fef14b3ba5b80ec27d8544aba8272cc1",
+  "revision": "0a0e3b1af6e42ea48eb6be42ce3e1545f1fca75a",
   "schema": "kiliani.scan.v1"
 }
