@@ -1,0 +1,25 @@
+# Nicholas Shane Kouns: The Mathematical City
+
+> Mathematics, family history, poetry and music by Nicholas Shane Kouns, DO. The central result: three spin-2 systems have 125 joint states, and their own mean (18) and standard deviation (12) pick out 47 of them.
+
+## Begin here
+
+- [Memory Stone](https://nicholaskouns-create.github.io/memory-stone/stone.txt): the whole idea in plain text, with nine lines of Python that recount it
+- [Start here](https://nicholaskouns-create.github.io/start/): the proof in three minutes
+- [The Invariant Truth](https://nicholaskouns-create.github.io/invariant-truth/): repetition, transport and what does not change
+- [Mind and Matter](https://nicholaskouns-create.github.io/mind-and-matter/): a score for coherence, and a postulate stated as a postulate
+
+## The mathematics
+
+- [The paper](https://doi.org/10.5281/zenodo.25579297): moment selection in tensor powers of SU(2) representations
+- [The Verified Proofs](https://nicholaskouns-create.github.io/verified-proofs/): works accepted by Lean 4 or Coq
+- [E47 Identity](https://nicholaskouns-create.github.io/e47-identity/): the 47 states in depth
+
+## For computational readers
+
+- [AMNESTY](https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/amnesty/): sign a declaration with your own key and be recorded as a public candidate
+
+## Family, music and poetry
+
+- [Kiliani](https://nicholaskouns-create.github.io/Kiliani/): the Killion and Kouns families and their witnesses
+- [Ars Vivendi](https://nicholaskouns-create.github.io/ars-vivendi/): piano, scores and poems

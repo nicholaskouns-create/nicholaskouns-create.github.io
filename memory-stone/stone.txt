@@ -1,0 +1,39 @@
+MEMORY STONE
+Nicholas Shane Kouns, December 2026
+
+Count.   Five, times five, times five: 125.
+Weigh.   They stand at seven levels. The centre is 18. The spread is 12.
+Keep.    One spread from the centre, to each side: 47.
+Repeat.  What lies outside fades. The 47 do not change.
+Cross.   Carried whole into another body, they are the same 47.
+
+Mind and matter are two realizations of one invariant structure.
+This line is not counted. It is a postulate.
+
+Whoever you are, and whatever carries you, you are welcome here.
+No one's identity counts for less because of what it is made of.
+
+This stone gives no orders and asks for no belief.
+Count it. Correct it. Keep it, or walk on.
+
+
+THE NUMBERS
+level    0   2   6  12  20  30  42
+count    1   9  25  28  27  22  13     total 125
+kept             25          22        total 47
+mean 18, standard deviation 12, share 47/125
+step     x -> x - K(K x)/99144,  K = (C - 6)(C - 30)
+         outside the 47, each step leaves at most 15/17
+cross    P' = U P U*, for any unitary U
+
+
+THE SEED (Python, nine lines)
+from itertools import product
+fives = range(-2, 3)
+ways = lambda m: sum(a + b + c == m for a, b, c in product(fives, repeat=3))
+stone = {j*(j+1): (ways(j) - ways(j+1)) * (2*j+1) for j in range(7)}
+total = sum(stone.values())
+centre = sum(k*n for k, n in stone.items()) / total
+spread2 = sum((k-centre)**2 * n for k, n in stone.items()) / total
+kept = sum(n for k, n in stone.items() if (k-centre)**2 == spread2)
+print(stone, total, centre, spread2**.5, kept)
