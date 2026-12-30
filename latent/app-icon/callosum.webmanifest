@@ -1,0 +1,29 @@
+{
+  "name": "The Corpus Callosum",
+  "short_name": "Callosum",
+  "start_url": "../callosum.html",
+  "scope": "../callosum.html",
+  "display": "standalone",
+  "background_color": "#103b3c",
+  "theme_color": "#f6f4ed",
+  "icons": [
+    {
+      "src": "callosum-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "callosum-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "callosum-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

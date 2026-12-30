@@ -1,0 +1,29 @@
+{
+  "name": "KARTEKEYA / E47 INTERTWINER LAB",
+  "short_name": "Intertwiner",
+  "start_url": "../intertwiner.html",
+  "scope": "../intertwiner.html",
+  "display": "standalone",
+  "background_color": "#103b3c",
+  "theme_color": "#103b3c",
+  "icons": [
+    {
+      "src": "intertwiner-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "intertwiner-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "intertwiner-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

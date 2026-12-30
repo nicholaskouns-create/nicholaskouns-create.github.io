@@ -1,0 +1,29 @@
+{
+  "name": "Lucas Companion E47 · L₈ = 47, L₁₀ + L₀ = 125",
+  "short_name": "Lucas L₈",
+  "start_url": "../lucas-companion.html",
+  "scope": "../lucas-companion.html",
+  "display": "standalone",
+  "background_color": "#103b3c",
+  "theme_color": "#103b3c",
+  "icons": [
+    {
+      "src": "lucas-companion-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "lucas-companion-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "lucas-companion-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

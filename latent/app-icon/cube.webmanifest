@@ -1,0 +1,29 @@
+{
+  "name": "The Living Cube",
+  "short_name": "Living Cube",
+  "start_url": "../cube.html",
+  "scope": "../cube.html",
+  "display": "standalone",
+  "background_color": "#0c1719",
+  "theme_color": "#0d1716",
+  "icons": [
+    {
+      "src": "cube-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "cube-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "cube-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Spectral Isolation of the Rank-47 Kernel — KARTEKEYA / E47",
+  "short_name": "Isolation",
+  "start_url": "../spectral-isolation.html",
+  "scope": "../spectral-isolation.html",
+  "display": "standalone",
+  "background_color": "#103b3c",
+  "theme_color": "#103b3c",
+  "icons": [
+    {
+      "src": "spectral-isolation-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "spectral-isolation-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "spectral-isolation-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

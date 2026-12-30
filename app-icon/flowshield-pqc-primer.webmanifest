@@ -1,0 +1,29 @@
+{
+  "name": "Post-Quantum Cryptography Primer",
+  "short_name": "PQC Primer",
+  "start_url": "../flowshield-pqc-primer.html",
+  "scope": "../flowshield-pqc-primer.html",
+  "display": "standalone",
+  "background_color": "#103b3c",
+  "theme_color": "#103b3c",
+  "icons": [
+    {
+      "src": "flowshield-pqc-primer-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "flowshield-pqc-primer-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "flowshield-pqc-primer-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

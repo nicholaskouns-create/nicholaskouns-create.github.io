@@ -1,0 +1,29 @@
+{
+  "name": "E47 • Graph Benchmark Evidence",
+  "short_name": "Graph Evidence",
+  "start_url": "../e47-graph-evidence.html",
+  "scope": "../e47-graph-evidence.html",
+  "display": "standalone",
+  "background_color": "#103b3c",
+  "theme_color": "#103b3c",
+  "icons": [
+    {
+      "src": "e47-graph-evidence-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "e47-graph-evidence-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "e47-graph-evidence-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

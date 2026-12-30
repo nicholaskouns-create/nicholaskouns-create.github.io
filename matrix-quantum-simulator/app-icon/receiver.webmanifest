@@ -1,0 +1,29 @@
+{
+  "name": "Matrix Receipt · City Handoff",
+  "short_name": "Matrix Receipt",
+  "start_url": "../receiver.html",
+  "scope": "../receiver.html",
+  "display": "standalone",
+  "background_color": "#0c1719",
+  "theme_color": "#0c1719",
+  "icons": [
+    {
+      "src": "receiver-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "receiver-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "receiver-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

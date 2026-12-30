@@ -1,0 +1,29 @@
+{
+  "name": "KARTEKEYA · E47 QSVT SPECTRAL FILTER",
+  "short_name": "QSVT Lab",
+  "start_url": "../qsvt-lab.html",
+  "scope": "../qsvt-lab.html",
+  "display": "standalone",
+  "background_color": "#103b3c",
+  "theme_color": "#103b3c",
+  "icons": [
+    {
+      "src": "qsvt-lab-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "qsvt-lab-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "qsvt-lab-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
