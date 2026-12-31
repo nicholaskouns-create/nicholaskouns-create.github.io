@@ -253,7 +253,7 @@
       "role": "Standalone HTML",
       "kind": "archive",
       "primary": "https://drive.google.com/file/d/1NVOxBMM545ltfuK6NSzDMq7Je4q48Riv/view?usp=drivesdk",
-      "runtime": "interfaces/kouns-core/index.html",
+      "runtime": "https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/kouns-core/",
       "summary": "Self-contained app.html preserved as a directly hostable GitHub Pages interface."
     },
     {

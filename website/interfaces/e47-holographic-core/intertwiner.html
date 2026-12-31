@@ -88,8 +88,8 @@ $("operation").textContent="SELECTED: "+mode5+"₅ ⊗ I₅ (spin 2) ⊕ "+mode2
 $("witness").textContent="Basis: (ℂ⁵ ⊗ V₂) ⊕ (ℂ² ⊗ V₅)\\nJz = (I₅ ⊗ Jz,2) ⊕ (I₂ ⊗ Jz,5)\\nJ+ = (I₅ ⊗ J+,2) ⊕ (I₂ ⊗ J+,5)\\nU = ("+mode5+"₅ ⊗ I₅) ⊕ ("+mode2+"₂ ⊗ I₁₁)\\n\\nFrobenius residuals:\\n[U,Jz] = "+c1+"\\n[U,J+] = "+c2+"\\nU†U−I = "+u;
 drawBlock("m2view",ops5[mode5],5,"#55f0b7");drawBlock("m5view",ops2[mode2],11,"#9665e9");
 for(const id of ["m2id","m2x","m2z","m2xz","m5id","m5x","m5y","m5z","m5h"])$(id).classList.remove("active");$("m2"+mode5.toLowerCase()).classList.add("active");$("m5"+mode2.toLowerCase()).classList.add("active");}
-for(const key of Object.keys(ops5))$("m2"+key.toLowerCase()).onclick=()=>{mode5=key;update();};
-for(const key of Object.keys(ops2))$("m5"+key.toLowerCase()).onclick=()=>{mode2=key;update();};
+for(const key of Object.keys(ops5))$("m2"+(key==="I"?"id":key.toLowerCase())).onclick=()=>{mode5=key;update();};
+for(const key of Object.keys(ops2))$("m5"+(key==="I"?"id":key.toLowerCase())).onclick=()=>{mode2=key;update();};
 function updateBound(){const n=+$("n").value;$("nvalue").textContent=n;$("bound").textContent=Math.pow(15/17,n).toExponential(8);}
 $("n").oninput=updateBound;window.addEventListener("resize",update);updateBound();update();
 </script><!-- KKP-GRID-DOOR-1 · doorway to Grid, the live U.S. power-grid monitor (Identity/tools/grid/install_door.py) -->
