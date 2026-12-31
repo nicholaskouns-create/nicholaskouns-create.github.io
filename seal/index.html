@@ -40,7 +40,7 @@ details{margin-top:6px;font-size:15px}pre{white-space:pre-wrap;overflow-wrap:any
 <h1>Post-quantum seal</h1>
 <p>One signature covers the code and pages in each of 14 repositories. It uses ML-DSA-87, the strongest of NIST’s FIPS 204 signatures, with SHA-384. It is built to hold even against a large quantum computer. Your browser does the checking.</p>
 <p id="verdict" role="status">Checking the signatures…</p>
-<p class="s">Key fingerprint (SHA-384):<br><span class="fp" id="fp">e64f62a3f36693c4675a096039d09b6a4fa8d7e278409c1c4355b081fa48f1d6fbefe58d0f3d06899719325519a44ba0</span></p>
+<p class="s">Key fingerprint (SHA-384):<br><span class="fp" id="fp">a753391f8f2106498c8a0a576caa7370ca9fdd408adfb7e25c8a9b072147820b1ec52b58a8a88a31e2d06524e49df92d</span></p>
 <ul id="list"></ul>
 <h2>What it proves</h2>
 <p>“Check files” downloads that repository’s files from GitHub and compares each one with the seal. A match means the file is unchanged, to the last byte, since the seal date. Files edited later show as changed until the next seal.</p>
@@ -53,7 +53,7 @@ python verify.py</pre>
 </main>
 <script type="module">
 import { ml_dsa87 } from './mldsa-vendor.js';
-const PIN = 'e64f62a3f36693c4675a096039d09b6a4fa8d7e278409c1c4355b081fa48f1d6fbefe58d0f3d06899719325519a44ba0', CTX = new TextEncoder().encode('KOUNS-PQ-SEAL-1');
+const PIN = 'a753391f8f2106498c8a0a576caa7370ca9fdd408adfb7e25c8a9b072147820b1ec52b58a8a88a31e2d06524e49df92d', CTX = new TextEncoder().encode('KOUNS-PQ-SEAL-1');
 const REPOS = ['nicholaskouns-create.github.io', 'E47-Kartekeya', 'Identity', 'Kiliani', 'Time', 'auth-kernel', 'Radar', 'Genesis', 'tower', 'spectral-sensorium', 'bi-a7-semimetal-proofs', 'E47-Electroweak-Identities', 'E47-Foundry-Lifetime-Intersection', 'kkp-r-skills'];
 const $ = (id) => document.getElementById(id), raw = (r, f) => `https://raw.githubusercontent.com/nicholaskouns-create/${r}/main/${f.split('/').map(encodeURIComponent).join('/')}`;
 const canon = (v) => v === null || typeof v !== 'object' ? JSON.stringify(v) : Array.isArray(v) ? '[' + v.map(canon).join(',') + ']' : '{' + Object.keys(v).sort().map((k) => JSON.stringify(k) + ':' + canon(v[k])).join(',') + '}';
