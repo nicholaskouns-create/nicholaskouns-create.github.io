@@ -7,7 +7,7 @@ Run inside the clone, or: python verify.py PATH
 import base64, hashlib, json, pathlib, subprocess, sys
 from cryptography.hazmat.primitives.asymmetric.mldsa import MLDSA87PublicKey
 
-PIN = "61edcd7dfd998d1071874ce397302685963cf3ba1d1df1353a090212f4437f34a3d91f9d4d7f0e803f60cbd01a6d734a"
+PIN = "5accf344e356b08f084667757990c23cd10b85449a3318d72b63f12d2e8b13d4fcf49f320b870fb787b17df28ba1a619"
 root = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else ".").resolve()
 seal = json.loads((root / ".well-known/pq-seal.json").read_text(encoding="utf-8"))
 key = base64.b64decode(seal.pop("publicKey")); sig = base64.b64decode(seal.pop("signature")); seal.pop("keyFingerprint")
