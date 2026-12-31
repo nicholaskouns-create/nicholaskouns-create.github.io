@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Post-quantum seal · Nicholas Kouns</title>
+<meta name="description" content="Check that the code and pages in Nicholas Kouns's 14 repositories are exactly what was sealed, with an ML-DSA-87 signature verified in your own browser.">
+<link rel="canonical" href="https://nicholaskouns-create.github.io/seal/">
+<link rel="icon" type="image/svg+xml" href="../assets/share/favicon.svg">
+<meta property="og:title" content="Post-quantum seal · Nicholas Kouns">
+<meta property="og:description" content="One ML-DSA-87 signature over each of 14 repositories. Verify it in your own browser.">
+<meta property="og:url" content="https://nicholaskouns-create.github.io/seal/">
+<meta property="og:type" content="website">
+<style>
+:root{--ink:#152727;--teal:#07605c;--paper:#f6f4ed;--card:#fffdf7;--line:#c3ccc0;--bad:#8c2f1b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 system-ui,-apple-system,sans-serif}
+main{max-width:760px;margin:auto;padding:22px 18px 60px}
+.top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--ink);padding-bottom:12px;font:italic 20px/1.3 Georgia,serif}
+.top a{font:13px/2 ui-monospace,Menlo,monospace;color:var(--teal)}
+h1{font:400 clamp(34px,8vw,52px)/1.08 Georgia,serif;margin:34px 0 12px}
+h2{font:400 26px/1.2 Georgia,serif;margin:38px 0 10px}
+a{color:var(--teal)}
+#verdict{font:400 23px/1.35 Georgia,serif;margin:22px 0 6px}
+.fp{font:13px/1.5 ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
+ul{list-style:none;margin:16px 0;padding:0;border-top:1px solid var(--line)}
+li{border-bottom:1px solid var(--line);padding:13px 0}
+.row{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.name{font-weight:600;overflow-wrap:anywhere}
+.s{font-size:15px}
+.bad{color:var(--bad);font-weight:600}
+button{font:inherit;font-size:15px;min-height:44px;padding:8px 16px;border:1px solid var(--teal);border-radius:7px;background:var(--card);color:var(--teal);cursor:pointer}
+button:hover{background:var(--teal);color:#fff}button:disabled{opacity:.55;cursor:default}
+:focus-visible{outline:3px solid #c98b2b;outline-offset:2px}
+details{margin-top:6px;font-size:15px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.5 ui-monospace,Menlo,monospace;margin:8px 0}
+</style>
+</head>
+<body><main>
+<div class="top"><span>Nicholas Kouns</span><a href="https://nicholaskouns-create.github.io/">Atlas ↗</a></div>
+<h1>Post-quantum seal</h1>
+<p>One signature covers the code and pages in each of 14 repositories. It uses ML-DSA-87, the strongest of NIST’s FIPS 204 signatures, with SHA-384. It is built to hold even against a large quantum computer. Your browser does the checking.</p>
+<p id="verdict" role="status">Checking the signatures…</p>
+<p class="s">Key fingerprint (SHA-384):<br><span class="fp" id="fp">3d58e6974ca16ed6d763eb9a592d9b606af3d1673d0f00381f3a512b0efbd279ae70be980b5db066c53817d6a297aa5e</span></p>
+<ul id="list"></ul>
+<h2>What it proves</h2>
+<p>“Check files” downloads that repository’s files from GitHub and compares each one with the seal. A match means the file is unchanged, to the last byte, since the seal date. Files edited later show as changed until the next seal.</p>
+<p>The signing key was made for this one seal and never saved, so nobody, including its author, can sign another file with it. A new seal has a new fingerprint. The key does not by itself prove who signed: compare the fingerprint with one you got from Nicholas Kouns directly.</p>
+<p>Live data that automated jobs rewrite, along with images and datasets, is outside the seal.</p>
+<h2>Check it without this page</h2>
+<p>Clone any repository and run <a href="verify.py">verify.py</a> inside it. It uses OpenSSL’s ML-DSA through Python’s <code>cryptography</code> package, separate from the code that signed.</p>
+<pre>pip install cryptography
+python verify.py</pre>
+</main>
+<script type="module">
+import { ml_dsa87 } from './mldsa-vendor.js';
+const PIN = '3d58e6974ca16ed6d763eb9a592d9b606af3d1673d0f00381f3a512b0efbd279ae70be980b5db066c53817d6a297aa5e', CTX = new TextEncoder().encode('KOUNS-PQ-SEAL-1');
+const REPOS = ['nicholaskouns-create.github.io', 'E47-Kartekeya', 'Identity', 'Kiliani', 'Time', 'auth-kernel', 'Radar', 'Genesis', 'tower', 'spectral-sensorium', 'bi-a7-semimetal-proofs', 'E47-Electroweak-Identities', 'E47-Foundry-Lifetime-Intersection', 'kkp-r-skills'];
+const $ = (id) => document.getElementById(id), raw = (r, f) => `https://raw.githubusercontent.com/nicholaskouns-create/${r}/main/${f.split('/').map(encodeURIComponent).join('/')}`;
+const canon = (v) => v === null || typeof v !== 'object' ? JSON.stringify(v) : Array.isArray(v) ? '[' + v.map(canon).join(',') + ']' : '{' + Object.keys(v).sort().map((k) => JSON.stringify(k) + ':' + canon(v[k])).join(',') + '}';
+const un = (s) => Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
+const sha = async (b) => Array.from(new Uint8Array(await crypto.subtle.digest('SHA-384', b)), (x) => x.toString(16).padStart(2, '0')).join('');
+const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x !== undefined) e.textContent = x; return e; };
+async function check(r) {
+  const res = await fetch(raw(r, '.well-known/pq-seal.json'), { cache: 'no-store' });
+  if (!res.ok) throw Error('the seal could not be read (HTTP ' + res.status + ')');
+  const { publicKey, keyFingerprint, signature, ...body } = await res.json(), pk = un(publicKey);
+  if (body.schema !== 'KOUNS-PQ-SEAL-1' || body.algorithm !== 'ML-DSA-87' || body.repository !== 'nicholaskouns-create/' + r) throw Error('the seal is for something else');
+  if (await sha(pk) !== PIN || keyFingerprint !== PIN) throw Error('signed by a different key');
+  if (!ml_dsa87.verify(un(signature), new TextEncoder().encode(canon(body)), pk, { context: CTX })) throw Error('the signature does not match');
+  return body;
+}
+async function files(r, body, say) {
+  const all = Object.entries(body.files), changed = [], unread = []; let i = 0, done = 0;
+  await Promise.all(Array.from({ length: 8 }, async () => {
+    while (i < all.length) {
+      const [f, want] = all[i++];
+      try { const q = await fetch(raw(r, f), { cache: 'no-store' }); if (q.status === 404) changed.push(f + ' (removed)'); else if (!q.ok) unread.push(f); else if (await sha(await q.arrayBuffer()) !== want) changed.push(f); } catch { unread.push(f); }
+      if (++done % 20 === 0) say(`Checked ${done} of ${all.length} files…`);
+    }
+  }));
+  return { n: all.length, changed: changed.sort(), unread: unread.sort() };
+}
+let good = 0;
+await Promise.all(REPOS.map(async (r) => {
+  const li = el('li'), row = el('div', 'row'), left = el('div'), s = el('div', 's', 'Checking…');
+  left.append(el('div', 'name', r), s); row.append(left); li.append(row); $('list').append(li);
+  try {
+    const b = await check(r); good++;
+    s.textContent = `Signature valid · ${b.fileCount.toLocaleString()} files · sealed ${b.sealedAt.slice(0, 10)}`;
+    const btn = el('button', '', 'Check files'); btn.type = 'button'; btn.setAttribute('aria-label', 'Check files in ' + r); row.append(btn);
+    btn.onclick = async () => {
+      btn.disabled = true; li.querySelector('details')?.remove(); s.className = 's';
+      const o = await files(r, b, (t) => { s.textContent = t; });
+      s.textContent = `${(o.n - o.changed.length - o.unread.length).toLocaleString()} of ${o.n.toLocaleString()} files match the seal` + (o.changed.length ? ` · ${o.changed.length} changed since` : '') + (o.unread.length ? ` · ${o.unread.length} could not be read` : '');
+      if (o.changed.length || o.unread.length) { const d = el('details'); d.append(el('summary', '', 'Show them'), el('pre', '', [...o.changed, ...o.unread.map((f) => f + ' (not read)')].join('\n'))); li.append(d); }
+      btn.disabled = false;
+    };
+  } catch (e) { s.textContent = 'Not verified: ' + e.message; s.className = 's bad'; }
+}));
+$('verdict').textContent = good === REPOS.length ? `All ${good} signatures are valid.` : `${good} of ${REPOS.length} signatures verified. See the list below.`;
+if (good !== REPOS.length) $('verdict').className = 'bad';
+</script>
+</body>
+</html>
