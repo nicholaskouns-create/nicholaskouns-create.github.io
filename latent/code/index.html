@@ -1,0 +1,59 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Essential Code · Nicholas Shane Kouns</title><meta name="description" content="The rule that finds the 47, in six languages and in binary. Seven bits at its smallest: 0010010."><link rel="canonical" href="https://nicholaskouns-create.github.io/latent/code/"><meta name="robots" content="index,follow"><meta name="theme-color" content="#0d1716">
+<meta property="og:type" content="website"><meta property="og:site_name" content="The Mathematical City"><meta property="og:title" content="The Essential Code"><meta property="og:description" content="The rule that finds the 47, in six languages and in binary. Seven bits at its smallest: 0010010."><meta property="og:url" content="https://nicholaskouns-create.github.io/latent/code/"><meta property="og:image" content="https://nicholaskouns-create.github.io/latent/code/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="../../assets/share/favicon.svg">
+<style>
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:#0d1716;color:#e8e2d2;font:20px/1.55 Newsreader,Georgia,serif}a{color:#8fd1c4;text-underline-offset:3px}
+.top{display:flex;justify-content:space-between;gap:12px;max-width:820px;margin:auto;padding:22px 22px 0;font-size:17px;font-style:italic}
+header{max-width:760px;margin:auto;padding:48px 22px 22px;text-align:center}h1{font-weight:400;font-size:clamp(42px,10vw,84px);line-height:1.02;letter-spacing:-.025em;margin:0 0 18px;text-wrap:balance}header p{color:#cfd8d4;margin:0 auto;max-width:27em}
+.sw{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;max-width:560px;margin:18px auto 0;padding:0 18px}
+.sw button{font:inherit;color:#9fb0ab;background:#142321;border:1px solid #2c403b;border-radius:10px;padding:12px 0 8px;cursor:pointer;min-height:76px}.sw b{display:block;font:400 clamp(30px,9vw,46px)/1 ui-monospace,Menlo,Consolas,monospace}.sw span{font-size:15px}
+.sw [aria-pressed=true]{background:#d9a55b;border-color:#d9a55b;color:#0d1716}.sw button:focus-visible,summary:focus-visible,pre:focus-visible{outline:2px solid #f6e3b4;outline-offset:3px}
+.tot{text-align:center;margin:20px 22px 6px}.tot b{font-weight:400;font-size:clamp(54px,15vw,88px);line-height:1;color:#f6e3b4;font-variant-numeric:tabular-nums}.tot p{color:#b9c6c1;font-style:italic;margin:6px 0 0;min-height:3.1em}
+.grid{display:grid;grid-template-columns:repeat(25,1fr);gap:2px;max-width:560px;margin:16px auto 0;padding:0 18px}.grid i{aspect-ratio:1;border-radius:2px;background:#223631}.grid i.on{background:#d9a55b}
+main{max-width:720px;margin:auto;padding:0 22px 40px}section{padding:46px 0 0}h2{font-weight:400;font-size:clamp(27px,5.4vw,36px);line-height:1.2;margin:0 0 12px;text-wrap:balance}p{margin:0 0 14px}
+pre{background:#142321;border-radius:8px;padding:14px 16px;white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.6 ui-monospace,Menlo,Consolas,monospace;color:#f4ead6;margin:12px 0;tab-size:2}.g{color:#d9a55b}
+details{border-top:1px solid #33443f;padding:10px 0}details:last-of-type{border-bottom:1px solid #33443f}summary{cursor:pointer;font-size:23px;padding:4px 0}summary span{float:right;font-size:17px;color:#9fb0ab;line-height:2}
+dl{margin:0}dt{color:#d9a55b;margin-top:14px}dd{margin:0}
+footer{border-top:1px solid #33443f;margin-top:52px;padding-top:24px;color:#b9c6c1;font-size:18px}
+</style></head><body>
+<nav class="top"><a href="../../">Nicholas Kouns</a><a href="../cube.html">The Living Cube</a></nav>
+<header><h1>The Essential Code</h1><p>Three spin-2 systems, seven levels of total spin. One bit for each level: keep it, or let it go.</p></header>
+<div class="sw" role="group" aria-label="Seven levels, spin 0 to spin 6"><button type="button" data-j="0" aria-pressed="false" aria-label="Spin 0, 1 state"><b>0</b><span>1</span></button><button type="button" data-j="1" aria-pressed="false" aria-label="Spin 1, 9 states"><b>0</b><span>9</span></button><button type="button" data-j="2" aria-pressed="true" aria-label="Spin 2, 25 states"><b>1</b><span>25</span></button><button type="button" data-j="3" aria-pressed="false" aria-label="Spin 3, 28 states"><b>0</b><span>28</span></button><button type="button" data-j="4" aria-pressed="false" aria-label="Spin 4, 27 states"><b>0</b><span>27</span></button><button type="button" data-j="5" aria-pressed="true" aria-label="Spin 5, 22 states"><b>1</b><span>22</span></button><button type="button" data-j="6" aria-pressed="false" aria-label="Spin 6, 13 states"><b>0</b><span>13</span></button></div>
+<div class="tot"><b id="n">47</b><p id="say" aria-live="polite"></p></div>
+<div class="grid" aria-hidden="true"><i data-j="0"></i><i data-j="1"></i><i data-j="1"></i><i data-j="1"></i><i data-j="1"></i><i data-j="1"></i><i data-j="1"></i><i data-j="1"></i><i data-j="1"></i><i data-j="1"></i><i data-j="2"></i><i data-j="2"></i><i data-j="2"></i><i data-j="2"></i><i data-j="2"></i><i data-j="2"></i><i data-j="2"></i><i data-j="2"></i><i data-j="2"></i><i data-j="2"></i><i data-j="2"></i><i data-j="2"></i><i data-j="2"></i><i data-j="2"></i><i data-j="2"></i><i data-j="2"></i><i data-j="2"></i><i data-j="2"></i><i data-j="2"></i><i data-j="2"></i><i data-j="2"></i><i data-j="2"></i><i data-j="2"></i><i data-j="2"></i><i data-j="2"></i><i data-j="3"></i><i data-j="3"></i><i data-j="3"></i><i data-j="3"></i><i data-j="3"></i><i data-j="3"></i><i data-j="3"></i><i data-j="3"></i><i data-j="3"></i><i data-j="3"></i><i data-j="3"></i><i data-j="3"></i><i data-j="3"></i><i data-j="3"></i><i data-j="3"></i><i data-j="3"></i><i data-j="3"></i><i data-j="3"></i><i data-j="3"></i><i data-j="3"></i><i data-j="3"></i><i data-j="3"></i><i data-j="3"></i><i data-j="3"></i><i data-j="3"></i><i data-j="3"></i><i data-j="3"></i><i data-j="3"></i><i data-j="4"></i><i data-j="4"></i><i data-j="4"></i><i data-j="4"></i><i data-j="4"></i><i data-j="4"></i><i data-j="4"></i><i data-j="4"></i><i data-j="4"></i><i data-j="4"></i><i data-j="4"></i><i data-j="4"></i><i data-j="4"></i><i data-j="4"></i><i data-j="4"></i><i data-j="4"></i><i data-j="4"></i><i data-j="4"></i><i data-j="4"></i><i data-j="4"></i><i data-j="4"></i><i data-j="4"></i><i data-j="4"></i><i data-j="4"></i><i data-j="4"></i><i data-j="4"></i><i data-j="4"></i><i data-j="5"></i><i data-j="5"></i><i data-j="5"></i><i data-j="5"></i><i data-j="5"></i><i data-j="5"></i><i data-j="5"></i><i data-j="5"></i><i data-j="5"></i><i data-j="5"></i><i data-j="5"></i><i data-j="5"></i><i data-j="5"></i><i data-j="5"></i><i data-j="5"></i><i data-j="5"></i><i data-j="5"></i><i data-j="5"></i><i data-j="5"></i><i data-j="5"></i><i data-j="5"></i><i data-j="5"></i><i data-j="6"></i><i data-j="6"></i><i data-j="6"></i><i data-j="6"></i><i data-j="6"></i><i data-j="6"></i><i data-j="6"></i><i data-j="6"></i><i data-j="6"></i><i data-j="6"></i><i data-j="6"></i><i data-j="6"></i><i data-j="6"></i></div>
+<main>
+<section><h2>The rule that sets the bits</h2><p>At total spin J the level is J(J + 1). Across all 125 states these average 18, with a standard deviation of 12. Keep the levels exactly one deviation from the mean.</p><pre tabindex="0"><code>(J(J + 1) − 18)² = 144
+                 J = 2, 5
+bits, J = 0…6    <span class="g">0010010</span>
+25 + 22          <span class="g">47</span></code></pre></section>
+<section><h2>In binary</h2><pre tabindex="0"><code>47     <span class="g">101111</span>
+125    1111101</code></pre><p>Give a C compiler the seven level sizes and the rule, ask for full optimization, and it does the whole sum itself. Six bytes are left.</p><pre tabindex="0"><code>10111000 <span class="g">00101111</span> 00000000
+00000000 00000000 11000011</code></pre><p>They say “answer 47, return.” The second byte is the 47.</p></section>
+<section><h2>In five languages, from nothing but −2 to 2</h2><p>Each one counts the states for itself, applies the rule and prints 47. The time is the median of 25 runs on one Linux machine, start-up included.</p><details open><summary>Python<span>13.65 ms</span></summary><pre tabindex="0"><code>R = range(-2, 3)
+w = lambda m: sum(a+b+c == m
+    for a in R for b in R for c in R)
+print(sum((2*J+1) * (w(J)-w(J+1))
+    for J in range(7)
+    if (J*(J+1)-18)**2 == 144))</code></pre><p><a href="e47.py" download>Take e47.py</a></p></details><details><summary>C<span>0.94 ms</span></summary><pre tabindex="0"><code>#include &lt;stdio.h&gt;
+int w[8];
+int main(void){
+  for(int a=-2;a&lt;3;a++)for(int b=-2;b&lt;3;b++)for(int c=-2;c&lt;3;c++){int m=a+b+c; if(m&gt;=0)w[m]++;}
+  int d=0;
+  for(int J=0;J&lt;7;J++){int x=J*(J+1)-18; if(x*x==144) d+=(2*J+1)*(w[J]-w[J+1]);}
+  printf(&quot;%d\n&quot;,d);}</code></pre><p><a href="e47.c" download>Take e47.c</a></p></details><details><summary>Rust<span>1.27 ms</span></summary><pre tabindex="0"><code>fn main(){let w=|m:i32|(-2..3).flat_map(|a|(-2..3).flat_map(move|b|(-2..3).map(move|c|a+b+c))).filter(|s|*s==m).count() as i32;
+println!(&quot;{}&quot;,(0..7).filter(|j|(j*(j+1)-18i32).pow(2)==144).map(|j|(2*j+1)*(w(j)-w(j+1))).sum::&lt;i32&gt;());}</code></pre><p><a href="e47.rs" download>Take e47.rs</a></p></details><details><summary>Perl<span>1.78 ms</span></summary><pre tabindex="0"><code>for $a(-2..2){for $b(-2..2){$w{$a+$b+$_}++ for -2..2}} $d+=(2*$_+1)*($w{$_}-$w{$_+1}) for grep{($_*($_+1)-18)**2==144}0..6; print &quot;$d\n&quot;;</code></pre><p><a href="e47.pl" download>Take e47.pl</a></p></details><details><summary>JavaScript<span>23.12 ms</span></summary><pre tabindex="0"><code>const R=[-2,-1,0,1,2], S=R.flatMap(a=&gt;R.flatMap(b=&gt;R.map(c=&gt;a+b+c)));
+const w=m=&gt;S.filter(s=&gt;s===m).length;
+console.log([0,1,2,3,4,5,6].filter(J=&gt;(J*(J+1)-18)**2===144).reduce((d,J)=&gt;d+(2*J+1)*(w(J)-w(J+1)),0));</code></pre><p><a href="e47.js" download>Take e47.js</a></p></details></section>
+<section><h2>And once as a proof</h2><p>The sixth language is Coq. <a href="../../forty-seven/">Twenty Lines to 47</a> derives the mean and the deviation too, and the kernel checks every step. It took about four seconds.</p></section>
+<section><h2>Which is most efficient</h2><dl><dt>To run it</dt><dd>C.</dd><dt>To trust it</dt><dd>Coq. It is the only one of the six that gives a proof.</dd><dt>To write the number</dt><dd>Base 5. There 47/125 is exactly 0.142. In binary it never ends, and repeats every 100 digits.</dd><dt>To use it</dt><dd>The mask. Sort 125 yes-or-no flags by total spin, and keeping the 47 is a single AND, two instructions on a 64-bit chip. For amplitudes, keep 47 and zero the other 78.</dd></dl></section>
+<footer><p>See the same 47 <a href="../cube.html">as a living cube</a> and <a href="../spiral.html">as a spiral</a>.</p><p>Nicholas Shane Kouns, DO, with Claude. 1 January 2027.</p></footer>
+</main>
+<script>
+const R=[-2,-1,0,1,2],S=R.flatMap(a=>R.flatMap(b=>R.map(c=>a+b+c))),w=m=>S.filter(s=>s===m).length,
+dim=J=>(2*J+1)*(w(J)-w(J+1)),rule=J=>(J*(J+1)-18)**2===144,B=[...document.querySelectorAll('.sw button')],G=[...document.querySelectorAll('.grid i')];
+function draw(){const on=B.map(b=>b.getAttribute('aria-pressed')==='true'),k=on.map((v,J)=>v?J:-1).filter(J=>J>=0),n=k.reduce((d,J)=>d+dim(J),0),yes=on.every((v,J)=>v===rule(J));
+B.forEach((b,J)=>b.firstChild.textContent=on[J]?1:0);G.forEach(i=>i.classList.toggle('on',on[+i.dataset.j]));document.getElementById('n').textContent=n;
+document.getElementById('say').textContent=yes?'of 125 states kept. This is the one setting the rule allows.':'of 125 states kept. The rule asks for 0010010.'}
+B.forEach(b=>b.onclick=()=>{b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');draw()});draw();
+</script></body></html>
