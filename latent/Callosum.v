@@ -68,6 +68,33 @@ Proof.
     rewrite lap0, lap1, lap2, lap3, lap4, lap5, lap6, lap7, lap8, lap9. exact last_lap. }
   rewrite H. repeat split; lazy; reflexivity.
 Qed.
+(* Fiber 5, relational time. Exact part: the spectrum of Γ, and one unchanging state on a ring of 48 clock readings. *)
+Definition lam (J : Z) : Z := 99144 - K (cas J) ^ 2.
+Theorem invertible : forall J, In J spins -> lam J <> 0.
+Proof. intros J H; simpl in H. repeat (destruct H as [<-|H]; [lazy; discriminate|]). contradiction. Qed.
+Theorem extremes : 17 * lam 3 = 15 * 99144 /\ 153 * lam 0 = 103 * 99144.
+Proof. split; lazy; reflexivity. Qed.
+Theorem sector_floor : forall J, In J spins -> 103 * 99144 <= 153 * Z.abs (lam J).
+Proof. intros J H; simpl in H. repeat (destruct H as [<-|H]; [lazy; intros; discriminate|]). contradiction. Qed.
+(* The phase of energy E at reading t, in forty-eighths of a turn. Energies are Casimir / 6. *)
+Definition phase (E t : Z) : Z := (- (E * t)) mod 48.
+Theorem timeless : forall E t, (phase E t - E) mod 48 = phase E (t + 1).
+Proof. intros E t. unfold phase. rewrite Zminus_mod_idemp_l. f_equal. ring. Qed.
+Theorem ring_closes : forall E t, phase E (t + 48) = phase E t.
+Proof. intros E t. unfold phase. replace (- (E * (t + 48))) with (- (E * t) + (- E) * 48) by ring. apply Z_mod_plus_full. Qed.
+Definition hand (t : Z) : Z := (phase (cas 2 / 6) t - phase (cas 5 / 6) t) mod 48.
+Theorem hand_law : forall t, hand t = (4 * t) mod 48.
+Proof. intro t. unfold hand, phase. rewrite <- Zminus_mod. f_equal. change (cas 2 / 6) with 1. change (cas 5 / 6) with 5. ring. Qed.
+Definition degrees (t : Z) : Z := hand t * 360 / 48.
+Theorem twelve_hours : map degrees [0; 1; 2; 3; 4; 5; 6; 7; 8; 9; 10; 11; 12] = [0; 30; 60; 90; 120; 150; 180; 210; 240; 270; 300; 330; 0].
+Proof. lazy; reflexivity. Qed.
+Definition top (n : Z) : Z := match n with Zneg p => 17 ^ Zpos p | _ => 15 ^ n end.
+Definition bottom (n : Z) : Z := match n with Zneg p => 15 ^ Zpos p | _ => 17 ^ n end.
+(* A measured distance a / b sits within one part in 10^9 of (15/17)^n. *)
+Definition reads (x : Z * (Z * Z)) : bool :=
+  let (n, v) := x in let (a, b) := v in
+  ((0 <? b) && (top n * b * 999999999 <=? a * bottom n * 1000000000)
+   && (a * bottom n * 1000000000 <=? top n * b * 1000000001))%bool.
 Require Import Reals Lra Machin.
 Open Scope R_scope.
 Lemma floor_real : forall a b, (0 < b)%Z -> IZR (a / b) <= IZR a / IZR b < IZR (a / b) + 1.
@@ -204,4 +231,134 @@ Theorem retention : 990199782 / 1000000000 < 1 - leak 1 20 (PI / 16) < 990199783
 Proof.
   pose proof (leak_enclose 1 20 (9800217/1000000000) (9800218/1000000000)) as H.
   unfold y0, y1 in H. lra.
+Qed.
+(* Fiber 5, real part: the step count read back from the distance alone. *)
+Definition rho : R := 15 / 17.
+Definition tau (d : R) : R := ln d / ln rho.
+Definition elapsed (a b : R) : R := ln (b / a) / ln rho.
+Lemma rho_pos : 0 < rho.
+Proof. unfold rho. lra. Qed.
+Lemma ln_rho : ln rho <= - (2 / 17).
+Proof.
+  rewrite <- (ln_exp (- (2 / 17))). pose proof rho_pos. pose proof (tangent (- (2 / 17))).
+  destruct (Rle_lt_or_eq_dec rho (exp (- (2 / 17)))) as [L|E]; [unfold rho; lra| |rewrite E; lra].
+  left. apply ln_increasing; assumption.
+Qed.
+Lemma ln_powerRZ : forall n, ln (powerRZ rho n) = IZR n * ln rho.
+Proof.
+  pose proof rho_pos as P.
+  assert (N : forall k, ln (rho ^ k) = INR k * ln rho).
+  { induction k as [|k IH]; [simpl; rewrite ln_1; ring|].
+    rewrite S_INR. simpl. rewrite ln_mult; [rewrite IH; ring|exact P|apply pow_lt; exact P]. }
+  intros [|p|p]; simpl.
+  - rewrite ln_1. ring.
+  - rewrite N, INR_IZR_INZ, positive_nat_Z. reflexivity.
+  - rewrite ln_Rinv, N, INR_IZR_INZ, positive_nat_Z by (apply pow_lt; exact P).
+    change (Z.neg p) with (- Z.pos p)%Z. rewrite opp_IZR. ring.
+Qed.
+Theorem time_read : forall n, tau (powerRZ rho n) = IZR n.
+Proof. intro n. unfold tau. rewrite ln_powerRZ. pose proof ln_rho. field. lra. Qed.
+Lemma elapsed_tau : forall a b, 0 < a -> 0 < b -> elapsed a b = tau b - tau a.
+Proof.
+  intros a b A B. unfold elapsed, tau. pose proof ln_rho. unfold Rdiv at 2.
+  rewrite ln_mult, ln_Rinv; [field; lra|exact A|exact B|apply Rinv_0_lt_compat; exact A].
+Qed.
+Theorem elapsed_reads : forall m n, elapsed (powerRZ rho m) (powerRZ rho n) = IZR (n - m).
+Proof. intros m n. rewrite elapsed_tau, !time_read, minus_IZR by (apply powerRZ_lt, rho_pos). reflexivity. Qed.
+Theorem elapsed_reverse : forall a b, 0 < a -> 0 < b -> elapsed a b = - elapsed b a.
+Proof. intros a b A B. rewrite !elapsed_tau by assumption. ring. Qed.
+Theorem elapsed_compose : forall a b c, 0 < a -> 0 < b -> 0 < c -> elapsed a c = elapsed a b + elapsed b c.
+Proof. intros a b c A B D. rewrite !elapsed_tau by assumption. ring. Qed.
+Theorem elapsed_same : forall a, 0 < a -> elapsed a a = 0.
+Proof. intros a A. rewrite elapsed_tau by assumption. ring. Qed.
+Theorem later_is_nearer : forall a b, 0 < a -> 0 < b -> (b < a <-> 0 < elapsed a b).
+Proof.
+  intros a b A B. rewrite elapsed_tau by assumption. pose proof ln_rho as L.
+  assert (Q : (tau b - tau a) * - ln rho = ln a - ln b) by (unfold tau; field; lra).
+  split; intro H.
+  - pose proof (ln_increasing b a B H). apply Rmult_lt_reg_r with (- ln rho); lra.
+  - apply ln_lt_inv; try assumption. assert (0 < (tau b - tau a) * - ln rho) by (apply Rmult_lt_0_compat; lra). lra.
+Qed.
+(* Forward, no sector outlasts (15/17)^n. Backward, the C = 0 sector outruns it, at (153/103)^n. *)
+Theorem forward_bound : forall J n, In J spins -> K (cas J) <> 0%Z -> (Rabs (IZR (lam J)) / 99144) ^ n <= rho ^ n.
+Proof.
+  intros J n I H. pose proof (sector_rate J I H) as Q. fold (lam J) in Q. apply IZR_le in Q.
+  rewrite !mult_IZR, abs_IZR in Q. apply pow_incr. pose proof (Rabs_pos (IZR (lam J))). unfold rho. split; lra.
+Qed.
+Theorem backward_bound : forall J n, In J spins -> / (Rabs (IZR (lam J)) / 99144) ^ n <= (153 / 103) ^ n.
+Proof.
+  intros J n I. pose proof (sector_floor J I) as Q. apply IZR_le in Q. rewrite !mult_IZR, abs_IZR in Q.
+  assert (F : forall x k, x <> 0 -> / x ^ k = (/ x) ^ k).
+  { intros x k X. induction k as [|k IH]; [simpl; field|]. simpl. rewrite <- IH. field. split; [apply pow_nonzero|]; exact X. }
+  rewrite F by lra. apply pow_incr. split.
+  - left. apply Rinv_0_lt_compat. lra.
+  - replace (153 / 103) with (/ (103 / 153)) by field. apply Rinv_le_contravar; lra.
+Qed.
+Lemma ratio : forall n, powerRZ rho n = IZR (top n) / IZR (bottom n) /\ 0 < IZR (bottom n).
+Proof.
+  assert (N : forall p, rho ^ Pos.to_nat p = IZR (15 ^ Zpos p) / IZR (17 ^ Zpos p) /\ 0 < IZR (17 ^ Zpos p) /\ 0 < IZR (15 ^ Zpos p)).
+  { intro p. rewrite <- (positive_nat_Z p), <- !pow_IZR. split; [|split; apply pow_lt; lra].
+    unfold rho, Rdiv. rewrite Rpow_mult_distr. f_equal. induction (Pos.to_nat p) as [|k IH]; simpl; [field|].
+    rewrite IH. field. apply pow_nonzero. lra. }
+  intros [|p|p]; cbn [top bottom powerRZ].
+  - split; [change (15 ^ 0)%Z with 1%Z; change (17 ^ 0)%Z with 1%Z; field|change (17 ^ 0)%Z with 1%Z; lra].
+  - destruct (N p) as (A & B & _). split; assumption.
+  - destruct (N p) as (A & B & D). split; [rewrite A; field; split; lra|exact D].
+Qed.
+Theorem reads_sound : forall n a b, reads (n, (a, b)) = true -> Rabs (tau (IZR a / IZR b) - IZR n) < / 10000000.
+Proof.
+  intros n a b H. unfold reads in H. apply andb_prop in H. destruct H as [H U]. apply andb_prop in H. destruct H as [B L].
+  apply Z.ltb_lt in B. apply Z.leb_le in L, U. apply IZR_lt in B. apply IZR_le in L, U. rewrite !mult_IZR in L, U.
+  destruct (ratio n) as [E D]. pose proof (powerRZ_lt rho n rho_pos) as P.
+  set (d := IZR a / IZR b). set (r := powerRZ rho n) in *.
+  assert (R1 : d / r * 1000000000 <= 1000000001 /\ 999999999 <= d / r * 1000000000).
+  { assert (T : 0 < IZR (top n)).
+    { apply Rmult_lt_reg_r with (/ IZR (bottom n)); [apply Rinv_0_lt_compat; exact D|]. unfold Rdiv in E. rewrite <- E. lra. }
+    replace (d / r) with (IZR a * IZR (bottom n) / (IZR (top n) * IZR b)) by (unfold d; rewrite E; field; repeat split; lra).
+    assert (W : 0 < IZR (top n) * IZR b) by (apply Rmult_lt_0_compat; assumption).
+    split; apply Rmult_le_reg_r with (IZR (top n) * IZR b); try exact W;
+    replace (IZR a * IZR (bottom n) / (IZR (top n) * IZR b) * 1000000000 * (IZR (top n) * IZR b)) with (IZR a * IZR (bottom n) * 1000000000) by (field; split; lra); lra. }
+  set (x := d / r) in *. assert (X : 0 < x) by lra.
+  assert (Y : ln d = ln x + ln r).
+  { rewrite <- ln_mult by assumption. f_equal. unfold x. field. lra. }
+  assert (A1 : ln x <= x - 1).
+  { rewrite <- (ln_exp (x - 1)). pose proof (tangent (x - 1)). destruct (Rle_lt_or_eq_dec x (exp (x - 1))) as [Q|Q]; [lra| |rewrite <- Q; lra].
+    left. apply ln_increasing; assumption. }
+  assert (A2 : - ln x <= / x - 1).
+  { rewrite <- ln_Rinv by exact X. pose proof (Rinv_0_lt_compat x X) as I. rewrite <- (ln_exp (/ x - 1)). pose proof (tangent (/ x - 1)).
+    destruct (Rle_lt_or_eq_dec (/ x) (exp (/ x - 1))) as [Q|Q]; [lra| |rewrite <- Q at 1; lra]. left. apply ln_increasing; assumption. }
+  assert (A3 : / x <= 1 + 2 / 1000000000).
+  { replace (1 + 2 / 1000000000) with (/ / (1 + 2 / 1000000000)) by (field; lra). apply Rinv_le_contravar; [apply Rinv_0_lt_compat; lra|].
+    apply Rmult_le_reg_r with (1 + 2 / 1000000000); [lra|]. rewrite Rinv_l by lra. lra. }
+  pose proof ln_rho as Lr. unfold tau. fold d.
+  replace (ln d / ln rho - IZR n) with (ln x / ln rho) by (rewrite Y; unfold r; rewrite ln_powerRZ; field; lra).
+  unfold Rdiv. rewrite Rabs_mult, (Rabs_left (/ ln rho)) by (apply Rinv_lt_0_compat; lra).
+  assert (S1 : Rabs (ln x) <= 2 / 1000000000) by (apply Rabs_le; lra).
+  assert (S2 : - / ln rho <= 17 / 2).
+  { replace (- / ln rho) with (/ - ln rho) by (field; lra). replace (17 / 2) with (/ (2 / 17)) by field. apply Rinv_le_contravar; lra. }
+  apply Rle_lt_trans with (2 / 1000000000 * (17 / 2)); [|lra].
+  apply Rmult_le_compat; [apply Rabs_pos| |exact S1|exact S2].
+  replace (- / ln rho) with (/ - ln rho) by (field; lra). left. apply Rinv_0_lt_compat. lra.
+Qed.
+Theorem reads_all : forall l, forallb reads l = true ->
+  Forall (fun x => Rabs (tau (IZR (fst (snd x)) / IZR (snd (snd x))) - IZR (fst x)) < / 10000000) l.
+Proof.
+  induction l as [|[n [a b]] l IH]; intro H; [constructor|]. cbn [forallb] in H. apply andb_prop in H. destruct H as [A B].
+  constructor; [cbn [fst snd]; apply reads_sound; exact A|apply IH; exact B].
+Qed.
+(* One state, both readings. What the slow sector gives up is filed, step by step, in a ledger. *)
+Fixpoint filed (t : nat) : R := match t with O => 0 | Datatypes.S k => filed k + (1 - rho ^ 2) * (rho ^ k) ^ 2 end.
+Theorem nothing_lost : forall t, (rho ^ t) ^ 2 + filed t = 1.
+Proof. induction t as [|k IH]; [simpl; ring|]. cbn [filed]. replace (rho ^ Datatypes.S k) with (rho * rho ^ k) by (simpl; ring). transitivity ((rho ^ k) ^ 2 + filed k); [ring|exact IH]. Qed.
+Theorem ledger_grows : forall t, filed t < filed (Datatypes.S t).
+Proof.
+  intro t. cbn [filed]. assert (0 < rho ^ t) by (apply pow_lt, rho_pos).
+  assert (0 < (1 - rho ^ 2) * (rho ^ t) ^ 2) by (apply Rmult_lt_0_compat; [unfold rho; lra|apply pow_lt; assumption]). lra.
+Qed.
+Theorem one_state : forall t : nat, tau (sqrt (1 - filed t)) = INR t /\ 2 * PI * IZR (4 * Z.of_nat t) / 48 = INR t * (PI / 6).
+Proof.
+  intro t. split.
+  - replace (1 - filed t) with ((rho ^ t) ^ 2) by (pose proof (nothing_lost t); lra).
+    rewrite sqrt_pow2 by (left; apply pow_lt, rho_pos). rewrite pow_powerRZ, time_read, <- INR_IZR_INZ. reflexivity.
+  - rewrite mult_IZR, <- INR_IZR_INZ. field.
 Qed.
