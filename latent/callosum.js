@@ -125,6 +125,50 @@ async function core() {
   await cross({ box: 'v6', fiber: 2, need: 1, title: 'Period of z ↦ z² mod 5875', engine: 'Quantum Clock, synchronisation orbit', payload: { transient: tp.mu, period: tp.period }, statement: `${tp.period - 1} = 20 * 10 + 19 /\\ sq (sq 2) = start /\\ snd before = true /\\ sq (fst before) = start`, tactics: ['split.', '-', 'lazy; reflexivity.', '-', 'exact period220.'], done: 'First return at 220 proved' });
 }
 
+// 9 · relational time: the step number recovered from the distance alone
+const spot = c => 1 - ((c - 6) * (c - 30)) ** 2 / 99144, back = car.functionOfC(c => 1 / spot(c)), slow = car.basis(12);
+const size = v => Math.hypot(...v), TAU = d => Math.log(d) / Math.log(15 / 17);
+const run = (() => { let v = new Float64Array(125); for (let i = 0; i < 125; i++) for (let k = 0; k < 28; k++) v[i] += slow.a[i * 28 + k] * Math.cos(k * k + 1); const s = size(v); v = v.map(x => x / s);
+  const d = { 0: 1 }; let a = v, b = v; for (let n = 1; n <= 12; n++) { a = L.rmatvec(car.Gamma, a); b = L.rmatvec(back, b); d[n] = size(a); d[-n] = size(b); } return d; })();
+const real = l => `Forall (fun x => (Rabs (tau (IZR (fst (snd x)) / IZR (snd (snd x))) - IZR (fst x)) < / 10000000)%R) [${l.map(([n, d]) => { const [a, b] = PI.fromDouble(d); return `(${n}, (${a}, ${b}))`; }).join('; ')}]`;
+let cards = [], placed = false;
+function bars(proved) {
+  const w = 620 / cards.length; $('p5').innerHTML = cards.map((d, i) => { const n = TAU(d), hh = 24 + (12 - n) / 24 * 236, x = 10 + i * w; return `<rect class="bar${proved ? ' proved' : ''}" x="${x + 6}" width="${w - 12}" y="${284 - hh}" height="${hh}" rx="4"/><text x="${x + w / 2}" y="314" text-anchor="middle">${placed ? Math.round(n) : '?'}</text>`; }).join('');
+  $('p5').setAttribute('aria-label', placed ? 'Nine states in recovered order, steps ' + cards.map(d => Math.round(TAU(d))).join(', ') : 'Nine shuffled states shown by their distance');
+}
+function shuffle() { const all = Object.values(run); for (let i = all.length - 1; i > 0; i--) { const k = Math.floor(Math.random() * (i + 1)); [all[i], all[k]] = [all[k], all[i]]; } cards = all.slice(0, 9); placed = false; bars(false); verdict('v9', 'wait', 'Shuffled'); }
+const order = latest(async stale => {
+  const mine = cards = [...cards].sort((a, b) => b - a); placed = true; bars(false); const read = mine.map(d => [Math.round(TAU(d)), d]);
+  const ok = await cross({ box: 'v9', fiber: 5, need: 2, title: 'Nine shuffled states put back in order', engine: 'Quantum Clock, distance in the slowest sector', payload: { distances: mine.map(v => PI.str(PI.fromDouble(v))), steps: read.map(x => x[0]) }, statement: real(read), tactics: ['apply reads_all; lazy; reflexivity.'], done: 'All nine readings proved' });
+  if (ok && !stale() && mine === cards) bars(true);
+});
+
+// 10 · one unchanging state: clock x ledger x three sectors (C = 6, 30 and 12)
+const still3 = (() => {
+  const T = 25, c3 = [6, 30, 12].map(c => { const P = car.projector(c), n = L.rtrace(P); return { e: L.rtrace(L.rmul(car.C, P)) / n / 6, g: L.rtrace(L.rmul(car.Gamma, P)) / n }; });
+  const zero = () => Array.from({ length: T * 3 }, () => [0, 0]), at = (f, c) => f * 3 + c;
+  // one step: turn by the energy, scale by Γ, file the rest under the step's number. dir = -1 is its inverse.
+  const U = (x, s, dir) => { const y = zero(); c3.forEach(({ e, g }, c) => { const r = Math.sqrt(Math.max(0, 1 - g * g)), th = -dir * 2 * Math.PI * e / 48, C = Math.cos(th), S = Math.sin(th), turn = ([a, b]) => [a * C - b * S, a * S + b * C];
+    for (let f = 0; f < T; f++) { const a = x[at(0, c)], b = x[at(s, c)]; y[at(f, c)] = turn(f === 0 ? [g * a[0] + r * b[0], g * a[1] + r * b[1]] : f === s ? [r * a[0] - g * b[0], r * a[1] - g * b[1]] : x[at(f, c)]); } }); return y; };
+  const k = 1 / Math.sqrt(3 * T), first = zero(); for (let c = 0; c < 3; c++) first[c] = [k, 0];
+  const whole = [first]; for (let s = 1; s < T; s++) whole.push(U(whole[s - 1], s, 1));
+  const force = W => { const y = W.map(zero); for (let s = 1; s < T; s++) { const f = U(W[s - 1], s, 1), b = U(W[s], s, -1); for (let i = 0; i < T * 3; i++) for (const q of [0, 1]) { y[s][i][q] += (W[s][i][q] - f[i][q]) / 2; y[s - 1][i][q] += (W[s - 1][i][q] - b[i][q]) / 2; } } return Math.hypot(...y.flat(2)); };
+  const cut = whole.map(() => first), read = (W, t) => { const [a, b, c] = W[t], deg = Math.atan2(a[1] * b[0] - a[0] * b[1], a[0] * b[0] + a[1] * b[1]) * 180 / Math.PI; return { deg: (Math.round(deg * 1e6) / 1e6 + 360) % 360, d: Math.hypot(...c) / k }; };
+  return { on: { W: whole, still: force(whole) }, off: { W: cut, still: force(cut) }, read };
+})();
+let linked = true;
+const dial = latest(async stale => {
+  const t = +$('r').value, side = linked ? still3.on : still3.off, { deg, d } = still3.read(side.W, t), n = TAU(d), P = (r, a) => [180 + r * Math.sin(a * Math.PI / 180), 180 - r * Math.cos(a * Math.PI / 180)].map(v => v.toFixed(1)).join(' ');
+  $('rv').textContent = t; $('ha').textContent = deg.toFixed(0) + '°'; $('fa').textContent = Math.abs(n).toFixed(6); $('hs').textContent = side.still < 1e-12 ? 'none (' + side.still.toExponential(0) + ')' : side.still.toFixed(2) + ', no longer still';
+  const arc = d * 359.9; let s = `<circle class="rim" cx="180" cy="180" r="158"/><path class="fade" d="M${P(158, 0)}A158 158 0 ${arc > 180 ? 1 : 0} 1 ${P(158, arc)}"/><circle class="stay" cx="180" cy="180" r="140"/>`;
+  for (let i = 0; i < 12; i++) s += `<path class="tick" d="M${P(122, i * 30)}L${P(133, i * 30)}"/>`; $('p6').innerHTML = s + `<path class="hand" d="M180 180L${P(108, deg)}"/><circle cx="180" cy="180" r="9" fill="#8c471c"/>`;
+  $('p6').setAttribute('aria-label', `Hand at ${deg.toFixed(0)} degrees, fading ring at ${(100 * d).toFixed(0)} percent`);
+  if (!linked) { verdict('v10', 'wait', 'Without the link, every reading looks the same'); return; }
+  await new Promise(r => setTimeout(r, 250)); if (stale()) return;
+  await cross({ box: 'v10', fiber: 5, need: 2, title: `The still state at reading ${t}`, engine: 'Quantum Clock spectrum; history state of 25 readings', payload: { reading: t, degrees: deg, fade: PI.str(PI.fromDouble(d)), residual: side.still.toExponential(3) },
+    statement: [`degrees ${t} = ${Math.round(deg)}`, real([[t, d]]), `(tau (sqrt (1 - filed ${t}%nat)) = INR ${t}%nat)%R`], tactics: [`first [lazy; reflexivity | apply reads_all; lazy; reflexivity | apply one_state].`], done: 'Hand, fade and ledger proved' });
+});
+
 // 6 · any other engine, through a packet
 const RATE = { '15/17': [15n, 17n, 15n, 17n] };
 async function packet() {
@@ -172,12 +216,14 @@ $('wake').onclick = async () => {
     await kernel.load(b, (i, n, s) => { bar.style.width = 30 + 70 * i / n + '%'; const m = /^(?:Theorem|Lemma) (\w+)/.exec(s); if (m) say('Proving ' + m[1].replaceAll('_', ' ')); }); await kernel.load('Open Scope Z_scope.');
     stage = 2; bar.style.width = '100%'; document.body.classList.add('awake'); $('wake').hidden = true; say(`Awake. ${(src.match(/^(Theorem|Lemma) /gm) || []).length} theorems proved on this device in ${secs(performance.now() - t0)}`);
     record({ title: 'Theorem file proved', engine: 'Callosum.v', fiber: 2, tag: 'E0', verdict: 'proved', payload: { source_sha256: await sha256(src) } });
-    decay(); clock(); keep(); pie();
+    decay(); clock(); keep(); pie(); dial(); if (placed) order();
   } catch (e) { say(e.message + '. Try again, or install the runtime in LATENT.'); $('wake').disabled = false; $('wake').hidden = false; }
 };
 $('n').oninput = decay; $('N').oninput = clock; $('c').oninput = $('g').oninput = keep; $('d').oninput = pie;
 $('alter').onclick = () => { wrongDecay = !wrongDecay; $('alter').setAttribute('aria-pressed', wrongDecay); $('alter').textContent = wrongDecay ? 'Restore the true value' : 'Alter one value by 0.01%'; decay(); };
+$('r').oninput = dial; $('order').onclick = order; $('shuffle').onclick = shuffle;
+$('cut').onclick = () => { linked = !linked; $('cut').setAttribute('aria-pressed', !linked); $('cut').textContent = linked ? 'Cut the link to the clock' : 'Restore the link'; dial(); };
 $('send').onclick = packet; $('pk').value = sample(); $('wl').onclick = () => save('callosum-packet.wl', WL);
 $('export').onclick = () => save('callosum-receipt.json', JSON.stringify({ schema: 'callosum-receipt/1', crossings: chain }, (k, v) => typeof v === 'bigint' ? String(v) : v, 1), 'application/json');
-decay(); clock(); keep(); pie(); core();
+decay(); clock(); keep(); pie(); core(); shuffle(); dial();
 window.callosum = { chain, kernel, WL, get stage() { return stage; } };

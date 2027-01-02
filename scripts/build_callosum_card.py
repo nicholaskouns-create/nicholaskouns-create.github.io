@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Render the share card of latent/callosum.html with the v5 Spectral Folio renderer.
-Two hemispheres, flowing curves on the left and a lattice on the right, joined by four fibers."""
+Two hemispheres, flowing curves on the left and a lattice on the right, joined by five fibers."""
 import math, sys
 from pathlib import Path
 sys.path[:0]=[str(Path(__file__).resolve().parent)]
@@ -26,14 +26,14 @@ def hemispheres(cr,L):
                 for c in range(9):
                     sf.dot(cr,sf.CX+28+c*17+(r%2)*8.5,CY-160+r*18.5,2.6,sf.APRICOT,.72)
         cr.restore(); lobe(cr,s); sf.stroke(cr,col,2.2)
-    for i in range(4):
-        y=CY-78+i*50; bow=-13+i*8
+    for i in range(5):
+        y=CY-88+i*43; bow=-14+i*6.5
         cr.move_to(sf.CX-74,y); cr.curve_to(sf.CX-28,y+bow,sf.CX+28,y+bow,sf.CX+74,y); sf.stroke(cr,sf.TEAL,13)
         cr.move_to(sf.CX-74,y); cr.curve_to(sf.CX-28,y+bow,sf.CX+28,y+bow,sf.CX+74,y); sf.stroke(cr,sf.PAPER,4)
         for s,col in((-1,sf.MINT),(1,sf.APRICOT)):
             sf.dot(cr,sf.CX+s*74,y,9.5,sf.TEAL); cr.arc(sf.CX+s*74,y,9.5,0,math.tau); sf.stroke(cr,col,2.4); sf.dot(cr,sf.CX+s*74,y,3.4,sf.PAPER)
 sf.MOTIFS['hemispheres']=hemispheres
 L=dict(title='The Corpus Callosum',deck='Simulation on one side, proof on the other. Every plotted point is proved as it crosses.',
-       facts='125 states · (15/17)ⁿ · Lindblad clock · Coq and Lean',kicker='LATENT',foot='FOUR FIBERS, TWO HEMISPHERES',
+       facts='125 states · (15/17)ⁿ · relational time · Coq and Lean',kicker='LATENT',foot='FIVE FIBERS, TWO HEMISPHERES',
        sub='MINT · ENGINES    APRICOT · KERNELS',motif='hemispheres',collection='SPECTRAL VALIDATION')
 print(sf.render('callosum',L,Path(sys.argv[1])))
